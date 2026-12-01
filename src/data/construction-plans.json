@@ -18,7 +18,7 @@
     "team": "Tổ phụ trợ",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 6800000000,
+    "unitPrice": 6899853918,
     "actualQty": 1,
     "status": "hoan_thanh",
     "quality": {
@@ -26,7 +26,10 @@
       "byId": "u05",
       "at": "2026-06-17",
       "note": "Đạt yêu cầu kỹ thuật, đủ hồ sơ thí nghiệm"
-    }
+    },
+    "estimateLineIds": [
+      "el-p01-001"
+    ]
   },
   {
     "projectId": "p01",
@@ -52,7 +55,7 @@
     "team": "Tổ phụ trợ",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 3200000000,
+    "unitPrice": 3280351184,
     "actualQty": 1,
     "status": "hoan_thanh",
     "quality": {
@@ -60,7 +63,10 @@
       "byId": "u05",
       "at": "2026-06-30",
       "note": "Đạt yêu cầu kỹ thuật, đủ hồ sơ thí nghiệm"
-    }
+    },
+    "estimateLineIds": [
+      "el-p01-002"
+    ]
   },
   {
     "projectId": "p01",
@@ -127,7 +133,7 @@
     "team": "Tổ móng CPĐD số 2",
     "unit": "m³",
     "contractQty": 14208,
-    "unitPrice": 165000,
+    "unitPrice": 153989,
     "actualQty": 14208,
     "status": "hoan_thanh",
     "quality": {
@@ -135,7 +141,11 @@
       "byId": "u05",
       "at": "2026-09-05",
       "note": "Đạt yêu cầu kỹ thuật, đủ hồ sơ thí nghiệm"
-    }
+    },
+    "estimateLineIds": [
+      "el-p01-003",
+      "el-p01-005"
+    ]
   },
   {
     "projectId": "p01",
@@ -161,7 +171,7 @@
     "team": "Tổ BTXM M150 số 2",
     "unit": "m³",
     "contractQty": 11807,
-    "unitPrice": 420000,
+    "unitPrice": 363221,
     "actualQty": 11807,
     "status": "hoan_thanh",
     "quality": {
@@ -169,7 +179,11 @@
       "byId": "u05",
       "at": "2026-09-16",
       "note": "Đạt yêu cầu kỹ thuật, đủ hồ sơ thí nghiệm"
-    }
+    },
+    "estimateLineIds": [
+      "el-p01-006",
+      "el-p01-007"
+    ]
   },
   {
     "projectId": "p01",
@@ -195,9 +209,13 @@
     "team": "Tổ BTXM mặt đường số 2",
     "unit": "m³",
     "contractQty": 16200,
-    "unitPrice": 680000,
+    "unitPrice": 659645,
     "actualQty": 14256,
-    "status": "dang_thuc_hien"
+    "status": "dang_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-009",
+      "el-p01-011"
+    ]
   },
   {
     "projectId": "p01",
@@ -246,9 +264,14 @@
     "team": "Tổ móng CPĐD số 2",
     "unit": "m³",
     "contractQty": 2803,
-    "unitPrice": 165000,
+    "unitPrice": 160420,
     "actualQty": 1962.1,
-    "status": "dang_thuc_hien"
+    "status": "dang_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-012",
+      "el-p01-013",
+      "el-p01-014"
+    ]
   },
   {
     "projectId": "p01",
@@ -274,9 +297,13 @@
     "team": "Tổ BTXM M150 số 2",
     "unit": "m³",
     "contractQty": 1513,
-    "unitPrice": 420000,
+    "unitPrice": 359557,
     "actualQty": 177.8,
-    "status": "dang_thuc_hien"
+    "status": "dang_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-015",
+      "el-p01-017"
+    ]
   },
   {
     "projectId": "p01",
@@ -302,9 +329,13 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 18684,
-    "unitPrice": 245000,
+    "unitPrice": 253492,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-018",
+      "el-p01-019"
+    ]
   },
   {
     "projectId": "p01",
@@ -330,9 +361,12 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 10085,
-    "unitPrice": 215000,
+    "unitPrice": 183839,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-020"
+    ]
   },
   {
     "projectId": "p01",
@@ -399,7 +433,7 @@
     "team": "Tổ móng CPĐD số 1",
     "unit": "m³",
     "contractQty": 14556,
-    "unitPrice": 165000,
+    "unitPrice": 171583,
     "actualQty": 14556,
     "status": "hoan_thanh",
     "quality": {
@@ -407,7 +441,12 @@
       "byId": "u05",
       "at": "2026-09-09",
       "note": "Đạt yêu cầu kỹ thuật, đủ hồ sơ thí nghiệm"
-    }
+    },
+    "estimateLineIds": [
+      "el-p01-022",
+      "el-p01-023",
+      "el-p01-024"
+    ]
   },
   {
     "projectId": "p01",
@@ -433,7 +472,7 @@
     "team": "Tổ BTXM M150 số 1",
     "unit": "m³",
     "contractQty": 11998,
-    "unitPrice": 420000,
+    "unitPrice": 391629,
     "actualQty": 11998,
     "status": "hoan_thanh",
     "quality": {
@@ -441,7 +480,11 @@
       "byId": "u05",
       "at": "2026-09-16",
       "note": "Đạt yêu cầu kỹ thuật, đủ hồ sơ thí nghiệm"
-    }
+    },
+    "estimateLineIds": [
+      "el-p01-025",
+      "el-p01-027"
+    ]
   },
   {
     "projectId": "p01",
@@ -467,9 +510,13 @@
     "team": "Tổ BTXM mặt đường số 1",
     "unit": "m³",
     "contractQty": 15822,
-    "unitPrice": 680000,
+    "unitPrice": 596546,
     "actualQty": 14714.5,
-    "status": "dang_thuc_hien"
+    "status": "dang_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-028",
+      "el-p01-029"
+    ]
   },
   {
     "projectId": "p01",
@@ -518,9 +565,13 @@
     "team": "Tổ móng CPĐD số 1",
     "unit": "m³",
     "contractQty": 3053,
-    "unitPrice": 165000,
+    "unitPrice": 159328,
     "actualQty": 1679.2,
-    "status": "dang_thuc_hien"
+    "status": "dang_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-031",
+      "el-p01-032"
+    ]
   },
   {
     "projectId": "p01",
@@ -546,9 +597,14 @@
     "team": "Tổ BTXM M150 số 1",
     "unit": "m³",
     "contractQty": 1648,
-    "unitPrice": 420000,
+    "unitPrice": 438620,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-034",
+      "el-p01-035",
+      "el-p01-036"
+    ]
   },
   {
     "projectId": "p01",
@@ -574,9 +630,13 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 20350,
-    "unitPrice": 245000,
+    "unitPrice": 251187,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-037",
+      "el-p01-038"
+    ]
   },
   {
     "projectId": "p01",
@@ -602,9 +662,12 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 10986,
-    "unitPrice": 215000,
+    "unitPrice": 203133,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-039"
+    ]
   },
   {
     "projectId": "p01",
@@ -671,7 +734,7 @@
     "team": "Tổ móng CPĐD số 2",
     "unit": "m³",
     "contractQty": 8942,
-    "unitPrice": 165000,
+    "unitPrice": 147314,
     "actualQty": 8942,
     "status": "hoan_thanh",
     "quality": {
@@ -679,7 +742,11 @@
       "byId": "u05",
       "at": "2026-08-25",
       "note": "Đạt yêu cầu kỹ thuật, đủ hồ sơ thí nghiệm"
-    }
+    },
+    "estimateLineIds": [
+      "el-p01-041",
+      "el-p01-042"
+    ]
   },
   {
     "projectId": "p01",
@@ -705,7 +772,7 @@
     "team": "Tổ BTXM M150 số 2",
     "unit": "m³",
     "contractQty": 7371,
-    "unitPrice": 420000,
+    "unitPrice": 366092,
     "actualQty": 7371,
     "status": "hoan_thanh",
     "quality": {
@@ -713,7 +780,11 @@
       "byId": "u05",
       "at": "2026-09-07",
       "note": "Đạt yêu cầu kỹ thuật, đủ hồ sơ thí nghiệm"
-    }
+    },
+    "estimateLineIds": [
+      "el-p01-044",
+      "el-p01-045"
+    ]
   },
   {
     "projectId": "p01",
@@ -739,7 +810,7 @@
     "team": "Tổ BTXM mặt đường số 2",
     "unit": "m³",
     "contractQty": 9720,
-    "unitPrice": 680000,
+    "unitPrice": 545432,
     "actualQty": 9720,
     "status": "hoan_thanh",
     "quality": {
@@ -747,7 +818,11 @@
       "byId": "u05",
       "at": "2026-10-23",
       "note": "Đạt yêu cầu kỹ thuật, đủ hồ sơ thí nghiệm"
-    }
+    },
+    "estimateLineIds": [
+      "el-p01-047",
+      "el-p01-049"
+    ]
   },
   {
     "projectId": "p01",
@@ -796,7 +871,7 @@
     "team": "Tổ móng CPĐD số 2",
     "unit": "m³",
     "contractQty": 1940,
-    "unitPrice": 165000,
+    "unitPrice": 138820,
     "actualQty": 1940,
     "status": "hoan_thanh",
     "quality": {
@@ -804,7 +879,11 @@
       "byId": "u05",
       "at": "2026-11-04",
       "note": "Đạt yêu cầu kỹ thuật, đủ hồ sơ thí nghiệm"
-    }
+    },
+    "estimateLineIds": [
+      "el-p01-050",
+      "el-p01-051"
+    ]
   },
   {
     "projectId": "p01",
@@ -830,9 +909,13 @@
     "team": "Tổ BTXM M150 số 2",
     "unit": "m³",
     "contractQty": 1053,
-    "unitPrice": 420000,
+    "unitPrice": 375474,
     "actualQty": 821.3,
-    "status": "dang_thuc_hien"
+    "status": "dang_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-053",
+      "el-p01-055"
+    ]
   },
   {
     "projectId": "p01",
@@ -858,9 +941,12 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 12934,
-    "unitPrice": 245000,
+    "unitPrice": 195610,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-056"
+    ]
   },
   {
     "projectId": "p01",
@@ -886,9 +972,12 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 7023,
-    "unitPrice": 215000,
+    "unitPrice": 192334,
     "actualQty": 2200.5,
-    "status": "dang_thuc_hien"
+    "status": "dang_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-058"
+    ]
   },
   {
     "projectId": "p01",
@@ -955,7 +1044,7 @@
     "team": "Tổ móng CPĐD số 1",
     "unit": "m³",
     "contractQty": 6127,
-    "unitPrice": 165000,
+    "unitPrice": 129355,
     "actualQty": 6127,
     "status": "hoan_thanh",
     "quality": {
@@ -963,7 +1052,10 @@
       "byId": "u05",
       "at": "2026-10-07",
       "note": "Đạt yêu cầu kỹ thuật, đủ hồ sơ thí nghiệm"
-    }
+    },
+    "estimateLineIds": [
+      "el-p01-060"
+    ]
   },
   {
     "projectId": "p01",
@@ -989,9 +1081,14 @@
     "team": "Tổ BTXM M150 số 1",
     "unit": "m³",
     "contractQty": 5051,
-    "unitPrice": 420000,
+    "unitPrice": 424847,
     "actualQty": 4596.4,
-    "status": "dang_thuc_hien"
+    "status": "dang_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-063",
+      "el-p01-064",
+      "el-p01-065"
+    ]
   },
   {
     "projectId": "p01",
@@ -1017,9 +1114,13 @@
     "team": "Tổ BTXM mặt đường số 1",
     "unit": "m³",
     "contractQty": 6660,
-    "unitPrice": 680000,
+    "unitPrice": 615584,
     "actualQty": 4262.4,
-    "status": "dang_thuc_hien"
+    "status": "dang_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-066",
+      "el-p01-068"
+    ]
   },
   {
     "projectId": "p01",
@@ -1068,9 +1169,13 @@
     "team": "Tổ móng CPĐD số 1",
     "unit": "m³",
     "contractQty": 1136,
-    "unitPrice": 165000,
+    "unitPrice": 146829,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-069",
+      "el-p01-070"
+    ]
   },
   {
     "projectId": "p01",
@@ -1096,9 +1201,14 @@
     "team": "Tổ BTXM M150 số 1",
     "unit": "m³",
     "contractQty": 617,
-    "unitPrice": 420000,
+    "unitPrice": 416141,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-072",
+      "el-p01-073",
+      "el-p01-074"
+    ]
   },
   {
     "projectId": "p01",
@@ -1124,9 +1234,13 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 7571,
-    "unitPrice": 245000,
+    "unitPrice": 251429,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-075",
+      "el-p01-076"
+    ]
   },
   {
     "projectId": "p01",
@@ -1152,9 +1266,12 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 4111,
-    "unitPrice": 215000,
+    "unitPrice": 182262,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-077"
+    ]
   },
   {
     "projectId": "p01",
@@ -1221,7 +1338,7 @@
     "team": "Tổ móng CPĐD số 2",
     "unit": "m³",
     "contractQty": 23397,
-    "unitPrice": 165000,
+    "unitPrice": 171463,
     "actualQty": 23397,
     "status": "hoan_thanh",
     "quality": {
@@ -1229,7 +1346,12 @@
       "byId": "u05",
       "at": "2026-11-10",
       "note": "Đạt yêu cầu kỹ thuật, đủ hồ sơ thí nghiệm"
-    }
+    },
+    "estimateLineIds": [
+      "el-p01-079",
+      "el-p01-080",
+      "el-p01-081"
+    ]
   },
   {
     "projectId": "p01",
@@ -1255,9 +1377,12 @@
     "team": "Tổ BTXM M150 số 2",
     "unit": "m³",
     "contractQty": 19068,
-    "unitPrice": 420000,
+    "unitPrice": 308219,
     "actualQty": 5720.4,
-    "status": "dang_thuc_hien"
+    "status": "dang_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-082"
+    ]
   },
   {
     "projectId": "p01",
@@ -1283,9 +1408,12 @@
     "team": "Tổ BTXM mặt đường số 2",
     "unit": "m³",
     "contractQty": 25096,
-    "unitPrice": 680000,
+    "unitPrice": 507348,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-085"
+    ]
   },
   {
     "projectId": "p01",
@@ -1334,9 +1462,13 @@
     "team": "Tổ móng CPĐD số 2",
     "unit": "m³",
     "contractQty": 4311,
-    "unitPrice": 165000,
+    "unitPrice": 143552,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-088",
+      "el-p01-089"
+    ]
   },
   {
     "projectId": "p01",
@@ -1362,9 +1494,12 @@
     "team": "Tổ BTXM M150 số 2",
     "unit": "m³",
     "contractQty": 4216,
-    "unitPrice": 420000,
+    "unitPrice": 322295,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-091"
+    ]
   },
   {
     "projectId": "p01",
@@ -1390,9 +1525,12 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 27470,
-    "unitPrice": 245000,
+    "unitPrice": 209443,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-094"
+    ]
   },
   {
     "projectId": "p01",
@@ -1418,9 +1556,12 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 27470,
-    "unitPrice": 215000,
+    "unitPrice": 176923,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-096"
+    ]
   },
   {
     "projectId": "p01",
@@ -1487,9 +1628,12 @@
     "team": "Tổ móng CPĐD số 1",
     "unit": "m³",
     "contractQty": 20525,
-    "unitPrice": 165000,
+    "unitPrice": 129112,
     "actualQty": 17651.5,
-    "status": "dang_thuc_hien"
+    "status": "dang_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-098"
+    ]
   },
   {
     "projectId": "p01",
@@ -1515,9 +1659,14 @@
     "team": "Tổ BTXM M150 số 1",
     "unit": "m³",
     "contractQty": 16812,
-    "unitPrice": 420000,
+    "unitPrice": 425394,
     "actualQty": 6220.4,
-    "status": "dang_thuc_hien"
+    "status": "dang_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-101",
+      "el-p01-102",
+      "el-p01-103"
+    ]
   },
   {
     "projectId": "p01",
@@ -1543,9 +1692,13 @@
     "team": "Tổ BTXM mặt đường số 1",
     "unit": "m³",
     "contractQty": 22268,
-    "unitPrice": 680000,
+    "unitPrice": 576867,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-104",
+      "el-p01-106"
+    ]
   },
   {
     "projectId": "p01",
@@ -1594,9 +1747,13 @@
     "team": "Tổ móng CPĐD số 1",
     "unit": "m³",
     "contractQty": 4232,
-    "unitPrice": 165000,
+    "unitPrice": 150591,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-107",
+      "el-p01-108"
+    ]
   },
   {
     "projectId": "p01",
@@ -1622,9 +1779,13 @@
     "team": "Tổ BTXM M150 số 1",
     "unit": "m³",
     "contractQty": 4137,
-    "unitPrice": 420000,
+    "unitPrice": 385995,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-110",
+      "el-p01-112"
+    ]
   },
   {
     "projectId": "p01",
@@ -1650,9 +1811,12 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 26958,
-    "unitPrice": 245000,
+    "unitPrice": 208109,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-113"
+    ]
   },
   {
     "projectId": "p01",
@@ -1678,9 +1842,13 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 26958,
-    "unitPrice": 215000,
+    "unitPrice": 216845,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-115",
+      "el-p01-116"
+    ]
   },
   {
     "projectId": "p01",
@@ -1747,9 +1915,12 @@
     "team": "Tổ móng CPĐD số 2",
     "unit": "m³",
     "contractQty": 10651,
-    "unitPrice": 165000,
+    "unitPrice": 117220,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-117"
+    ]
   },
   {
     "projectId": "p01",
@@ -1775,9 +1946,14 @@
     "team": "Tổ BTXM M150 số 2",
     "unit": "m³",
     "contractQty": 8792,
-    "unitPrice": 420000,
+    "unitPrice": 446539,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-120",
+      "el-p01-121",
+      "el-p01-122"
+    ]
   },
   {
     "projectId": "p01",
@@ -1803,9 +1979,13 @@
     "team": "Tổ BTXM mặt đường số 2",
     "unit": "m³",
     "contractQty": 11605,
-    "unitPrice": 680000,
+    "unitPrice": 612617,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-123",
+      "el-p01-125"
+    ]
   },
   {
     "projectId": "p01",
@@ -1854,9 +2034,12 @@
     "team": "Tổ móng CPĐD số 2",
     "unit": "m³",
     "contractQty": 1740,
-    "unitPrice": 165000,
+    "unitPrice": 122074,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-126"
+    ]
   },
   {
     "projectId": "p01",
@@ -1882,9 +2065,13 @@
     "team": "Tổ BTXM M150 số 2",
     "unit": "m³",
     "contractQty": 1701,
-    "unitPrice": 420000,
+    "unitPrice": 393351,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-129",
+      "el-p01-130"
+    ]
   },
   {
     "projectId": "p01",
@@ -1910,9 +2097,13 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 11087,
-    "unitPrice": 245000,
+    "unitPrice": 243420,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-132",
+      "el-p01-133"
+    ]
   },
   {
     "projectId": "p01",
@@ -1938,9 +2129,12 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 11087,
-    "unitPrice": 215000,
+    "unitPrice": 191848,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-134"
+    ]
   },
   {
     "projectId": "p01",
@@ -2007,9 +2201,13 @@
     "team": "Tổ móng CPĐD số 1",
     "unit": "m³",
     "contractQty": 9988,
-    "unitPrice": 165000,
+    "unitPrice": 145130,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-136",
+      "el-p01-138"
+    ]
   },
   {
     "projectId": "p01",
@@ -2035,9 +2233,13 @@
     "team": "Tổ BTXM M150 số 1",
     "unit": "m³",
     "contractQty": 8365,
-    "unitPrice": 420000,
+    "unitPrice": 387527,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-139",
+      "el-p01-141"
+    ]
   },
   {
     "projectId": "p01",
@@ -2063,9 +2265,12 @@
     "team": "Tổ BTXM mặt đường số 1",
     "unit": "m³",
     "contractQty": 11076,
-    "unitPrice": 680000,
+    "unitPrice": 499582,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-142"
+    ]
   },
   {
     "projectId": "p01",
@@ -2114,9 +2319,13 @@
     "team": "Tổ móng CPĐD số 1",
     "unit": "m³",
     "contractQty": 1803,
-    "unitPrice": 165000,
+    "unitPrice": 162361,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-145",
+      "el-p01-147"
+    ]
   },
   {
     "projectId": "p01",
@@ -2142,9 +2351,12 @@
     "team": "Tổ BTXM M150 số 1",
     "unit": "m³",
     "contractQty": 1764,
-    "unitPrice": 420000,
+    "unitPrice": 299846,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-148"
+    ]
   },
   {
     "projectId": "p01",
@@ -2170,9 +2382,12 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 11496,
-    "unitPrice": 245000,
+    "unitPrice": 224612,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-151"
+    ]
   },
   {
     "projectId": "p01",
@@ -2198,9 +2413,12 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 10533,
-    "unitPrice": 215000,
+    "unitPrice": 177044,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-153"
+    ]
   },
   {
     "projectId": "p01",
@@ -2267,9 +2485,12 @@
     "team": "Tổ móng CPĐD số 2",
     "unit": "m³",
     "contractQty": 20696,
-    "unitPrice": 165000,
+    "unitPrice": 129355,
     "actualQty": 15729,
-    "status": "dang_thuc_hien"
+    "status": "dang_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-155"
+    ]
   },
   {
     "projectId": "p01",
@@ -2295,9 +2516,13 @@
     "team": "Tổ BTXM M150 số 2",
     "unit": "m³",
     "contractQty": 17198,
-    "unitPrice": 420000,
+    "unitPrice": 392271,
     "actualQty": 12038.6,
-    "status": "dang_thuc_hien"
+    "status": "dang_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-158",
+      "el-p01-160"
+    ]
   },
   {
     "projectId": "p01",
@@ -2323,9 +2548,13 @@
     "team": "Tổ BTXM mặt đường số 2",
     "unit": "m³",
     "contractQty": 22897,
-    "unitPrice": 680000,
+    "unitPrice": 578909,
     "actualQty": 5037.3,
-    "status": "dang_thuc_hien"
+    "status": "dang_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-161",
+      "el-p01-162"
+    ]
   },
   {
     "projectId": "p01",
@@ -2374,9 +2603,13 @@
     "team": "Tổ móng CPĐD số 2",
     "unit": "m³",
     "contractQty": 559,
-    "unitPrice": 165000,
+    "unitPrice": 147800,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-164",
+      "el-p01-165"
+    ]
   },
   {
     "projectId": "p01",
@@ -2402,9 +2635,12 @@
     "team": "Tổ BTXM M150 số 2",
     "unit": "m³",
     "contractQty": 559,
-    "unitPrice": 420000,
+    "unitPrice": 324722,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-167"
+    ]
   },
   {
     "projectId": "p01",
@@ -2430,9 +2666,13 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 3728,
-    "unitPrice": 245000,
+    "unitPrice": 249487,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-170",
+      "el-p01-171"
+    ]
   },
   {
     "projectId": "p01",
@@ -2458,9 +2698,13 @@
     "team": "Tổ thảm BTN",
     "unit": "m²",
     "contractQty": 3728,
-    "unitPrice": 215000,
+    "unitPrice": 213326,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-172",
+      "el-p01-173"
+    ]
   },
   {
     "projectId": "p01",
@@ -2486,9 +2730,12 @@
     "team": "Ban chỉ huy công trường",
     "unit": "HM",
     "contractQty": 1,
-    "unitPrice": 450000000,
+    "unitPrice": 468685235,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-174"
+    ]
   },
   {
     "projectId": "p01",
@@ -2516,7 +2763,10 @@
     "contractQty": 1,
     "unitPrice": 0,
     "actualQty": 0,
-    "status": "chua_thuc_hien"
+    "status": "chua_thuc_hien",
+    "estimateLineIds": [
+      "el-p01-175"
+    ]
   },
   {
     "id": "t-p02-001",
@@ -2530,7 +2780,7 @@
     "team": "Tổ đất số 2",
     "unit": "m²",
     "contractQty": 341190,
-    "unitPrice": 18000,
+    "unitPrice": 18930,
     "actualQty": 341190,
     "plannedStart": "2025-09-15",
     "plannedEnd": "2025-10-12",
@@ -2538,7 +2788,10 @@
     "actualEnd": "2025-10-22",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p02-001"
+    ]
   },
   {
     "id": "t-p02-002",
@@ -2552,7 +2805,7 @@
     "team": "Tổ nề số 3",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 4606000000,
+    "unitPrice": 4721744330,
     "actualQty": 1,
     "plannedStart": "2025-09-20",
     "plannedEnd": "2025-10-22",
@@ -2560,7 +2813,10 @@
     "actualEnd": "2025-10-19",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p02-002"
+    ]
   },
   {
     "id": "t-p02-003",
@@ -2574,7 +2830,7 @@
     "team": "Tổ đất số 1",
     "unit": "m³",
     "contractQty": 323230,
-    "unitPrice": 95000,
+    "unitPrice": 83122,
     "actualQty": 323230,
     "plannedStart": "2025-10-12",
     "plannedEnd": "2025-12-20",
@@ -2582,7 +2838,10 @@
     "actualEnd": "2025-12-16",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p02-003"
+    ]
   },
   {
     "id": "t-p02-004",
@@ -2596,7 +2855,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 228670,
-    "unitPrice": 235000,
+    "unitPrice": 248638,
     "actualQty": 228670,
     "plannedStart": "2025-11-18",
     "plannedEnd": "2026-02-21",
@@ -2604,7 +2863,10 @@
     "actualEnd": "2026-02-22",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p02-005"
+    ]
   },
   {
     "id": "t-p02-005",
@@ -2618,7 +2880,7 @@
     "team": "Tổ máy số 2",
     "unit": "m²",
     "contractQty": 548340,
-    "unitPrice": 42000,
+    "unitPrice": 41622,
     "actualQty": 548340,
     "plannedStart": "2026-01-20",
     "plannedEnd": "2026-03-25",
@@ -2626,7 +2888,10 @@
     "actualEnd": "2026-03-28",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p02-006"
+    ]
   },
   {
     "id": "t-p02-006",
@@ -2640,7 +2905,7 @@
     "team": "Tổ móng đường số 3",
     "unit": "m³",
     "contractQty": 162390,
-    "unitPrice": 520000,
+    "unitPrice": 452985,
     "actualQty": 162390,
     "plannedStart": "2026-02-21",
     "plannedEnd": "2026-06-08",
@@ -2648,7 +2913,11 @@
     "actualEnd": "2026-06-10",
     "status": "hoan_thanh",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p02-007",
+      "el-p02-009"
+    ]
   },
   {
     "id": "t-p02-007",
@@ -2662,7 +2931,7 @@
     "team": "Tổ móng đường số 2",
     "unit": "m³",
     "contractQty": 98420,
-    "unitPrice": 780000,
+    "unitPrice": 797851,
     "actualQty": 98420,
     "plannedStart": "2026-04-26",
     "plannedEnd": "2026-07-31",
@@ -2670,7 +2939,10 @@
     "actualEnd": "2026-08-04",
     "status": "hoan_thanh",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p02-010"
+    ]
   },
   {
     "id": "t-p02-008",
@@ -2684,7 +2956,7 @@
     "team": "Tổ bê tông số 3",
     "unit": "m³",
     "contractQty": 110080,
-    "unitPrice": 2650000,
+    "unitPrice": 2131566,
     "actualQty": 56194.7,
     "plannedStart": "2026-06-08",
     "plannedEnd": "2026-12-05",
@@ -2692,7 +2964,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p02-011"
+    ]
   },
   {
     "id": "t-p02-009",
@@ -2706,7 +2981,7 @@
     "team": "Tổ hoàn thiện số 1",
     "unit": "m",
     "contractQty": 162840,
-    "unitPrice": 165000,
+    "unitPrice": 169278,
     "actualQty": 64476.9,
     "plannedStart": "2026-07-20",
     "plannedEnd": "2027-01-06",
@@ -2714,7 +2989,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p02-014"
+    ]
   },
   {
     "id": "t-p02-010",
@@ -2728,7 +3006,7 @@
     "team": "Tổ cống số 2",
     "unit": "m",
     "contractQty": 4980,
-    "unitPrice": 18500000,
+    "unitPrice": 18841045,
     "actualQty": 4980,
     "plannedStart": "2026-03-04",
     "plannedEnd": "2026-10-13",
@@ -2736,7 +3014,10 @@
     "actualEnd": "2026-10-20",
     "status": "hoan_thanh",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p02-015"
+    ]
   },
   {
     "id": "t-p02-011",
@@ -2750,7 +3031,7 @@
     "team": "Tổ điện số 3",
     "unit": "bộ",
     "contractQty": 584,
-    "unitPrice": 92000000,
+    "unitPrice": 87501581,
     "actualQty": 44,
     "plannedStart": "2026-11-03",
     "plannedEnd": "2027-02-01",
@@ -2758,7 +3039,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p02-016"
+    ]
   },
   {
     "id": "t-p02-012",
@@ -2772,7 +3056,7 @@
     "team": "Tổ hoàn thiện số 1",
     "unit": "m²",
     "contractQty": 56570,
-    "unitPrice": 285000,
+    "unitPrice": 288197,
     "actualQty": 0,
     "plannedStart": "2026-12-26",
     "plannedEnd": "2027-02-28",
@@ -2780,7 +3064,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p02-018"
+    ]
   },
   {
     "id": "t-p03-001",
@@ -2794,7 +3081,7 @@
     "team": "Tổ đất số 1",
     "unit": "m²",
     "contractQty": 561170,
-    "unitPrice": 18000,
+    "unitPrice": 19051,
     "actualQty": 561170,
     "plannedStart": "2025-07-01",
     "plannedEnd": "2025-08-11",
@@ -2802,7 +3089,10 @@
     "actualEnd": "2025-08-07",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p03-001"
+    ]
   },
   {
     "id": "t-p03-002",
@@ -2816,7 +3106,7 @@
     "team": "Tổ nề số 3",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 7576000000,
+    "unitPrice": 7552539036,
     "actualQty": 1,
     "plannedStart": "2025-07-09",
     "plannedEnd": "2025-08-27",
@@ -2824,7 +3114,10 @@
     "actualEnd": "2025-08-26",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p03-002"
+    ]
   },
   {
     "id": "t-p03-003",
@@ -2838,7 +3131,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 531630,
-    "unitPrice": 95000,
+    "unitPrice": 96470,
     "actualQty": 531630,
     "plannedStart": "2025-08-11",
     "plannedEnd": "2025-11-26",
@@ -2846,7 +3139,11 @@
     "actualEnd": "2025-11-21",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p03-003",
+      "el-p03-004"
+    ]
   },
   {
     "id": "t-p03-004",
@@ -2860,7 +3157,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 376100,
-    "unitPrice": 235000,
+    "unitPrice": 246697,
     "actualQty": 376100,
     "plannedStart": "2025-10-08",
     "plannedEnd": "2026-03-04",
@@ -2868,7 +3165,10 @@
     "actualEnd": "2026-03-02",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p03-005"
+    ]
   },
   {
     "id": "t-p03-005",
@@ -2882,7 +3182,7 @@
     "team": "Tổ máy số 3",
     "unit": "m²",
     "contractQty": 901880,
-    "unitPrice": 42000,
+    "unitPrice": 44534,
     "actualQty": 901880,
     "plannedStart": "2026-01-14",
     "plannedEnd": "2026-04-23",
@@ -2890,7 +3190,10 @@
     "actualEnd": "2026-04-21",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p03-006"
+    ]
   },
   {
     "id": "t-p03-006",
@@ -2904,7 +3207,7 @@
     "team": "Tổ móng đường số 3",
     "unit": "m³",
     "contractQty": 267090,
-    "unitPrice": 520000,
+    "unitPrice": 424226,
     "actualQty": 267090,
     "plannedStart": "2026-03-04",
     "plannedEnd": "2026-08-16",
@@ -2912,7 +3215,10 @@
     "actualEnd": "2026-08-12",
     "status": "hoan_thanh",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p03-007"
+    ]
   },
   {
     "id": "t-p03-007",
@@ -2926,7 +3232,7 @@
     "team": "Tổ móng đường số 3",
     "unit": "m³",
     "contractQty": 161880,
-    "unitPrice": 780000,
+    "unitPrice": 766907,
     "actualQty": 161880,
     "plannedStart": "2026-06-11",
     "plannedEnd": "2026-11-06",
@@ -2934,7 +3240,10 @@
     "actualEnd": "2026-11-04",
     "status": "hoan_thanh",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p03-010"
+    ]
   },
   {
     "id": "t-p03-008",
@@ -2948,7 +3257,7 @@
     "team": "Tổ bê tông số 2",
     "unit": "m³",
     "contractQty": 181060,
-    "unitPrice": 2650000,
+    "unitPrice": 2578608,
     "actualQty": 58662.2,
     "plannedStart": "2026-08-16",
     "plannedEnd": "2027-05-22",
@@ -2956,7 +3265,11 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p03-011",
+      "el-p03-013"
+    ]
   },
   {
     "id": "t-p03-009",
@@ -2970,7 +3283,7 @@
     "team": "Tổ hoàn thiện số 1",
     "unit": "m",
     "contractQty": 267830,
-    "unitPrice": 165000,
+    "unitPrice": 170006,
     "actualQty": 27460.4,
     "plannedStart": "2026-10-20",
     "plannedEnd": "2027-07-10",
@@ -2978,7 +3291,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p03-014"
+    ]
   },
   {
     "id": "t-p03-010",
@@ -2992,7 +3308,7 @@
     "team": "Tổ cống số 1",
     "unit": "m",
     "contractQty": 8190,
-    "unitPrice": 18500000,
+    "unitPrice": 18147552,
     "actualQty": 6029.6,
     "plannedStart": "2026-03-21",
     "plannedEnd": "2027-03-01",
@@ -3000,7 +3316,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p03-015"
+    ]
   },
   {
     "id": "t-p03-011",
@@ -3014,7 +3333,7 @@
     "team": "Tổ điện số 3",
     "unit": "bộ",
     "contractQty": 961,
-    "unitPrice": 92000000,
+    "unitPrice": 87056726,
     "actualQty": 0,
     "plannedStart": "2027-04-02",
     "plannedEnd": "2027-08-20",
@@ -3022,7 +3341,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p03-016"
+    ]
   },
   {
     "id": "t-p03-012",
@@ -3036,7 +3358,7 @@
     "team": "Tổ hoàn thiện số 2",
     "unit": "m²",
     "contractQty": 93040,
-    "unitPrice": 285000,
+    "unitPrice": 283586,
     "actualQty": 0,
     "plannedStart": "2027-06-23",
     "plannedEnd": "2027-09-30",
@@ -3044,7 +3366,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p03-018"
+    ]
   },
   {
     "id": "t-p04-001",
@@ -3058,7 +3383,7 @@
     "team": "Tổ đất số 2",
     "unit": "m²",
     "contractQty": 242420,
-    "unitPrice": 18000,
+    "unitPrice": 18445,
     "actualQty": 242420,
     "plannedStart": "2025-11-01",
     "plannedEnd": "2025-11-30",
@@ -3066,7 +3391,10 @@
     "actualEnd": "2025-12-03",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p04-001"
+    ]
   },
   {
     "id": "t-p04-002",
@@ -3080,7 +3408,7 @@
     "team": "Tổ nề số 2",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 3273000000,
+    "unitPrice": 3316104356,
     "actualQty": 1,
     "plannedStart": "2025-11-07",
     "plannedEnd": "2025-12-11",
@@ -3088,7 +3416,10 @@
     "actualEnd": "2025-12-18",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p04-002"
+    ]
   },
   {
     "id": "t-p04-003",
@@ -3102,7 +3433,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 229670,
-    "unitPrice": 95000,
+    "unitPrice": 83122,
     "actualQty": 229670,
     "plannedStart": "2025-11-30",
     "plannedEnd": "2026-02-13",
@@ -3110,7 +3441,10 @@
     "actualEnd": "2026-02-10",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p04-003"
+    ]
   },
   {
     "id": "t-p04-004",
@@ -3124,7 +3458,7 @@
     "team": "Tổ đất số 1",
     "unit": "m³",
     "contractQty": 162480,
-    "unitPrice": 235000,
+    "unitPrice": 231892,
     "actualQty": 162480,
     "plannedStart": "2026-01-09",
     "plannedEnd": "2026-04-23",
@@ -3132,7 +3466,10 @@
     "actualEnd": "2026-04-20",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p04-005"
+    ]
   },
   {
     "id": "t-p04-005",
@@ -3146,7 +3483,7 @@
     "team": "Tổ máy số 3",
     "unit": "m²",
     "contractQty": 389610,
-    "unitPrice": 42000,
+    "unitPrice": 41622,
     "actualQty": 389610,
     "plannedStart": "2026-03-19",
     "plannedEnd": "2026-05-27",
@@ -3154,7 +3491,10 @@
     "actualEnd": "2026-06-08",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p04-006"
+    ]
   },
   {
     "id": "t-p04-006",
@@ -3168,7 +3508,7 @@
     "team": "Tổ móng đường số 1",
     "unit": "m³",
     "contractQty": 115380,
-    "unitPrice": 520000,
+    "unitPrice": 394982,
     "actualQty": 115380,
     "plannedStart": "2026-04-23",
     "plannedEnd": "2026-08-16",
@@ -3176,7 +3516,10 @@
     "actualEnd": "2026-08-14",
     "status": "hoan_thanh",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p04-007"
+    ]
   },
   {
     "id": "t-p04-007",
@@ -3190,7 +3533,7 @@
     "team": "Tổ móng đường số 1",
     "unit": "m³",
     "contractQty": 69930,
-    "unitPrice": 780000,
+    "unitPrice": 822120,
     "actualQty": 69930,
     "plannedStart": "2026-07-01",
     "plannedEnd": "2026-10-13",
@@ -3198,7 +3541,10 @@
     "actualEnd": "2026-10-22",
     "status": "hoan_thanh",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p04-010"
+    ]
   },
   {
     "id": "t-p04-008",
@@ -3212,7 +3558,7 @@
     "team": "Tổ bê tông số 2",
     "unit": "m³",
     "contractQty": 78220,
-    "unitPrice": 2650000,
+    "unitPrice": 2229782,
     "actualQty": 29539.3,
     "plannedStart": "2026-08-16",
     "plannedEnd": "2027-02-28",
@@ -3220,7 +3566,11 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p04-011",
+      "el-p04-012"
+    ]
   },
   {
     "id": "t-p04-009",
@@ -3234,7 +3584,7 @@
     "team": "Tổ hoàn thiện số 1",
     "unit": "m",
     "contractQty": 115700,
-    "unitPrice": 165000,
+    "unitPrice": 163575,
     "actualQty": 46938.7,
     "plannedStart": "2026-10-01",
     "plannedEnd": "2027-04-03",
@@ -3242,7 +3592,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p04-014"
+    ]
   },
   {
     "id": "t-p04-010",
@@ -3256,7 +3609,7 @@
     "team": "Tổ cống số 2",
     "unit": "m",
     "contractQty": 3540,
-    "unitPrice": 18500000,
+    "unitPrice": 19752111,
     "actualQty": 2656,
     "plannedStart": "2026-05-04",
     "plannedEnd": "2027-01-01",
@@ -3264,7 +3617,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p04-015"
+    ]
   },
   {
     "id": "t-p04-011",
@@ -3278,7 +3634,7 @@
     "team": "Tổ điện số 1",
     "unit": "bộ",
     "contractQty": 415,
-    "unitPrice": 92000000,
+    "unitPrice": 97237543,
     "actualQty": 0,
     "plannedStart": "2027-01-24",
     "plannedEnd": "2027-05-02",
@@ -3286,7 +3642,11 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p04-016",
+      "el-p04-017"
+    ]
   },
   {
     "id": "t-p04-012",
@@ -3300,7 +3660,7 @@
     "team": "Tổ hoàn thiện số 1",
     "unit": "m²",
     "contractQty": 40190,
-    "unitPrice": 285000,
+    "unitPrice": 296691,
     "actualQty": 0,
     "plannedStart": "2027-03-23",
     "plannedEnd": "2027-05-31",
@@ -3308,7 +3668,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p04-018"
+    ]
   },
   {
     "id": "t-p05-001",
@@ -3322,7 +3685,7 @@
     "team": "Tổ đất số 3",
     "unit": "m²",
     "contractQty": 287320,
-    "unitPrice": 18000,
+    "unitPrice": 17595,
     "actualQty": 287320,
     "plannedStart": "2026-03-01",
     "plannedEnd": "2026-04-08",
@@ -3330,7 +3693,10 @@
     "actualEnd": "2026-04-06",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p05-001"
+    ]
   },
   {
     "id": "t-p05-002",
@@ -3344,7 +3710,7 @@
     "team": "Tổ nề số 1",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 3879000000,
+    "unitPrice": 4078974524,
     "actualQty": 1,
     "plannedStart": "2026-03-09",
     "plannedEnd": "2026-04-23",
@@ -3352,7 +3718,10 @@
     "actualEnd": "2026-04-19",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p05-002"
+    ]
   },
   {
     "id": "t-p05-003",
@@ -3366,7 +3735,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 272200,
-    "unitPrice": 95000,
+    "unitPrice": 96227,
     "actualQty": 272200,
     "plannedStart": "2026-04-08",
     "plannedEnd": "2026-07-16",
@@ -3374,7 +3743,11 @@
     "actualEnd": "2026-07-15",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p05-003",
+      "el-p05-004"
+    ]
   },
   {
     "id": "t-p05-004",
@@ -3388,7 +3761,7 @@
     "team": "Tổ đất số 1",
     "unit": "m³",
     "contractQty": 192560,
-    "unitPrice": 235000,
+    "unitPrice": 237232,
     "actualQty": 192560,
     "plannedStart": "2026-05-31",
     "plannedEnd": "2026-10-15",
@@ -3396,7 +3769,10 @@
     "actualEnd": "2026-10-09",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p05-005"
+    ]
   },
   {
     "id": "t-p05-005",
@@ -3410,7 +3786,7 @@
     "team": "Tổ máy số 1",
     "unit": "m²",
     "contractQty": 461760,
-    "unitPrice": 42000,
+    "unitPrice": 43563,
     "actualQty": 346763.1,
     "plannedStart": "2026-08-31",
     "plannedEnd": "2026-11-30",
@@ -3418,7 +3794,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p05-006"
+    ]
   },
   {
     "id": "t-p05-006",
@@ -3432,7 +3811,7 @@
     "team": "Tổ móng đường số 2",
     "unit": "m³",
     "contractQty": 136750,
-    "unitPrice": 520000,
+    "unitPrice": 386002,
     "actualQty": 25726.8,
     "plannedStart": "2026-10-15",
     "plannedEnd": "2027-03-17",
@@ -3440,7 +3819,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p05-007"
+    ]
   },
   {
     "id": "t-p05-007",
@@ -3454,7 +3836,7 @@
     "team": "Tổ móng đường số 2",
     "unit": "m³",
     "contractQty": 82880,
-    "unitPrice": 780000,
+    "unitPrice": 765937,
     "actualQty": 0,
     "plannedStart": "2027-01-15",
     "plannedEnd": "2027-06-01",
@@ -3462,7 +3844,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p05-010"
+    ]
   },
   {
     "id": "t-p05-008",
@@ -3476,7 +3861,7 @@
     "team": "Tổ bê tông số 2",
     "unit": "m³",
     "contractQty": 92700,
-    "unitPrice": 2650000,
+    "unitPrice": 2702502,
     "actualQty": 0,
     "plannedStart": "2027-03-17",
     "plannedEnd": "2027-11-30",
@@ -3484,7 +3869,12 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p05-011",
+      "el-p05-012",
+      "el-p05-013"
+    ]
   },
   {
     "id": "t-p05-009",
@@ -3498,7 +3888,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m",
     "contractQty": 137130,
-    "unitPrice": 165000,
+    "unitPrice": 160784,
     "actualQty": 0,
     "plannedStart": "2027-05-16",
     "plannedEnd": "2028-01-15",
@@ -3506,7 +3896,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p05-014"
+    ]
   },
   {
     "id": "t-p05-010",
@@ -3520,7 +3913,7 @@
     "team": "Tổ cống số 3",
     "unit": "m",
     "contractQty": 4190,
-    "unitPrice": 18500000,
+    "unitPrice": 18950014,
     "actualQty": 185.2,
     "plannedStart": "2026-10-31",
     "plannedEnd": "2027-09-15",
@@ -3528,7 +3921,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p05-015"
+    ]
   },
   {
     "id": "t-p05-011",
@@ -3542,7 +3938,7 @@
     "team": "Tổ điện số 3",
     "unit": "bộ",
     "contractQty": 492,
-    "unitPrice": 92000000,
+    "unitPrice": 93908654,
     "actualQty": 0,
     "plannedStart": "2027-10-16",
     "plannedEnd": "2028-02-22",
@@ -3550,7 +3946,11 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p05-016",
+      "el-p05-017"
+    ]
   },
   {
     "id": "t-p05-012",
@@ -3564,7 +3964,7 @@
     "team": "Tổ hoàn thiện số 2",
     "unit": "m²",
     "contractQty": 47630,
-    "unitPrice": 285000,
+    "unitPrice": 281766,
     "actualQty": 0,
     "plannedStart": "2027-12-31",
     "plannedEnd": "2028-03-31",
@@ -3572,7 +3972,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p05-018"
+    ]
   },
   {
     "id": "t-p06-001",
@@ -3586,7 +3989,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 40730,
-    "unitPrice": 125000,
+    "unitPrice": 105450,
     "actualQty": 40730,
     "plannedStart": "2025-08-01",
     "plannedEnd": "2025-09-06",
@@ -3594,7 +3997,10 @@
     "actualEnd": "2025-09-03",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p06-001"
+    ]
   },
   {
     "id": "t-p06-002",
@@ -3608,7 +4014,7 @@
     "team": "Tổ nề số 1",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 2545000000,
+    "unitPrice": 2494138153,
     "actualQty": 1,
     "plannedStart": "2025-08-13",
     "plannedEnd": "2025-09-12",
@@ -3616,7 +4022,10 @@
     "actualEnd": "2025-09-10",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p06-003"
+    ]
   },
   {
     "id": "t-p06-003",
@@ -3630,7 +4039,7 @@
     "team": "Tổ cọc số 1",
     "unit": "m",
     "contractQty": 29880,
-    "unitPrice": 1420000,
+    "unitPrice": 1387107,
     "actualQty": 29880,
     "plannedStart": "2025-09-06",
     "plannedEnd": "2025-11-18",
@@ -3638,7 +4047,10 @@
     "actualEnd": "2025-11-19",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p06-004"
+    ]
   },
   {
     "id": "t-p06-004",
@@ -3652,7 +4064,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 71910,
-    "unitPrice": 118000,
+    "unitPrice": 108362,
     "actualQty": 71910,
     "plannedStart": "2025-10-31",
     "plannedEnd": "2025-12-13",
@@ -3660,7 +4072,10 @@
     "actualEnd": "2025-12-07",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p06-005"
+    ]
   },
   {
     "id": "t-p06-005",
@@ -3674,7 +4089,7 @@
     "team": "Tổ bê tông số 1",
     "unit": "m³",
     "contractQty": 10830,
-    "unitPrice": 2350000,
+    "unitPrice": 1775293,
     "actualQty": 10830,
     "plannedStart": "2025-11-30",
     "plannedEnd": "2026-02-11",
@@ -3682,7 +4097,10 @@
     "actualEnd": "2026-02-09",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p06-007"
+    ]
   },
   {
     "id": "t-p06-006",
@@ -3696,7 +4114,7 @@
     "team": "Tổ bê tông số 3",
     "unit": "m³",
     "contractQty": 32320,
-    "unitPrice": 3150000,
+    "unitPrice": 3316125,
     "actualQty": 32320,
     "plannedStart": "2026-01-30",
     "plannedEnd": "2026-08-12",
@@ -3704,7 +4122,12 @@
     "actualEnd": "2026-08-11",
     "status": "hoan_thanh",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p06-010",
+      "el-p06-011",
+      "el-p06-012"
+    ]
   },
   {
     "id": "t-p06-007",
@@ -3718,7 +4141,7 @@
     "team": "Tổ nề số 2",
     "unit": "m³",
     "contractQty": 18860,
-    "unitPrice": 1350000,
+    "unitPrice": 1048066,
     "actualQty": 18860,
     "plannedStart": "2026-05-01",
     "plannedEnd": "2026-09-30",
@@ -3726,7 +4149,10 @@
     "actualEnd": "2026-10-01",
     "status": "hoan_thanh",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p06-013"
+    ]
   },
   {
     "id": "t-p06-008",
@@ -3740,7 +4166,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m²",
     "contractQty": 229320,
-    "unitPrice": 185000,
+    "unitPrice": 190999,
     "actualQty": 137429.9,
     "plannedStart": "2026-07-31",
     "plannedEnd": "2027-01-17",
@@ -3748,7 +4174,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p06-016"
+    ]
   },
   {
     "id": "t-p06-009",
@@ -3762,7 +4191,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m²",
     "contractQty": 97900,
-    "unitPrice": 520000,
+    "unitPrice": 525186,
     "actualQty": 58572.3,
     "plannedStart": "2026-08-31",
     "plannedEnd": "2027-01-29",
@@ -3770,7 +4199,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p06-017"
+    ]
   },
   {
     "id": "t-p06-010",
@@ -3784,7 +4216,7 @@
     "team": "Tổ điện nước số 2",
     "unit": "m² sàn",
     "contractQty": 54300,
-    "unitPrice": 1250000,
+    "unitPrice": 1103400,
     "actualQty": 34754.9,
     "plannedStart": "2026-07-01",
     "plannedEnd": "2027-02-10",
@@ -3792,7 +4224,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p06-018"
+    ]
   },
   {
     "id": "t-p06-011",
@@ -3806,7 +4241,7 @@
     "team": "Tổ đường số 3",
     "unit": "m²",
     "contractQty": 52210,
-    "unitPrice": 650000,
+    "unitPrice": 647381,
     "actualQty": 0,
     "plannedStart": "2026-12-24",
     "plannedEnd": "2027-03-13",
@@ -3814,7 +4249,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p06-020"
+    ]
   },
   {
     "id": "t-p06-012",
@@ -3828,7 +4266,7 @@
     "team": "Tổ cảnh quan số 3",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 13576000000,
+    "unitPrice": 14380172487,
     "actualQty": 0,
     "plannedStart": "2027-01-29",
     "plannedEnd": "2027-03-31",
@@ -3836,7 +4274,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p06-021"
+    ]
   },
   {
     "id": "t-p07-001",
@@ -3850,7 +4291,7 @@
     "team": "Tổ đất số 1",
     "unit": "m³",
     "contractQty": 27640,
-    "unitPrice": 125000,
+    "unitPrice": 130690,
     "actualQty": 27640,
     "plannedStart": "2025-12-01",
     "plannedEnd": "2026-01-05",
@@ -3858,7 +4299,11 @@
     "actualEnd": "2026-01-17",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p07-001",
+      "el-p07-002"
+    ]
   },
   {
     "id": "t-p07-002",
@@ -3872,7 +4317,7 @@
     "team": "Tổ nề số 3",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 1727000000,
+    "unitPrice": 1826825127,
     "actualQty": 1,
     "plannedStart": "2025-12-13",
     "plannedEnd": "2026-01-10",
@@ -3880,7 +4325,10 @@
     "actualEnd": "2026-01-08",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p07-003"
+    ]
   },
   {
     "id": "t-p07-003",
@@ -3894,7 +4342,7 @@
     "team": "Tổ cọc số 2",
     "unit": "m",
     "contractQty": 20270,
-    "unitPrice": 1420000,
+    "unitPrice": 1499838,
     "actualQty": 20270,
     "plannedStart": "2026-01-05",
     "plannedEnd": "2026-03-15",
@@ -3902,7 +4350,10 @@
     "actualEnd": "2026-03-19",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p07-004"
+    ]
   },
   {
     "id": "t-p07-004",
@@ -3916,7 +4367,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 48790,
-    "unitPrice": 118000,
+    "unitPrice": 101203,
     "actualQty": 48790,
     "plannedStart": "2026-02-25",
     "plannedEnd": "2026-04-07",
@@ -3924,7 +4375,10 @@
     "actualEnd": "2026-04-05",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p07-005"
+    ]
   },
   {
     "id": "t-p07-005",
@@ -3938,7 +4392,7 @@
     "team": "Tổ bê tông số 1",
     "unit": "m³",
     "contractQty": 7350,
-    "unitPrice": 2350000,
+    "unitPrice": 2374001,
     "actualQty": 7350,
     "plannedStart": "2026-03-26",
     "plannedEnd": "2026-06-03",
@@ -3946,7 +4400,12 @@
     "actualEnd": "2026-06-02",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p07-007",
+      "el-p07-008",
+      "el-p07-009"
+    ]
   },
   {
     "id": "t-p07-006",
@@ -3960,7 +4419,7 @@
     "team": "Tổ bê tông số 3",
     "unit": "m³",
     "contractQty": 21930,
-    "unitPrice": 3150000,
+    "unitPrice": 2491964,
     "actualQty": 18034.4,
     "plannedStart": "2026-05-23",
     "plannedEnd": "2026-08-04",
@@ -3968,7 +4427,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p07-010"
+    ]
   },
   {
     "id": "t-p07-007",
@@ -3982,7 +4444,7 @@
     "team": "Tổ nề số 3",
     "unit": "m³",
     "contractQty": 12790,
-    "unitPrice": 1350000,
+    "unitPrice": 1051828,
     "actualQty": 6843.9,
     "plannedStart": "2026-08-17",
     "plannedEnd": "2026-10-13",
@@ -3990,7 +4452,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p07-013"
+    ]
   },
   {
     "id": "t-p07-008",
@@ -4004,7 +4469,7 @@
     "team": "Tổ hoàn thiện số 2",
     "unit": "m²",
     "contractQty": 155610,
-    "unitPrice": 185000,
+    "unitPrice": 193426,
     "actualQty": 2527,
     "plannedStart": "2026-11-12",
     "plannedEnd": "2027-01-15",
@@ -4012,7 +4477,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p07-016"
+    ]
   },
   {
     "id": "t-p07-009",
@@ -4026,7 +4494,7 @@
     "team": "Tổ hoàn thiện số 1",
     "unit": "m²",
     "contractQty": 66430,
-    "unitPrice": 520000,
+    "unitPrice": 554309,
     "actualQty": 0,
     "plannedStart": "2026-12-10",
     "plannedEnd": "2027-05-03",
@@ -4034,7 +4502,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p07-017"
+    ]
   },
   {
     "id": "t-p07-010",
@@ -4048,7 +4519,7 @@
     "team": "Tổ điện nước số 3",
     "unit": "m² sàn",
     "contractQty": 36850,
-    "unitPrice": 1250000,
+    "unitPrice": 1216185,
     "actualQty": 4821.8,
     "plannedStart": "2026-10-14",
     "plannedEnd": "2027-01-07",
@@ -4056,7 +4527,11 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p07-018",
+      "el-p07-019"
+    ]
   },
   {
     "id": "t-p07-011",
@@ -4070,7 +4545,7 @@
     "team": "Tổ đường số 1",
     "unit": "m²",
     "contractQty": 35430,
-    "unitPrice": 650000,
+    "unitPrice": 656240,
     "actualQty": 0,
     "plannedStart": "2027-03-30",
     "plannedEnd": "2027-06-13",
@@ -4078,7 +4553,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p07-020"
+    ]
   },
   {
     "id": "t-p07-012",
@@ -4092,7 +4570,7 @@
     "team": "Tổ cảnh quan số 1",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 9212000000,
+    "unitPrice": 8987844369,
     "actualQty": 0,
     "plannedStart": "2027-05-03",
     "plannedEnd": "2027-06-30",
@@ -4100,7 +4578,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p07-021"
+    ]
   },
   {
     "id": "t-p08-001",
@@ -4114,7 +4595,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 18420,
-    "unitPrice": 125000,
+    "unitPrice": 125835,
     "actualQty": 18420,
     "plannedStart": "2025-03-01",
     "plannedEnd": "2025-04-10",
@@ -4122,7 +4603,11 @@
     "actualEnd": "2025-04-04",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p08-001",
+      "el-p08-002"
+    ]
   },
   {
     "id": "t-p08-002",
@@ -4136,7 +4621,7 @@
     "team": "Tổ nề số 3",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 1152000000,
+    "unitPrice": 1219605967,
     "actualQty": 1,
     "plannedStart": "2025-03-14",
     "plannedEnd": "2025-04-17",
@@ -4144,7 +4629,10 @@
     "actualEnd": "2025-04-15",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p08-003"
+    ]
   },
   {
     "id": "t-p08-003",
@@ -4158,7 +4646,7 @@
     "team": "Tổ cọc số 1",
     "unit": "m",
     "contractQty": 13520,
-    "unitPrice": 1420000,
+    "unitPrice": 1454333,
     "actualQty": 13520,
     "plannedStart": "2025-04-10",
     "plannedEnd": "2025-06-30",
@@ -4166,7 +4654,10 @@
     "actualEnd": "2025-06-29",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p08-004"
+    ]
   },
   {
     "id": "t-p08-004",
@@ -4180,7 +4671,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 32530,
-    "unitPrice": 118000,
+    "unitPrice": 96713,
     "actualQty": 32530,
     "plannedStart": "2025-06-10",
     "plannedEnd": "2025-07-26",
@@ -4188,7 +4679,10 @@
     "actualEnd": "2025-07-20",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p08-005"
+    ]
   },
   {
     "id": "t-p08-005",
@@ -4202,7 +4696,7 @@
     "team": "Tổ bê tông số 3",
     "unit": "m³",
     "contractQty": 4900,
-    "unitPrice": 2350000,
+    "unitPrice": 2172172,
     "actualQty": 4900,
     "plannedStart": "2025-07-13",
     "plannedEnd": "2025-10-01",
@@ -4210,7 +4704,11 @@
     "actualEnd": "2025-09-29",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p08-007",
+      "el-p08-009"
+    ]
   },
   {
     "id": "t-p08-006",
@@ -4224,7 +4722,7 @@
     "team": "Tổ bê tông số 3",
     "unit": "m³",
     "contractQty": 14620,
-    "unitPrice": 3150000,
+    "unitPrice": 3342474,
     "actualQty": 14620,
     "plannedStart": "2025-09-18",
     "plannedEnd": "2026-04-20",
@@ -4232,7 +4730,12 @@
     "actualEnd": "2026-04-16",
     "status": "hoan_thanh",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p08-010",
+      "el-p08-011",
+      "el-p08-012"
+    ]
   },
   {
     "id": "t-p08-007",
@@ -4246,7 +4749,7 @@
     "team": "Tổ nề số 2",
     "unit": "m³",
     "contractQty": 8530,
-    "unitPrice": 1350000,
+    "unitPrice": 1269694,
     "actualQty": 8530,
     "plannedStart": "2025-12-28",
     "plannedEnd": "2026-06-13",
@@ -4254,7 +4757,11 @@
     "actualEnd": "2026-06-09",
     "status": "hoan_thanh",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p08-013",
+      "el-p08-015"
+    ]
   },
   {
     "id": "t-p08-008",
@@ -4268,7 +4775,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m²",
     "contractQty": 103740,
-    "unitPrice": 185000,
+    "unitPrice": 191363,
     "actualQty": 103740,
     "plannedStart": "2026-04-07",
     "plannedEnd": "2026-10-12",
@@ -4276,7 +4783,10 @@
     "actualEnd": "2026-10-09",
     "status": "hoan_thanh",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p08-016"
+    ]
   },
   {
     "id": "t-p08-009",
@@ -4290,7 +4800,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m²",
     "contractQty": 44290,
-    "unitPrice": 520000,
+    "unitPrice": 533073,
     "actualQty": 44290,
     "plannedStart": "2026-05-11",
     "plannedEnd": "2026-10-25",
@@ -4298,7 +4808,10 @@
     "actualEnd": "2026-10-23",
     "status": "hoan_thanh",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p08-017"
+    ]
   },
   {
     "id": "t-p08-010",
@@ -4312,7 +4825,7 @@
     "team": "Tổ điện nước số 1",
     "unit": "m² sàn",
     "contractQty": 24570,
-    "unitPrice": 1250000,
+    "unitPrice": 1247849,
     "actualQty": 24570,
     "plannedStart": "2026-03-05",
     "plannedEnd": "2026-11-07",
@@ -4320,7 +4833,11 @@
     "actualEnd": "2026-11-03",
     "status": "hoan_thanh",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p08-018",
+      "el-p08-019"
+    ]
   },
   {
     "id": "t-p08-011",
@@ -4334,7 +4851,7 @@
     "team": "Tổ đường số 2",
     "unit": "m²",
     "contractQty": 23620,
-    "unitPrice": 650000,
+    "unitPrice": 646411,
     "actualQty": 23620,
     "plannedStart": "2026-09-15",
     "plannedEnd": "2026-12-11",
@@ -4342,7 +4859,10 @@
     "actualEnd": "2026-11-13",
     "status": "hoan_thanh",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p08-020"
+    ]
   },
   {
     "id": "t-p08-012",
@@ -4356,7 +4876,7 @@
     "team": "Tổ cảnh quan số 1",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 6141000000,
+    "unitPrice": 5986990870,
     "actualQty": 0.1,
     "plannedStart": "2026-10-25",
     "plannedEnd": "2026-12-31",
@@ -4364,7 +4884,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p08-021"
+    ]
   },
   {
     "id": "t-p09-001",
@@ -4378,7 +4901,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 31030,
-    "unitPrice": 125000,
+    "unitPrice": 113823,
     "actualQty": 31030,
     "plannedStart": "2025-10-01",
     "plannedEnd": "2025-11-05",
@@ -4386,7 +4909,10 @@
     "actualEnd": "2025-11-03",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p09-001"
+    ]
   },
   {
     "id": "t-p09-002",
@@ -4400,7 +4926,7 @@
     "team": "Tổ nề số 2",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 1939000000,
+    "unitPrice": 2023186658,
     "actualQty": 1,
     "plannedStart": "2025-10-13",
     "plannedEnd": "2025-11-10",
@@ -4408,7 +4934,10 @@
     "actualEnd": "2025-11-10",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p09-003"
+    ]
   },
   {
     "id": "t-p09-003",
@@ -4422,7 +4951,7 @@
     "team": "Tổ cọc số 1",
     "unit": "m",
     "contractQty": 22760,
-    "unitPrice": 1420000,
+    "unitPrice": 1385530,
     "actualQty": 22760,
     "plannedStart": "2025-11-05",
     "plannedEnd": "2026-01-13",
@@ -4430,7 +4959,10 @@
     "actualEnd": "2026-01-23",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p09-004"
+    ]
   },
   {
     "id": "t-p09-004",
@@ -4444,7 +4976,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 54790,
-    "unitPrice": 118000,
+    "unitPrice": 125836,
     "actualQty": 54790,
     "plannedStart": "2025-12-26",
     "plannedEnd": "2026-02-05",
@@ -4452,7 +4984,11 @@
     "actualEnd": "2026-02-10",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p09-005",
+      "el-p09-006"
+    ]
   },
   {
     "id": "t-p09-005",
@@ -4466,7 +5002,7 @@
     "team": "Tổ bê tông số 2",
     "unit": "m³",
     "contractQty": 8250,
-    "unitPrice": 2350000,
+    "unitPrice": 2182870,
     "actualQty": 8250,
     "plannedStart": "2026-01-24",
     "plannedEnd": "2026-04-03",
@@ -4474,7 +5010,11 @@
     "actualEnd": "2026-04-03",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p09-007",
+      "el-p09-008"
+    ]
   },
   {
     "id": "t-p09-006",
@@ -4488,7 +5028,7 @@
     "team": "Tổ bê tông số 2",
     "unit": "m³",
     "contractQty": 24630,
-    "unitPrice": 3150000,
+    "unitPrice": 2332151,
     "actualQty": 24630,
     "plannedStart": "2026-03-23",
     "plannedEnd": "2026-09-23",
@@ -4496,7 +5036,10 @@
     "actualEnd": "2026-09-25",
     "status": "hoan_thanh",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p09-010"
+    ]
   },
   {
     "id": "t-p09-007",
@@ -4510,7 +5053,7 @@
     "team": "Tổ nề số 1",
     "unit": "m³",
     "contractQty": 14370,
-    "unitPrice": 1350000,
+    "unitPrice": 1239879,
     "actualQty": 11122.6,
     "plannedStart": "2026-06-17",
     "plannedEnd": "2026-11-08",
@@ -4518,7 +5061,11 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p09-013",
+      "el-p09-015"
+    ]
   },
   {
     "id": "t-p09-008",
@@ -4532,7 +5079,7 @@
     "team": "Tổ hoàn thiện số 1",
     "unit": "m²",
     "contractQty": 174720,
-    "unitPrice": 185000,
+    "unitPrice": 191605,
     "actualQty": 53906.4,
     "plannedStart": "2026-09-12",
     "plannedEnd": "2026-12-06",
@@ -4540,7 +5087,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p09-016"
+    ]
   },
   {
     "id": "t-p09-009",
@@ -4554,7 +5104,7 @@
     "team": "Tổ hoàn thiện số 1",
     "unit": "m²",
     "contractQty": 74590,
-    "unitPrice": 520000,
+    "unitPrice": 527734,
     "actualQty": 14102.9,
     "plannedStart": "2026-10-10",
     "plannedEnd": "2026-12-25",
@@ -4562,7 +5112,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p09-017"
+    ]
   },
   {
     "id": "t-p09-010",
@@ -4576,7 +5129,7 @@
     "team": "Tổ điện nước số 1",
     "unit": "m² sàn",
     "contractQty": 41370,
-    "unitPrice": 1250000,
+    "unitPrice": 1056318,
     "actualQty": 13828.4,
     "plannedStart": "2026-08-14",
     "plannedEnd": "2026-12-05",
@@ -4584,7 +5137,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p09-018"
+    ]
   },
   {
     "id": "t-p09-011",
@@ -4598,7 +5154,7 @@
     "team": "Tổ đường số 3",
     "unit": "m²",
     "contractQty": 39780,
-    "unitPrice": 650000,
+    "unitPrice": 664491,
     "actualQty": 0,
     "plannedStart": "2027-01-28",
     "plannedEnd": "2027-04-13",
@@ -4606,7 +5162,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p09-020"
+    ]
   },
   {
     "id": "t-p09-012",
@@ -4620,7 +5179,7 @@
     "team": "Tổ cảnh quan số 1",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 10343000000,
+    "unitPrice": 11042352882,
     "actualQty": 0,
     "plannedStart": "2027-03-03",
     "plannedEnd": "2027-04-30",
@@ -4628,7 +5187,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p09-021"
+    ]
   },
   {
     "id": "t-p11-001",
@@ -4642,7 +5204,7 @@
     "team": "Tổ đất số 1",
     "unit": "m³",
     "contractQty": 113480,
-    "unitPrice": 230000,
+    "unitPrice": 239537,
     "actualQty": 113480,
     "plannedStart": "2025-01-15",
     "plannedEnd": "2025-06-12",
@@ -4650,7 +5212,11 @@
     "actualEnd": "2025-06-12",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p11-001",
+      "el-p11-002"
+    ]
   },
   {
     "id": "t-p11-002",
@@ -4664,7 +5230,7 @@
     "team": "Tổ móng đường số 3",
     "unit": "m³",
     "contractQty": 56860,
-    "unitPrice": 510000,
+    "unitPrice": 539384,
     "actualQty": 56860,
     "plannedStart": "2025-05-13",
     "plannedEnd": "2025-10-08",
@@ -4672,7 +5238,12 @@
     "actualEnd": "2025-10-09",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p11-003",
+      "el-p11-004",
+      "el-p11-005"
+    ]
   },
   {
     "id": "t-p11-003",
@@ -4686,7 +5257,7 @@
     "team": "Tổ bê tông nhựa số 1",
     "unit": "m²",
     "contractQty": 145000,
-    "unitPrice": 320000,
+    "unitPrice": 288854,
     "actualQty": 145000,
     "plannedStart": "2025-09-09",
     "plannedEnd": "2026-04-04",
@@ -4694,7 +5265,11 @@
     "actualEnd": "2026-04-02",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p11-006",
+      "el-p11-008"
+    ]
   },
   {
     "id": "t-p11-004",
@@ -4708,7 +5283,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m",
     "contractQty": 25780,
-    "unitPrice": 450000,
+    "unitPrice": 447646,
     "actualQty": 25780,
     "plannedStart": "2025-12-07",
     "plannedEnd": "2026-05-04",
@@ -4716,7 +5291,10 @@
     "actualEnd": "2026-05-04",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p11-009"
+    ]
   },
   {
     "id": "t-p11-005",
@@ -4730,7 +5308,7 @@
     "team": "Tổ điện số 3",
     "unit": "bộ",
     "contractQty": 458,
-    "unitPrice": 38000000,
+    "unitPrice": 32778373,
     "actualQty": 458,
     "plannedStart": "2026-03-05",
     "plannedEnd": "2026-07-14",
@@ -4738,7 +5316,10 @@
     "actualEnd": "2026-07-11",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p11-010"
+    ]
   },
   {
     "id": "t-p11-006",
@@ -4752,7 +5333,7 @@
     "team": "Tổ cảnh quan số 3",
     "unit": "m²",
     "contractQty": 69050,
-    "unitPrice": 210000,
+    "unitPrice": 204710,
     "actualQty": 69050,
     "plannedStart": "2026-06-02",
     "plannedEnd": "2026-08-30",
@@ -4760,7 +5341,11 @@
     "actualEnd": "2026-08-28",
     "status": "hoan_thanh",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p11-012",
+      "el-p11-013"
+    ]
   },
   {
     "id": "t-p12-001",
@@ -4774,7 +5359,7 @@
     "team": "Tổ đất số 1",
     "unit": "m²",
     "contractQty": 305270,
-    "unitPrice": 18000,
+    "unitPrice": 18566,
     "actualQty": 305270,
     "plannedStart": "2025-12-01",
     "plannedEnd": "2026-01-02",
@@ -4782,7 +5367,10 @@
     "actualEnd": "2025-12-30",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p12-001"
+    ]
   },
   {
     "id": "t-p12-002",
@@ -4796,7 +5384,7 @@
     "team": "Tổ nề số 3",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 4121000000,
+    "unitPrice": 4041531486,
     "actualQty": 1,
     "plannedStart": "2025-12-07",
     "plannedEnd": "2026-01-15",
@@ -4804,7 +5392,10 @@
     "actualEnd": "2026-01-12",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p12-002"
+    ]
   },
   {
     "id": "t-p12-003",
@@ -4818,7 +5409,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 289210,
-    "unitPrice": 95000,
+    "unitPrice": 97199,
     "actualQty": 289210,
     "plannedStart": "2026-01-02",
     "plannedEnd": "2026-03-26",
@@ -4826,7 +5417,11 @@
     "actualEnd": "2026-03-23",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p12-003",
+      "el-p12-004"
+    ]
   },
   {
     "id": "t-p12-004",
@@ -4840,7 +5435,7 @@
     "team": "Tổ đất số 1",
     "unit": "m³",
     "contractQty": 204600,
-    "unitPrice": 235000,
+    "unitPrice": 243542,
     "actualQty": 204600,
     "plannedStart": "2026-02-16",
     "plannedEnd": "2026-06-10",
@@ -4848,7 +5443,10 @@
     "actualEnd": "2026-06-07",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p12-005"
+    ]
   },
   {
     "id": "t-p12-005",
@@ -4862,7 +5460,7 @@
     "team": "Tổ máy số 3",
     "unit": "m²",
     "contractQty": 490620,
-    "unitPrice": 42000,
+    "unitPrice": 43078,
     "actualQty": 490620,
     "plannedStart": "2026-05-03",
     "plannedEnd": "2026-07-19",
@@ -4870,7 +5468,10 @@
     "actualEnd": "2026-07-19",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p12-006"
+    ]
   },
   {
     "id": "t-p12-006",
@@ -4884,7 +5485,7 @@
     "team": "Tổ móng đường số 2",
     "unit": "m³",
     "contractQty": 145300,
-    "unitPrice": 520000,
+    "unitPrice": 536592,
     "actualQty": 145300,
     "plannedStart": "2026-06-10",
     "plannedEnd": "2026-10-16",
@@ -4892,7 +5493,12 @@
     "actualEnd": "2026-10-11",
     "status": "hoan_thanh",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p12-007",
+      "el-p12-008",
+      "el-p12-009"
+    ]
   },
   {
     "id": "t-p12-007",
@@ -4906,7 +5512,7 @@
     "team": "Tổ móng đường số 2",
     "unit": "m³",
     "contractQty": 88060,
-    "unitPrice": 780000,
+    "unitPrice": 813626,
     "actualQty": 61047.4,
     "plannedStart": "2026-08-26",
     "plannedEnd": "2026-11-26",
@@ -4914,7 +5520,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p12-010"
+    ]
   },
   {
     "id": "t-p12-008",
@@ -4928,15 +5537,19 @@
     "team": "Tổ bê tông số 3",
     "unit": "m³",
     "contractQty": 98490,
-    "unitPrice": 2650000,
-    "actualQty": 48720.0,
+    "unitPrice": 2571548,
+    "actualQty": 48720,
     "plannedStart": "2026-10-16",
     "plannedEnd": "2027-04-07",
     "actualStart": "2026-10-21",
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p12-011",
+      "el-p12-013"
+    ]
   },
   {
     "id": "t-p12-009",
@@ -4950,7 +5563,7 @@
     "team": "Tổ hoàn thiện số 2",
     "unit": "m",
     "contractQty": 145700,
-    "unitPrice": 165000,
+    "unitPrice": 166972,
     "actualQty": 0,
     "plannedStart": "2026-12-06",
     "plannedEnd": "2027-06-28",
@@ -4958,7 +5571,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p12-014"
+    ]
   },
   {
     "id": "t-p12-010",
@@ -4972,7 +5588,7 @@
     "team": "Tổ cống số 1",
     "unit": "m",
     "contractQty": 4460,
-    "unitPrice": 18500000,
+    "unitPrice": 18422765,
     "actualQty": 2387.5,
     "plannedStart": "2026-06-23",
     "plannedEnd": "2027-01-22",
@@ -4980,7 +5596,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p12-015"
+    ]
   },
   {
     "id": "t-p12-011",
@@ -4994,7 +5613,7 @@
     "team": "Tổ điện số 3",
     "unit": "bộ",
     "contractQty": 523,
-    "unitPrice": 92000000,
+    "unitPrice": 84485887,
     "actualQty": 0,
     "plannedStart": "2027-04-13",
     "plannedEnd": "2027-07-30",
@@ -5002,7 +5621,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p12-016"
+    ]
   },
   {
     "id": "t-p12-012",
@@ -5016,7 +5638,7 @@
     "team": "Tổ hoàn thiện số 1",
     "unit": "m²",
     "contractQty": 50610,
-    "unitPrice": 285000,
+    "unitPrice": 303972,
     "actualQty": 0,
     "plannedStart": "2027-06-15",
     "plannedEnd": "2027-08-31",
@@ -5024,7 +5646,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p12-018"
+    ]
   },
   {
     "id": "t-p13-001",
@@ -5038,7 +5663,7 @@
     "team": "Tổ đất số 1",
     "unit": "m³",
     "contractQty": 25700,
-    "unitPrice": 125000,
+    "unitPrice": 106056,
     "actualQty": 25700,
     "plannedStart": "2026-01-15",
     "plannedEnd": "2026-02-18",
@@ -5046,7 +5671,10 @@
     "actualEnd": "2026-02-17",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p13-001"
+    ]
   },
   {
     "id": "t-p13-002",
@@ -5060,7 +5688,7 @@
     "team": "Tổ nề số 3",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 1606000000,
+    "unitPrice": 1625728065,
     "actualQty": 1,
     "plannedStart": "2026-01-26",
     "plannedEnd": "2026-02-23",
@@ -5068,7 +5696,10 @@
     "actualEnd": "2026-02-21",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p13-003"
+    ]
   },
   {
     "id": "t-p13-003",
@@ -5082,7 +5713,7 @@
     "team": "Tổ cọc số 3",
     "unit": "m",
     "contractQty": 18850,
-    "unitPrice": 1420000,
+    "unitPrice": 1429457,
     "actualQty": 18850,
     "plannedStart": "2026-02-18",
     "plannedEnd": "2026-04-26",
@@ -5090,7 +5721,10 @@
     "actualEnd": "2026-04-27",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p13-004"
+    ]
   },
   {
     "id": "t-p13-004",
@@ -5104,7 +5738,7 @@
     "team": "Tổ đất số 1",
     "unit": "m³",
     "contractQty": 45370,
-    "unitPrice": 118000,
+    "unitPrice": 115765,
     "actualQty": 45370,
     "plannedStart": "2026-04-09",
     "plannedEnd": "2026-05-19",
@@ -5112,7 +5746,11 @@
     "actualEnd": "2026-05-13",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p13-005",
+      "el-p13-006"
+    ]
   },
   {
     "id": "t-p13-005",
@@ -5126,7 +5764,7 @@
     "team": "Tổ bê tông số 2",
     "unit": "m³",
     "contractQty": 6830,
-    "unitPrice": 2350000,
+    "unitPrice": 2300372,
     "actualQty": 6830,
     "plannedStart": "2026-05-07",
     "plannedEnd": "2026-07-14",
@@ -5134,7 +5772,12 @@
     "actualEnd": "2026-07-11",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p13-007",
+      "el-p13-008",
+      "el-p13-009"
+    ]
   },
   {
     "id": "t-p13-006",
@@ -5148,7 +5791,7 @@
     "team": "Tổ bê tông số 1",
     "unit": "m³",
     "contractQty": 20390,
-    "unitPrice": 3150000,
+    "unitPrice": 2655558,
     "actualQty": 14929,
     "plannedStart": "2026-07-03",
     "plannedEnd": "2026-10-10",
@@ -5156,7 +5799,11 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p13-010",
+      "el-p13-012"
+    ]
   },
   {
     "id": "t-p13-007",
@@ -5170,7 +5817,7 @@
     "team": "Tổ nề số 3",
     "unit": "m³",
     "contractQty": 11900,
-    "unitPrice": 1350000,
+    "unitPrice": 1127912,
     "actualQty": 4396.1,
     "plannedStart": "2026-09-25",
     "plannedEnd": "2026-12-11",
@@ -5178,7 +5825,11 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p13-013",
+      "el-p13-014"
+    ]
   },
   {
     "id": "t-p13-008",
@@ -5192,7 +5843,7 @@
     "team": "Tổ hoàn thiện số 1",
     "unit": "m²",
     "contractQty": 144690,
-    "unitPrice": 185000,
+    "unitPrice": 189785,
     "actualQty": 0,
     "plannedStart": "2026-12-18",
     "plannedEnd": "2027-05-25",
@@ -5200,7 +5851,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p13-016"
+    ]
   },
   {
     "id": "t-p13-009",
@@ -5214,7 +5868,7 @@
     "team": "Tổ hoàn thiện số 2",
     "unit": "m²",
     "contractQty": 61770,
-    "unitPrice": 520000,
+    "unitPrice": 551154,
     "actualQty": 0,
     "plannedStart": "2027-01-15",
     "plannedEnd": "2027-06-05",
@@ -5222,7 +5876,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p13-017"
+    ]
   },
   {
     "id": "t-p13-010",
@@ -5236,7 +5893,7 @@
     "team": "Tổ điện nước số 2",
     "unit": "m² sàn",
     "contractQty": 34260,
-    "unitPrice": 1250000,
+    "unitPrice": 1074762,
     "actualQty": 0,
     "plannedStart": "2026-11-20",
     "plannedEnd": "2027-06-16",
@@ -5244,7 +5901,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p13-018"
+    ]
   },
   {
     "id": "t-p13-011",
@@ -5258,7 +5918,7 @@
     "team": "Tổ đường số 2",
     "unit": "m²",
     "contractQty": 32940,
-    "unitPrice": 650000,
+    "unitPrice": 650294,
     "actualQty": 0,
     "plannedStart": "2027-05-02",
     "plannedEnd": "2027-07-14",
@@ -5266,7 +5926,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p13-020"
+    ]
   },
   {
     "id": "t-p13-012",
@@ -5280,7 +5943,7 @@
     "team": "Tổ cảnh quan số 3",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 8566000000,
+    "unitPrice": 8579725156,
     "actualQty": 0,
     "plannedStart": "2027-06-05",
     "plannedEnd": "2027-07-31",
@@ -5288,7 +5951,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p13-021"
+    ]
   },
   {
     "id": "t-p14-001",
@@ -5302,7 +5968,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 19200,
-    "unitPrice": 125000,
+    "unitPrice": 132631,
     "actualQty": 19200,
     "plannedStart": "2026-03-01",
     "plannedEnd": "2026-03-30",
@@ -5310,7 +5976,11 @@
     "actualEnd": "2026-03-29",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p14-001",
+      "el-p14-002"
+    ]
   },
   {
     "id": "t-p14-002",
@@ -5324,7 +5994,7 @@
     "team": "Tổ nề số 2",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 1200000000,
+    "unitPrice": 1207057202,
     "actualQty": 1,
     "plannedStart": "2026-03-11",
     "plannedEnd": "2026-04-04",
@@ -5332,7 +6002,10 @@
     "actualEnd": "2026-04-02",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p14-003"
+    ]
   },
   {
     "id": "t-p14-003",
@@ -5346,7 +6019,7 @@
     "team": "Tổ cọc số 3",
     "unit": "m",
     "contractQty": 14080,
-    "unitPrice": 1420000,
+    "unitPrice": 1428850,
     "actualQty": 14080,
     "plannedStart": "2026-03-30",
     "plannedEnd": "2026-05-27",
@@ -5354,7 +6027,10 @@
     "actualEnd": "2026-05-24",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p14-004"
+    ]
   },
   {
     "id": "t-p14-004",
@@ -5368,7 +6044,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 33900,
-    "unitPrice": 118000,
+    "unitPrice": 118798,
     "actualQty": 33900,
     "plannedStart": "2026-05-13",
     "plannedEnd": "2026-06-16",
@@ -5376,7 +6052,11 @@
     "actualEnd": "2026-06-14",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p14-005",
+      "el-p14-006"
+    ]
   },
   {
     "id": "t-p14-005",
@@ -5390,7 +6070,7 @@
     "team": "Tổ bê tông số 2",
     "unit": "m³",
     "contractQty": 5110,
-    "unitPrice": 2350000,
+    "unitPrice": 2031935,
     "actualQty": 5110,
     "plannedStart": "2026-06-06",
     "plannedEnd": "2026-08-04",
@@ -5398,7 +6078,11 @@
     "actualEnd": "2026-08-01",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p14-007",
+      "el-p14-009"
+    ]
   },
   {
     "id": "t-p14-006",
@@ -5412,7 +6096,7 @@
     "team": "Tổ bê tông số 3",
     "unit": "m³",
     "contractQty": 15240,
-    "unitPrice": 3150000,
+    "unitPrice": 2423403,
     "actualQty": 11678,
     "plannedStart": "2026-07-25",
     "plannedEnd": "2026-12-27",
@@ -5420,7 +6104,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p14-010"
+    ]
   },
   {
     "id": "t-p14-007",
@@ -5434,7 +6121,7 @@
     "team": "Tổ nề số 2",
     "unit": "m³",
     "contractQty": 8890,
-    "unitPrice": 1350000,
+    "unitPrice": 1215766,
     "actualQty": 2795.6,
     "plannedStart": "2026-10-06",
     "plannedEnd": "2027-02-04",
@@ -5442,7 +6129,11 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p14-013",
+      "el-p14-014"
+    ]
   },
   {
     "id": "t-p14-008",
@@ -5456,7 +6147,7 @@
     "team": "Tổ hoàn thiện số 1",
     "unit": "m²",
     "contractQty": 108110,
-    "unitPrice": 185000,
+    "unitPrice": 181048,
     "actualQty": 0,
     "plannedStart": "2026-12-18",
     "plannedEnd": "2027-05-03",
@@ -5464,7 +6155,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p14-016"
+    ]
   },
   {
     "id": "t-p14-009",
@@ -5478,7 +6172,7 @@
     "team": "Tổ hoàn thiện số 2",
     "unit": "m²",
     "contractQty": 46150,
-    "unitPrice": 520000,
+    "unitPrice": 508804,
     "actualQty": 0,
     "plannedStart": "2027-01-11",
     "plannedEnd": "2027-05-12",
@@ -5486,7 +6180,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p14-017"
+    ]
   },
   {
     "id": "t-p14-010",
@@ -5500,7 +6197,7 @@
     "team": "Tổ điện nước số 1",
     "unit": "m² sàn",
     "contractQty": 25600,
-    "unitPrice": 1250000,
+    "unitPrice": 1056803,
     "actualQty": 0,
     "plannedStart": "2026-11-23",
     "plannedEnd": "2027-05-22",
@@ -5508,7 +6205,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p14-018"
+    ]
   },
   {
     "id": "t-p14-011",
@@ -5522,7 +6222,7 @@
     "team": "Tổ đường số 2",
     "unit": "m²",
     "contractQty": 24620,
-    "unitPrice": 650000,
+    "unitPrice": 640101,
     "actualQty": 0,
     "plannedStart": "2027-04-13",
     "plannedEnd": "2027-06-15",
@@ -5530,7 +6230,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p14-020"
+    ]
   },
   {
     "id": "t-p14-012",
@@ -5544,7 +6247,7 @@
     "team": "Tổ cảnh quan số 2",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 6400000000,
+    "unitPrice": 6676274700,
     "actualQty": 0,
     "plannedStart": "2027-05-12",
     "plannedEnd": "2027-06-30",
@@ -5552,7 +6255,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p14-021"
+    ]
   },
   {
     "id": "t-p15-001",
@@ -5566,7 +6272,7 @@
     "team": "Tổ đất số 2",
     "unit": "m²",
     "contractQty": 159370,
-    "unitPrice": 18000,
+    "unitPrice": 17959,
     "actualQty": 159370,
     "plannedStart": "2025-10-15",
     "plannedEnd": "2025-11-11",
@@ -5574,7 +6280,10 @@
     "actualEnd": "2025-11-10",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p15-001"
+    ]
   },
   {
     "id": "t-p15-002",
@@ -5588,7 +6297,7 @@
     "team": "Tổ nề số 2",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 2152000000,
+    "unitPrice": 2135148579,
     "actualQty": 1,
     "plannedStart": "2025-10-20",
     "plannedEnd": "2025-11-21",
@@ -5596,7 +6305,10 @@
     "actualEnd": "2025-11-19",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p15-002"
+    ]
   },
   {
     "id": "t-p15-003",
@@ -5610,7 +6322,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 150980,
-    "unitPrice": 95000,
+    "unitPrice": 84942,
     "actualQty": 150980,
     "plannedStart": "2025-11-11",
     "plannedEnd": "2026-01-19",
@@ -5618,7 +6330,10 @@
     "actualEnd": "2026-01-16",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p15-003"
+    ]
   },
   {
     "id": "t-p15-004",
@@ -5632,7 +6347,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 106810,
-    "unitPrice": 235000,
+    "unitPrice": 237110,
     "actualQty": 106810,
     "plannedStart": "2025-12-18",
     "plannedEnd": "2026-03-24",
@@ -5640,7 +6355,10 @@
     "actualEnd": "2026-03-18",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p15-005"
+    ]
   },
   {
     "id": "t-p15-005",
@@ -5654,7 +6372,7 @@
     "team": "Tổ máy số 1",
     "unit": "m²",
     "contractQty": 256130,
-    "unitPrice": 42000,
+    "unitPrice": 42107,
     "actualQty": 256130,
     "plannedStart": "2026-02-20",
     "plannedEnd": "2026-04-25",
@@ -5662,7 +6380,10 @@
     "actualEnd": "2026-04-20",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p15-006"
+    ]
   },
   {
     "id": "t-p15-006",
@@ -5676,7 +6397,7 @@
     "team": "Tổ móng đường số 2",
     "unit": "m³",
     "contractQty": 75850,
-    "unitPrice": 520000,
+    "unitPrice": 407602,
     "actualQty": 75850,
     "plannedStart": "2026-03-24",
     "plannedEnd": "2026-07-08",
@@ -5684,7 +6405,10 @@
     "actualEnd": "2026-07-02",
     "status": "hoan_thanh",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p15-007"
+    ]
   },
   {
     "id": "t-p15-007",
@@ -5698,7 +6422,7 @@
     "team": "Tổ móng đường số 3",
     "unit": "m³",
     "contractQty": 45970,
-    "unitPrice": 780000,
+    "unitPrice": 810713,
     "actualQty": 45970,
     "plannedStart": "2026-05-26",
     "plannedEnd": "2026-08-30",
@@ -5706,7 +6430,10 @@
     "actualEnd": "2026-08-26",
     "status": "hoan_thanh",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p15-010"
+    ]
   },
   {
     "id": "t-p15-008",
@@ -5720,7 +6447,7 @@
     "team": "Tổ bê tông số 1",
     "unit": "m³",
     "contractQty": 51420,
-    "unitPrice": 2650000,
+    "unitPrice": 2049172,
     "actualQty": 32884.4,
     "plannedStart": "2026-07-08",
     "plannedEnd": "2027-01-05",
@@ -5728,7 +6455,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p15-011"
+    ]
   },
   {
     "id": "t-p15-009",
@@ -5742,7 +6472,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m",
     "contractQty": 76060,
-    "unitPrice": 165000,
+    "unitPrice": 174374,
     "actualQty": 47550.7,
     "plannedStart": "2026-08-20",
     "plannedEnd": "2027-02-06",
@@ -5750,7 +6480,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p15-014"
+    ]
   },
   {
     "id": "t-p15-010",
@@ -5764,7 +6497,7 @@
     "team": "Tổ cống số 1",
     "unit": "m",
     "contractQty": 2330,
-    "unitPrice": 18500000,
+    "unitPrice": 19679304,
     "actualQty": 2330,
     "plannedStart": "2026-04-03",
     "plannedEnd": "2026-11-13",
@@ -5772,7 +6505,10 @@
     "actualEnd": "2026-11-12",
     "status": "hoan_thanh",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p15-015"
+    ]
   },
   {
     "id": "t-p15-011",
@@ -5786,7 +6522,7 @@
     "team": "Tổ điện số 3",
     "unit": "bộ",
     "contractQty": 273,
-    "unitPrice": 92000000,
+    "unitPrice": 81286961,
     "actualQty": 0,
     "plannedStart": "2026-12-04",
     "plannedEnd": "2027-03-04",
@@ -5794,7 +6530,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p15-016"
+    ]
   },
   {
     "id": "t-p15-012",
@@ -5808,7 +6547,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m²",
     "contractQty": 26420,
-    "unitPrice": 285000,
+    "unitPrice": 298875,
     "actualQty": 0,
     "plannedStart": "2027-01-26",
     "plannedEnd": "2027-03-31",
@@ -5816,7 +6555,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p15-018"
+    ]
   },
   {
     "id": "t-p16-001",
@@ -5830,7 +6572,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 22300,
-    "unitPrice": 125000,
+    "unitPrice": 114429,
     "actualQty": 22300,
     "plannedStart": "2026-02-01",
     "plannedEnd": "2026-03-09",
@@ -5838,7 +6580,10 @@
     "actualEnd": "2026-03-08",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p16-001"
+    ]
   },
   {
     "id": "t-p16-002",
@@ -5852,7 +6597,7 @@
     "team": "Tổ nề số 2",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 1394000000,
+    "unitPrice": 1487360383,
     "actualQty": 1,
     "plannedStart": "2026-02-13",
     "plannedEnd": "2026-03-15",
@@ -5860,7 +6605,10 @@
     "actualEnd": "2026-03-15",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p16-003"
+    ]
   },
   {
     "id": "t-p16-003",
@@ -5874,7 +6622,7 @@
     "team": "Tổ cọc số 2",
     "unit": "m",
     "contractQty": 16360,
-    "unitPrice": 1420000,
+    "unitPrice": 1430306,
     "actualQty": 16360,
     "plannedStart": "2026-03-09",
     "plannedEnd": "2026-05-21",
@@ -5882,7 +6630,10 @@
     "actualEnd": "2026-05-21",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p16-004"
+    ]
   },
   {
     "id": "t-p16-004",
@@ -5896,7 +6647,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 39380,
-    "unitPrice": 118000,
+    "unitPrice": 116492,
     "actualQty": 39380,
     "plannedStart": "2026-05-03",
     "plannedEnd": "2026-06-14",
@@ -5904,7 +6655,11 @@
     "actualEnd": "2026-06-14",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p16-005",
+      "el-p16-006"
+    ]
   },
   {
     "id": "t-p16-005",
@@ -5918,7 +6673,7 @@
     "team": "Tổ bê tông số 1",
     "unit": "m³",
     "contractQty": 5930,
-    "unitPrice": 2350000,
+    "unitPrice": 2189599,
     "actualQty": 5930,
     "plannedStart": "2026-06-02",
     "plannedEnd": "2026-08-14",
@@ -5926,7 +6681,11 @@
     "actualEnd": "2026-08-14",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p16-007",
+      "el-p16-008"
+    ]
   },
   {
     "id": "t-p16-006",
@@ -5940,7 +6699,7 @@
     "team": "Tổ bê tông số 1",
     "unit": "m³",
     "contractQty": 17700,
-    "unitPrice": 3150000,
+    "unitPrice": 2886844,
     "actualQty": 10367.6,
     "plannedStart": "2026-08-02",
     "plannedEnd": "2026-12-25",
@@ -5948,7 +6707,11 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p16-010",
+      "el-p16-012"
+    ]
   },
   {
     "id": "t-p16-007",
@@ -5962,7 +6725,7 @@
     "team": "Tổ nề số 1",
     "unit": "m³",
     "contractQty": 10330,
-    "unitPrice": 1350000,
+    "unitPrice": 1208566,
     "actualQty": 3448.6,
     "plannedStart": "2026-11-01",
     "plannedEnd": "2027-02-21",
@@ -5970,7 +6733,11 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p16-013",
+      "el-p16-015"
+    ]
   },
   {
     "id": "t-p16-008",
@@ -5984,7 +6751,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m²",
     "contractQty": 125580,
-    "unitPrice": 185000,
+    "unitPrice": 182869,
     "actualQty": 0,
     "plannedStart": "2027-01-31",
     "plannedEnd": "2027-07-19",
@@ -5992,7 +6759,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p16-016"
+    ]
   },
   {
     "id": "t-p16-009",
@@ -6006,7 +6776,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m²",
     "contractQty": 53610,
-    "unitPrice": 520000,
+    "unitPrice": 518997,
     "actualQty": 0,
     "plannedStart": "2027-03-02",
     "plannedEnd": "2027-07-31",
@@ -6014,7 +6784,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p16-017"
+    ]
   },
   {
     "id": "t-p16-010",
@@ -6028,7 +6801,7 @@
     "team": "Tổ điện nước số 2",
     "unit": "m² sàn",
     "contractQty": 29740,
-    "unitPrice": 1250000,
+    "unitPrice": 1021127,
     "actualQty": 0,
     "plannedStart": "2026-12-31",
     "plannedEnd": "2027-08-13",
@@ -6036,7 +6809,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p16-018"
+    ]
   },
   {
     "id": "t-p16-011",
@@ -6050,7 +6826,7 @@
     "team": "Tổ đường số 2",
     "unit": "m²",
     "contractQty": 28590,
-    "unitPrice": 650000,
+    "unitPrice": 682572,
     "actualQty": 0,
     "plannedStart": "2027-06-25",
     "plannedEnd": "2027-09-12",
@@ -6058,7 +6834,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p16-020"
+    ]
   },
   {
     "id": "t-p16-012",
@@ -6072,7 +6851,7 @@
     "team": "Tổ cảnh quan số 2",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 7434000000,
+    "unitPrice": 7562729317,
     "actualQty": 0,
     "plannedStart": "2027-07-31",
     "plannedEnd": "2027-09-30",
@@ -6080,7 +6859,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p16-021"
+    ]
   },
   {
     "id": "t-p17-001",
@@ -6094,7 +6876,7 @@
     "team": "Tổ đất số 1",
     "unit": "m²",
     "contractQty": 368130,
-    "unitPrice": 18000,
+    "unitPrice": 19051,
     "actualQty": 368130,
     "plannedStart": "2025-08-01",
     "plannedEnd": "2025-09-02",
@@ -6102,7 +6884,10 @@
     "actualEnd": "2025-08-28",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p17-001"
+    ]
   },
   {
     "id": "t-p17-002",
@@ -6116,7 +6901,7 @@
     "team": "Tổ nề số 1",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 4970000000,
+    "unitPrice": 5265822382,
     "actualQty": 1,
     "plannedStart": "2025-08-07",
     "plannedEnd": "2025-09-15",
@@ -6124,7 +6909,10 @@
     "actualEnd": "2025-09-12",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p17-002"
+    ]
   },
   {
     "id": "t-p17-003",
@@ -6138,7 +6926,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 348750,
-    "unitPrice": 95000,
+    "unitPrice": 81423,
     "actualQty": 348750,
     "plannedStart": "2025-09-02",
     "plannedEnd": "2025-11-24",
@@ -6146,7 +6934,10 @@
     "actualEnd": "2025-11-25",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p17-003"
+    ]
   },
   {
     "id": "t-p17-004",
@@ -6160,7 +6951,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 246720,
-    "unitPrice": 235000,
+    "unitPrice": 239173,
     "actualQty": 246720,
     "plannedStart": "2025-10-16",
     "plannedEnd": "2026-02-08",
@@ -6168,7 +6959,10 @@
     "actualEnd": "2026-02-07",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p17-005"
+    ]
   },
   {
     "id": "t-p17-005",
@@ -6182,7 +6976,7 @@
     "team": "Tổ máy số 1",
     "unit": "m²",
     "contractQty": 591630,
-    "unitPrice": 42000,
+    "unitPrice": 41743,
     "actualQty": 591630,
     "plannedStart": "2026-01-01",
     "plannedEnd": "2026-03-18",
@@ -6190,7 +6984,10 @@
     "actualEnd": "2026-03-18",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p17-006"
+    ]
   },
   {
     "id": "t-p17-006",
@@ -6204,7 +7001,7 @@
     "team": "Tổ móng đường số 3",
     "unit": "m³",
     "contractQty": 175210,
-    "unitPrice": 520000,
+    "unitPrice": 431992,
     "actualQty": 175210,
     "plannedStart": "2026-02-08",
     "plannedEnd": "2026-06-16",
@@ -6212,7 +7009,11 @@
     "actualEnd": "2026-06-16",
     "status": "hoan_thanh",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p17-007",
+      "el-p17-008"
+    ]
   },
   {
     "id": "t-p17-007",
@@ -6226,7 +7027,7 @@
     "team": "Tổ móng đường số 3",
     "unit": "m³",
     "contractQty": 106190,
-    "unitPrice": 780000,
+    "unitPrice": 796152,
     "actualQty": 106190,
     "plannedStart": "2026-04-26",
     "plannedEnd": "2026-08-18",
@@ -6234,7 +7035,10 @@
     "actualEnd": "2026-08-13",
     "status": "hoan_thanh",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p17-010"
+    ]
   },
   {
     "id": "t-p17-008",
@@ -6248,7 +7052,7 @@
     "team": "Tổ bê tông số 1",
     "unit": "m³",
     "contractQty": 118770,
-    "unitPrice": 2650000,
+    "unitPrice": 2643034,
     "actualQty": 80196.4,
     "plannedStart": "2026-06-16",
     "plannedEnd": "2027-01-18",
@@ -6256,7 +7060,12 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p17-011",
+      "el-p17-012",
+      "el-p17-013"
+    ]
   },
   {
     "id": "t-p17-009",
@@ -6270,7 +7079,7 @@
     "team": "Tổ hoàn thiện số 2",
     "unit": "m",
     "contractQty": 175700,
-    "unitPrice": 165000,
+    "unitPrice": 172918,
     "actualQty": 102063.9,
     "plannedStart": "2026-08-05",
     "plannedEnd": "2027-02-25",
@@ -6278,7 +7087,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p17-014"
+    ]
   },
   {
     "id": "t-p17-010",
@@ -6292,7 +7104,7 @@
     "team": "Tổ cống số 3",
     "unit": "m",
     "contractQty": 5370,
-    "unitPrice": 18500000,
+    "unitPrice": 19240152,
     "actualQty": 5370,
     "plannedStart": "2026-02-21",
     "plannedEnd": "2026-11-15",
@@ -6300,7 +7112,10 @@
     "actualEnd": "2026-11-11",
     "status": "hoan_thanh",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p17-015"
+    ]
   },
   {
     "id": "t-p17-011",
@@ -6314,7 +7129,7 @@
     "team": "Tổ điện số 1",
     "unit": "bộ",
     "contractQty": 630,
-    "unitPrice": 92000000,
+    "unitPrice": 94723736,
     "actualQty": 0,
     "plannedStart": "2026-12-11",
     "plannedEnd": "2027-03-29",
@@ -6322,7 +7137,11 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p17-016",
+      "el-p17-017"
+    ]
   },
   {
     "id": "t-p17-012",
@@ -6336,7 +7155,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m²",
     "contractQty": 61030,
-    "unitPrice": 285000,
+    "unitPrice": 285649,
     "actualQty": 0,
     "plannedStart": "2027-02-13",
     "plannedEnd": "2027-04-30",
@@ -6344,7 +7163,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p17-018"
+    ]
   },
   {
     "id": "t-p18-001",
@@ -6358,7 +7180,7 @@
     "team": "Tổ đất số 1",
     "unit": "m²",
     "contractQty": 408530,
-    "unitPrice": 18000,
+    "unitPrice": 18930,
     "actualQty": 408530,
     "plannedStart": "2025-11-01",
     "plannedEnd": "2025-12-14",
@@ -6366,7 +7188,10 @@
     "actualEnd": "2025-12-09",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p18-001"
+    ]
   },
   {
     "id": "t-p18-002",
@@ -6380,7 +7205,7 @@
     "team": "Tổ nề số 3",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 5515000000,
+    "unitPrice": 5630112597,
     "actualQty": 1,
     "plannedStart": "2025-11-10",
     "plannedEnd": "2025-12-31",
@@ -6388,7 +7213,10 @@
     "actualEnd": "2025-12-29",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p18-002"
+    ]
   },
   {
     "id": "t-p18-003",
@@ -6402,7 +7230,7 @@
     "team": "Tổ đất số 1",
     "unit": "m³",
     "contractQty": 387030,
-    "unitPrice": 95000,
+    "unitPrice": 98048,
     "actualQty": 387030,
     "plannedStart": "2025-12-14",
     "plannedEnd": "2026-04-03",
@@ -6410,7 +7238,11 @@
     "actualEnd": "2026-04-01",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p18-003",
+      "el-p18-004"
+    ]
   },
   {
     "id": "t-p18-004",
@@ -6424,7 +7256,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 273800,
-    "unitPrice": 235000,
+    "unitPrice": 240265,
     "actualQty": 273800,
     "plannedStart": "2026-02-11",
     "plannedEnd": "2026-07-14",
@@ -6432,7 +7264,10 @@
     "actualEnd": "2026-07-09",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p18-005"
+    ]
   },
   {
     "id": "t-p18-005",
@@ -6446,7 +7281,7 @@
     "team": "Tổ máy số 3",
     "unit": "m²",
     "contractQty": 656570,
-    "unitPrice": 42000,
+    "unitPrice": 41379,
     "actualQty": 656570,
     "plannedStart": "2026-05-24",
     "plannedEnd": "2026-09-03",
@@ -6454,7 +7289,10 @@
     "actualEnd": "2026-08-31",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p18-006"
+    ]
   },
   {
     "id": "t-p18-006",
@@ -6468,7 +7306,7 @@
     "team": "Tổ móng đường số 1",
     "unit": "m³",
     "contractQty": 194440,
-    "unitPrice": 520000,
+    "unitPrice": 418280,
     "actualQty": 135021.6,
     "plannedStart": "2026-07-14",
     "plannedEnd": "2026-10-26",
@@ -6476,7 +7314,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p18-007"
+    ]
   },
   {
     "id": "t-p18-007",
@@ -6490,7 +7331,7 @@
     "team": "Tổ móng đường số 2",
     "unit": "m³",
     "contractQty": 117850,
-    "unitPrice": 780000,
+    "unitPrice": 763510,
     "actualQty": 15879.9,
     "plannedStart": "2026-10-24",
     "plannedEnd": "2027-01-26",
@@ -6498,7 +7339,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p18-010"
+    ]
   },
   {
     "id": "t-p18-008",
@@ -6512,7 +7356,7 @@
     "team": "Tổ bê tông số 2",
     "unit": "m³",
     "contractQty": 131810,
-    "unitPrice": 2650000,
+    "unitPrice": 2445435,
     "actualQty": 0,
     "plannedStart": "2026-12-31",
     "plannedEnd": "2027-10-16",
@@ -6520,7 +7364,11 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p18-011",
+      "el-p18-012"
+    ]
   },
   {
     "id": "t-p18-009",
@@ -6534,7 +7382,7 @@
     "team": "Tổ hoàn thiện số 2",
     "unit": "m",
     "contractQty": 194980,
-    "unitPrice": 165000,
+    "unitPrice": 173889,
     "actualQty": 0,
     "plannedStart": "2027-03-09",
     "plannedEnd": "2027-12-06",
@@ -6542,7 +7390,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p18-014"
+    ]
   },
   {
     "id": "t-p18-010",
@@ -6556,7 +7407,7 @@
     "team": "Tổ cống số 3",
     "unit": "m",
     "contractQty": 5960,
-    "unitPrice": 18500000,
+    "unitPrice": 18504431,
     "actualQty": 1635.4,
     "plannedStart": "2026-07-31",
     "plannedEnd": "2027-03-06",
@@ -6564,7 +7415,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p18-015"
+    ]
   },
   {
     "id": "t-p18-011",
@@ -6578,7 +7432,7 @@
     "team": "Tổ điện số 1",
     "unit": "bộ",
     "contractQty": 699,
-    "unitPrice": 92000000,
+    "unitPrice": 83727110,
     "actualQty": 0,
     "plannedStart": "2027-08-26",
     "plannedEnd": "2028-01-18",
@@ -6586,7 +7440,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p18-016"
+    ]
   },
   {
     "id": "t-p18-012",
@@ -6600,7 +7457,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m²",
     "contractQty": 67730,
-    "unitPrice": 285000,
+    "unitPrice": 279217,
     "actualQty": 0,
     "plannedStart": "2027-11-19",
     "plannedEnd": "2028-02-29",
@@ -6608,7 +7465,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p18-018"
+    ]
   },
   {
     "id": "t-p19-001",
@@ -6622,7 +7482,7 @@
     "team": "Tổ đất số 2",
     "unit": "m²",
     "contractQty": 206510,
-    "unitPrice": 18000,
+    "unitPrice": 17838,
     "actualQty": 206510,
     "plannedStart": "2026-01-05",
     "plannedEnd": "2026-02-07",
@@ -6630,7 +7490,10 @@
     "actualEnd": "2026-02-02",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p19-001"
+    ]
   },
   {
     "id": "t-p19-002",
@@ -6644,7 +7507,7 @@
     "team": "Tổ nề số 1",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 2788000000,
+    "unitPrice": 2853567000,
     "actualQty": 1,
     "plannedStart": "2026-01-12",
     "plannedEnd": "2026-02-20",
@@ -6652,7 +7515,10 @@
     "actualEnd": "2026-02-20",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p19-002"
+    ]
   },
   {
     "id": "t-p19-003",
@@ -6666,7 +7532,7 @@
     "team": "Tổ đất số 1",
     "unit": "m³",
     "contractQty": 195640,
-    "unitPrice": 95000,
+    "unitPrice": 87733,
     "actualQty": 195640,
     "plannedStart": "2026-02-07",
     "plannedEnd": "2026-05-05",
@@ -6674,7 +7540,10 @@
     "actualEnd": "2026-05-05",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p19-003"
+    ]
   },
   {
     "id": "t-p19-004",
@@ -6688,7 +7557,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 138410,
-    "unitPrice": 235000,
+    "unitPrice": 235290,
     "actualQty": 138410,
     "plannedStart": "2026-03-26",
     "plannedEnd": "2026-07-23",
@@ -6696,7 +7565,10 @@
     "actualEnd": "2026-07-24",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p19-005"
+    ]
   },
   {
     "id": "t-p19-005",
@@ -6710,7 +7582,7 @@
     "team": "Tổ máy số 1",
     "unit": "m²",
     "contractQty": 331890,
-    "unitPrice": 42000,
+    "unitPrice": 42107,
     "actualQty": 331890,
     "plannedStart": "2026-06-13",
     "plannedEnd": "2026-09-01",
@@ -6718,7 +7590,10 @@
     "actualEnd": "2026-08-28",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p19-006"
+    ]
   },
   {
     "id": "t-p19-006",
@@ -6732,7 +7607,7 @@
     "team": "Tổ móng đường số 3",
     "unit": "m³",
     "contractQty": 98290,
-    "unitPrice": 520000,
+    "unitPrice": 456746,
     "actualQty": 83977.5,
     "plannedStart": "2026-07-23",
     "plannedEnd": "2026-10-28",
@@ -6740,7 +7615,11 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p19-007",
+      "el-p19-009"
+    ]
   },
   {
     "id": "t-p19-007",
@@ -6754,7 +7633,7 @@
     "team": "Tổ móng đường số 3",
     "unit": "m³",
     "contractQty": 59570,
-    "unitPrice": 780000,
+    "unitPrice": 809136,
     "actualQty": 18206.5,
     "plannedStart": "2026-10-11",
     "plannedEnd": "2027-01-05",
@@ -6762,7 +7641,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p19-010"
+    ]
   },
   {
     "id": "t-p19-008",
@@ -6776,7 +7658,7 @@
     "team": "Tổ bê tông số 1",
     "unit": "m³",
     "contractQty": 66630,
-    "unitPrice": 2650000,
+    "unitPrice": 2306800,
     "actualQty": 0,
     "plannedStart": "2026-12-03",
     "plannedEnd": "2027-07-17",
@@ -6784,7 +7666,11 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p19-011",
+      "el-p19-013"
+    ]
   },
   {
     "id": "t-p19-009",
@@ -6798,7 +7684,7 @@
     "team": "Tổ hoàn thiện số 2",
     "unit": "m",
     "contractQty": 98560,
-    "unitPrice": 165000,
+    "unitPrice": 166123,
     "actualQty": 0,
     "plannedStart": "2027-01-25",
     "plannedEnd": "2027-08-26",
@@ -6806,7 +7692,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p19-014"
+    ]
   },
   {
     "id": "t-p19-010",
@@ -6820,7 +7709,7 @@
     "team": "Tổ cống số 2",
     "unit": "m",
     "contractQty": 3010,
-    "unitPrice": 18500000,
+    "unitPrice": 19234328,
     "actualQty": 1139.8,
     "plannedStart": "2026-08-05",
     "plannedEnd": "2027-02-24",
@@ -6828,7 +7717,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p19-015"
+    ]
   },
   {
     "id": "t-p19-011",
@@ -6842,7 +7734,7 @@
     "team": "Tổ điện số 3",
     "unit": "bộ",
     "contractQty": 354,
-    "unitPrice": 92000000,
+    "unitPrice": 91431616,
     "actualQty": 0,
     "plannedStart": "2027-06-07",
     "plannedEnd": "2027-09-28",
@@ -6850,7 +7742,11 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p19-016",
+      "el-p19-017"
+    ]
   },
   {
     "id": "t-p19-012",
@@ -6864,7 +7760,7 @@
     "team": "Tổ hoàn thiện số 1",
     "unit": "m²",
     "contractQty": 34240,
-    "unitPrice": 285000,
+    "unitPrice": 276912,
     "actualQty": 0,
     "plannedStart": "2027-08-12",
     "plannedEnd": "2027-10-31",
@@ -6872,7 +7768,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p19-018"
+    ]
   },
   {
     "id": "t-p20-001",
@@ -6886,7 +7785,7 @@
     "team": "Tổ đất số 1",
     "unit": "m²",
     "contractQty": 516270,
-    "unitPrice": 18000,
+    "unitPrice": 18809,
     "actualQty": 516270,
     "plannedStart": "2025-09-15",
     "plannedEnd": "2025-10-27",
@@ -6894,7 +7793,10 @@
     "actualEnd": "2025-10-25",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p20-001"
+    ]
   },
   {
     "id": "t-p20-002",
@@ -6908,7 +7810,7 @@
     "team": "Tổ nề số 3",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 6970000000,
+    "unitPrice": 6906137462,
     "actualQty": 1,
     "plannedStart": "2025-09-23",
     "plannedEnd": "2025-11-13",
@@ -6916,7 +7818,10 @@
     "actualEnd": "2025-11-09",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p20-002"
+    ]
   },
   {
     "id": "t-p20-003",
@@ -6930,7 +7835,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 489100,
-    "unitPrice": 95000,
+    "unitPrice": 97805,
     "actualQty": 489100,
     "plannedStart": "2025-10-27",
     "plannedEnd": "2026-02-13",
@@ -6938,7 +7843,11 @@
     "actualEnd": "2026-02-07",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p20-003",
+      "el-p20-004"
+    ]
   },
   {
     "id": "t-p20-004",
@@ -6952,7 +7861,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 346010,
-    "unitPrice": 235000,
+    "unitPrice": 240387,
     "actualQty": 346010,
     "plannedStart": "2025-12-24",
     "plannedEnd": "2026-05-24",
@@ -6960,7 +7869,10 @@
     "actualEnd": "2026-05-18",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p20-005"
+    ]
   },
   {
     "id": "t-p20-005",
@@ -6974,7 +7886,7 @@
     "team": "Tổ máy số 3",
     "unit": "m²",
     "contractQty": 829730,
-    "unitPrice": 42000,
+    "unitPrice": 42107,
     "actualQty": 829730,
     "plannedStart": "2026-04-04",
     "plannedEnd": "2026-07-13",
@@ -6982,7 +7894,10 @@
     "actualEnd": "2026-07-10",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p20-006"
+    ]
   },
   {
     "id": "t-p20-006",
@@ -6996,7 +7911,7 @@
     "team": "Tổ móng đường số 3",
     "unit": "m³",
     "contractQty": 245730,
-    "unitPrice": 520000,
+    "unitPrice": 521789,
     "actualQty": 245730,
     "plannedStart": "2026-05-24",
     "plannedEnd": "2026-11-08",
@@ -7004,7 +7919,12 @@
     "actualEnd": "2026-11-03",
     "status": "hoan_thanh",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p20-007",
+      "el-p20-008",
+      "el-p20-009"
+    ]
   },
   {
     "id": "t-p20-007",
@@ -7018,7 +7938,7 @@
     "team": "Tổ móng đường số 2",
     "unit": "m³",
     "contractQty": 148930,
-    "unitPrice": 780000,
+    "unitPrice": 812533,
     "actualQty": 75228.9,
     "plannedStart": "2026-09-02",
     "plannedEnd": "2027-01-30",
@@ -7026,7 +7946,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p20-010"
+    ]
   },
   {
     "id": "t-p20-008",
@@ -7040,7 +7963,7 @@
     "team": "Tổ bê tông số 3",
     "unit": "m³",
     "contractQty": 166570,
-    "unitPrice": 2650000,
+    "unitPrice": 2657254,
     "actualQty": 3932.9,
     "plannedStart": "2026-11-08",
     "plannedEnd": "2027-08-19",
@@ -7048,7 +7971,12 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p20-011",
+      "el-p20-012",
+      "el-p20-013"
+    ]
   },
   {
     "id": "t-p20-009",
@@ -7062,7 +7990,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m",
     "contractQty": 246400,
-    "unitPrice": 165000,
+    "unitPrice": 162482,
     "actualQty": 0,
     "plannedStart": "2027-01-13",
     "plannedEnd": "2027-10-08",
@@ -7070,7 +7998,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p20-014"
+    ]
   },
   {
     "id": "t-p20-010",
@@ -7084,7 +8015,7 @@
     "team": "Tổ cống số 1",
     "unit": "m",
     "contractQty": 7530,
-    "unitPrice": 18500000,
+    "unitPrice": 18128743,
     "actualQty": 3234.6,
     "plannedStart": "2026-06-10",
     "plannedEnd": "2027-05-27",
@@ -7092,7 +8023,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p20-015"
+    ]
   },
   {
     "id": "t-p20-011",
@@ -7106,7 +8040,7 @@
     "team": "Tổ điện số 2",
     "unit": "bộ",
     "contractQty": 884,
-    "unitPrice": 92000000,
+    "unitPrice": 95363230,
     "actualQty": 0,
     "plannedStart": "2027-06-30",
     "plannedEnd": "2027-11-19",
@@ -7114,7 +8048,11 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p20-016",
+      "el-p20-017"
+    ]
   },
   {
     "id": "t-p20-012",
@@ -7128,7 +8066,7 @@
     "team": "Tổ hoàn thiện số 1",
     "unit": "m²",
     "contractQty": 85590,
-    "unitPrice": 285000,
+    "unitPrice": 287833,
     "actualQty": 0,
     "plannedStart": "2027-09-22",
     "plannedEnd": "2027-12-31",
@@ -7136,7 +8074,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p20-018"
+    ]
   },
   {
     "id": "t-p21-001",
@@ -7150,7 +8091,7 @@
     "team": "Tổ đất số 2",
     "unit": "m²",
     "contractQty": 177330,
-    "unitPrice": 18000,
+    "unitPrice": 18566,
     "actualQty": 177330,
     "plannedStart": "2026-02-15",
     "plannedEnd": "2026-03-20",
@@ -7158,7 +8099,10 @@
     "actualEnd": "2026-03-20",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p21-001"
+    ]
   },
   {
     "id": "t-p21-002",
@@ -7172,7 +8116,7 @@
     "team": "Tổ nề số 1",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 2394000000,
+    "unitPrice": 2344959990,
     "actualQty": 1,
     "plannedStart": "2026-02-22",
     "plannedEnd": "2026-04-02",
@@ -7180,7 +8124,10 @@
     "actualEnd": "2026-04-03",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p21-002"
+    ]
   },
   {
     "id": "t-p21-003",
@@ -7194,7 +8141,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 168000,
-    "unitPrice": 95000,
+    "unitPrice": 94165,
     "actualQty": 168000,
     "plannedStart": "2026-03-20",
     "plannedEnd": "2026-06-13",
@@ -7202,7 +8149,11 @@
     "actualEnd": "2026-06-14",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p21-003",
+      "el-p21-004"
+    ]
   },
   {
     "id": "t-p21-004",
@@ -7216,7 +8167,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 118850,
-    "unitPrice": 235000,
+    "unitPrice": 237353,
     "actualQty": 118850,
     "plannedStart": "2026-05-04",
     "plannedEnd": "2026-08-30",
@@ -7224,7 +8175,10 @@
     "actualEnd": "2026-08-27",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p21-005"
+    ]
   },
   {
     "id": "t-p21-005",
@@ -7238,7 +8192,7 @@
     "team": "Tổ máy số 1",
     "unit": "m²",
     "contractQty": 284990,
-    "unitPrice": 42000,
+    "unitPrice": 41136,
     "actualQty": 284990,
     "plannedStart": "2026-07-22",
     "plannedEnd": "2026-10-08",
@@ -7246,7 +8200,10 @@
     "actualEnd": "2026-10-08",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p21-006"
+    ]
   },
   {
     "id": "t-p21-006",
@@ -7260,7 +8217,7 @@
     "team": "Tổ móng đường số 2",
     "unit": "m³",
     "contractQty": 84400,
-    "unitPrice": 520000,
+    "unitPrice": 417673,
     "actualQty": 50959.7,
     "plannedStart": "2026-08-30",
     "plannedEnd": "2026-12-08",
@@ -7268,7 +8225,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p21-007"
+    ]
   },
   {
     "id": "t-p21-007",
@@ -7282,7 +8242,7 @@
     "team": "Tổ móng đường số 3",
     "unit": "m³",
     "contractQty": 51150,
-    "unitPrice": 780000,
+    "unitPrice": 819329,
     "actualQty": 0,
     "plannedStart": "2026-11-16",
     "plannedEnd": "2027-03-14",
@@ -7290,7 +8250,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p21-010"
+    ]
   },
   {
     "id": "t-p21-008",
@@ -7304,7 +8267,7 @@
     "team": "Tổ bê tông số 3",
     "unit": "m³",
     "contractQty": 57210,
-    "unitPrice": 2650000,
+    "unitPrice": 2359916,
     "actualQty": 0,
     "plannedStart": "2027-01-08",
     "plannedEnd": "2027-08-18",
@@ -7312,7 +8275,11 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p21-011",
+      "el-p21-012"
+    ]
   },
   {
     "id": "t-p21-009",
@@ -7326,7 +8293,7 @@
     "team": "Tổ hoàn thiện số 1",
     "unit": "m",
     "contractQty": 84630,
-    "unitPrice": 165000,
+    "unitPrice": 172918,
     "actualQty": 0,
     "plannedStart": "2027-03-01",
     "plannedEnd": "2027-09-26",
@@ -7334,7 +8301,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p21-014"
+    ]
   },
   {
     "id": "t-p21-010",
@@ -7348,7 +8318,7 @@
     "team": "Tổ cống số 2",
     "unit": "m",
     "contractQty": 2590,
-    "unitPrice": 18500000,
+    "unitPrice": 19145017,
     "actualQty": 1694.8,
     "plannedStart": "2026-09-12",
     "plannedEnd": "2027-04-08",
@@ -7356,7 +8326,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p21-015"
+    ]
   },
   {
     "id": "t-p21-011",
@@ -7370,7 +8343,7 @@
     "team": "Tổ điện số 1",
     "unit": "bộ",
     "contractQty": 304,
-    "unitPrice": 92000000,
+    "unitPrice": 94746307,
     "actualQty": 0,
     "plannedStart": "2027-07-09",
     "plannedEnd": "2027-10-28",
@@ -7378,7 +8351,11 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p21-016",
+      "el-p21-017"
+    ]
   },
   {
     "id": "t-p21-012",
@@ -7392,7 +8369,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m²",
     "contractQty": 29400,
-    "unitPrice": 285000,
+    "unitPrice": 286255,
     "actualQty": 0,
     "plannedStart": "2027-09-13",
     "plannedEnd": "2027-11-30",
@@ -7400,7 +8377,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p21-018"
+    ]
   },
   {
     "id": "t-p22-001",
@@ -7414,7 +8394,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 131480,
-    "unitPrice": 230000,
+    "unitPrice": 197187,
     "actualQty": 131480,
     "plannedStart": "2026-03-01",
     "plannedEnd": "2026-06-23",
@@ -7422,7 +8402,10 @@
     "actualEnd": "2026-06-24",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p22-001"
+    ]
   },
   {
     "id": "t-p22-002",
@@ -7436,7 +8419,7 @@
     "team": "Tổ móng đường số 1",
     "unit": "m³",
     "contractQty": 65880,
-    "unitPrice": 510000,
+    "unitPrice": 464028,
     "actualQty": 65880,
     "plannedStart": "2026-05-31",
     "plannedEnd": "2026-09-22",
@@ -7444,7 +8427,11 @@
     "actualEnd": "2026-09-16",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p22-003",
+      "el-p22-004"
+    ]
   },
   {
     "id": "t-p22-003",
@@ -7458,7 +8445,7 @@
     "team": "Tổ bê tông nhựa số 3",
     "unit": "m²",
     "contractQty": 168000,
-    "unitPrice": 320000,
+    "unitPrice": 257982,
     "actualQty": 83007.5,
     "plannedStart": "2026-08-30",
     "plannedEnd": "2027-02-06",
@@ -7466,7 +8453,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p22-006"
+    ]
   },
   {
     "id": "t-p22-004",
@@ -7480,7 +8470,7 @@
     "team": "Tổ hoàn thiện số 1",
     "unit": "m",
     "contractQty": 29870,
-    "unitPrice": 450000,
+    "unitPrice": 479924,
     "actualQty": 2209.8,
     "plannedStart": "2026-11-07",
     "plannedEnd": "2027-03-01",
@@ -7488,7 +8478,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p22-009"
+    ]
   },
   {
     "id": "t-p22-005",
@@ -7502,7 +8495,7 @@
     "team": "Tổ điện số 1",
     "unit": "bộ",
     "contractQty": 531,
-    "unitPrice": 38000000,
+    "unitPrice": 32283887,
     "actualQty": 0,
     "plannedStart": "2027-01-14",
     "plannedEnd": "2027-04-25",
@@ -7510,7 +8503,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p22-010"
+    ]
   },
   {
     "id": "t-p22-006",
@@ -7524,7 +8520,7 @@
     "team": "Tổ cảnh quan số 3",
     "unit": "m²",
     "contractQty": 80000,
-    "unitPrice": 210000,
+    "unitPrice": 167458,
     "actualQty": 0,
     "plannedStart": "2027-03-24",
     "plannedEnd": "2027-05-31",
@@ -7532,7 +8528,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p22-012"
+    ]
   },
   {
     "id": "t-p23-001",
@@ -7546,7 +8545,7 @@
     "team": "Tổ đất số 3",
     "unit": "m³",
     "contractQty": 52360,
-    "unitPrice": 125000,
+    "unitPrice": 109090,
     "actualQty": 52360,
     "plannedStart": "2025-10-01",
     "plannedEnd": "2025-11-14",
@@ -7554,7 +8553,10 @@
     "actualEnd": "2025-11-13",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p23-001"
+    ]
   },
   {
     "id": "t-p23-002",
@@ -7568,7 +8570,7 @@
     "team": "Tổ nề số 3",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 3273000000,
+    "unitPrice": 3398818227,
     "actualQty": 1,
     "plannedStart": "2025-10-16",
     "plannedEnd": "2025-11-21",
@@ -7576,7 +8578,10 @@
     "actualEnd": "2025-11-21",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p23-003"
+    ]
   },
   {
     "id": "t-p23-003",
@@ -7590,7 +8595,7 @@
     "team": "Tổ cọc số 3",
     "unit": "m",
     "contractQty": 38410,
-    "unitPrice": 1420000,
+    "unitPrice": 1423875,
     "actualQty": 38410,
     "plannedStart": "2025-11-14",
     "plannedEnd": "2026-02-09",
@@ -7598,7 +8603,10 @@
     "actualEnd": "2026-02-10",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p23-004"
+    ]
   },
   {
     "id": "t-p23-004",
@@ -7612,7 +8620,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 92450,
-    "unitPrice": 118000,
+    "unitPrice": 125229,
     "actualQty": 92450,
     "plannedStart": "2026-01-18",
     "plannedEnd": "2026-03-10",
@@ -7620,7 +8628,11 @@
     "actualEnd": "2026-03-06",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p23-005",
+      "el-p23-006"
+    ]
   },
   {
     "id": "t-p23-005",
@@ -7634,7 +8646,7 @@
     "team": "Tổ bê tông số 2",
     "unit": "m³",
     "contractQty": 13930,
-    "unitPrice": 2350000,
+    "unitPrice": 1712679,
     "actualQty": 13930,
     "plannedStart": "2026-02-24",
     "plannedEnd": "2026-05-22",
@@ -7642,7 +8654,10 @@
     "actualEnd": "2026-05-22",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p23-007"
+    ]
   },
   {
     "id": "t-p23-006",
@@ -7656,7 +8671,7 @@
     "team": "Tổ bê tông số 1",
     "unit": "m³",
     "contractQty": 41560,
-    "unitPrice": 3150000,
+    "unitPrice": 2116155,
     "actualQty": 31640.5,
     "plannedStart": "2026-05-08",
     "plannedEnd": "2026-08-23",
@@ -7664,7 +8679,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p23-010"
+    ]
   },
   {
     "id": "t-p23-007",
@@ -7678,7 +8696,7 @@
     "team": "Tổ nề số 2",
     "unit": "m³",
     "contractQty": 24240,
-    "unitPrice": 1350000,
+    "unitPrice": 1116750,
     "actualQty": 10339.6,
     "plannedStart": "2026-08-25",
     "plannedEnd": "2026-11-17",
@@ -7686,7 +8704,11 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p23-013",
+      "el-p23-015"
+    ]
   },
   {
     "id": "t-p23-008",
@@ -7700,7 +8722,7 @@
     "team": "Tổ hoàn thiện số 2",
     "unit": "m²",
     "contractQty": 294840,
-    "unitPrice": 185000,
+    "unitPrice": 189421,
     "actualQty": 0,
     "plannedStart": "2026-12-12",
     "plannedEnd": "2027-07-05",
@@ -7708,7 +8730,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p23-016"
+    ]
   },
   {
     "id": "t-p23-009",
@@ -7722,7 +8747,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m²",
     "contractQty": 125870,
-    "unitPrice": 520000,
+    "unitPrice": 508683,
     "actualQty": 0,
     "plannedStart": "2027-01-18",
     "plannedEnd": "2027-07-19",
@@ -7730,7 +8755,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p23-017"
+    ]
   },
   {
     "id": "t-p23-010",
@@ -7744,7 +8772,7 @@
     "team": "Tổ điện nước số 2",
     "unit": "m² sàn",
     "contractQty": 69820,
-    "unitPrice": 1250000,
+    "unitPrice": 1096119,
     "actualQty": 2112.9,
     "plannedStart": "2026-11-06",
     "plannedEnd": "2027-03-10",
@@ -7752,7 +8780,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p23-018"
+    ]
   },
   {
     "id": "t-p23-011",
@@ -7766,7 +8797,7 @@
     "team": "Tổ đường số 1",
     "unit": "m²",
     "contractQty": 67130,
-    "unitPrice": 650000,
+    "unitPrice": 672500,
     "actualQty": 0,
     "plannedStart": "2027-06-05",
     "plannedEnd": "2027-09-08",
@@ -7774,7 +8805,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p23-020"
+    ]
   },
   {
     "id": "t-p23-012",
@@ -7788,7 +8822,7 @@
     "team": "Tổ cảnh quan số 1",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 17455000000,
+    "unitPrice": 17466074677,
     "actualQty": 0,
     "plannedStart": "2027-07-19",
     "plannedEnd": "2027-09-30",
@@ -7796,7 +8830,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p23-021"
+    ]
   },
   {
     "id": "t-p24-001",
@@ -7810,7 +8847,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 37330,
-    "unitPrice": 125000,
+    "unitPrice": 113823,
     "actualQty": 37330,
     "plannedStart": "2025-12-15",
     "plannedEnd": "2026-01-29",
@@ -7818,7 +8855,10 @@
     "actualEnd": "2026-01-27",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p24-001"
+    ]
   },
   {
     "id": "t-p24-002",
@@ -7832,7 +8872,7 @@
     "team": "Tổ nề số 3",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 2333000000,
+    "unitPrice": 2446852490,
     "actualQty": 1,
     "plannedStart": "2025-12-30",
     "plannedEnd": "2026-02-05",
@@ -7840,7 +8880,10 @@
     "actualEnd": "2026-02-06",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p24-003"
+    ]
   },
   {
     "id": "t-p24-003",
@@ -7854,7 +8897,7 @@
     "team": "Tổ cọc số 2",
     "unit": "m",
     "contractQty": 27390,
-    "unitPrice": 1420000,
+    "unitPrice": 1380797,
     "actualQty": 27390,
     "plannedStart": "2026-01-29",
     "plannedEnd": "2026-04-28",
@@ -7862,7 +8905,10 @@
     "actualEnd": "2026-04-23",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p24-004"
+    ]
   },
   {
     "id": "t-p24-004",
@@ -7876,7 +8922,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 65910,
-    "unitPrice": 118000,
+    "unitPrice": 116857,
     "actualQty": 65910,
     "plannedStart": "2026-04-06",
     "plannedEnd": "2026-05-28",
@@ -7884,7 +8930,11 @@
     "actualEnd": "2026-05-27",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p24-005",
+      "el-p24-006"
+    ]
   },
   {
     "id": "t-p24-005",
@@ -7898,7 +8948,7 @@
     "team": "Tổ bê tông số 1",
     "unit": "m³",
     "contractQty": 9930,
-    "unitPrice": 2350000,
+    "unitPrice": 2369485,
     "actualQty": 9930,
     "plannedStart": "2026-05-13",
     "plannedEnd": "2026-08-11",
@@ -7906,7 +8956,12 @@
     "actualEnd": "2026-08-10",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p24-007",
+      "el-p24-008",
+      "el-p24-009"
+    ]
   },
   {
     "id": "t-p24-006",
@@ -7920,7 +8975,7 @@
     "team": "Tổ bê tông số 2",
     "unit": "m³",
     "contractQty": 29630,
-    "unitPrice": 3150000,
+    "unitPrice": 3034540,
     "actualQty": 14612.6,
     "plannedStart": "2026-07-27",
     "plannedEnd": "2027-03-23",
@@ -7928,7 +8983,11 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p24-010",
+      "el-p24-012"
+    ]
   },
   {
     "id": "t-p24-007",
@@ -7942,7 +9001,7 @@
     "team": "Tổ nề số 2",
     "unit": "m³",
     "contractQty": 17280,
-    "unitPrice": 1350000,
+    "unitPrice": 1180744,
     "actualQty": 0,
     "plannedStart": "2026-11-16",
     "plannedEnd": "2027-05-21",
@@ -7950,7 +9009,11 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p24-013",
+      "el-p24-015"
+    ]
   },
   {
     "id": "t-p24-008",
@@ -7964,7 +9027,7 @@
     "team": "Tổ hoàn thiện số 2",
     "unit": "m²",
     "contractQty": 210210,
-    "unitPrice": 185000,
+    "unitPrice": 197309,
     "actualQty": 0,
     "plannedStart": "2027-03-08",
     "plannedEnd": "2027-10-02",
@@ -7972,7 +9035,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p24-016"
+    ]
   },
   {
     "id": "t-p24-009",
@@ -7986,7 +9052,7 @@
     "team": "Tổ hoàn thiện số 2",
     "unit": "m²",
     "contractQty": 89740,
-    "unitPrice": 520000,
+    "unitPrice": 547028,
     "actualQty": 0,
     "plannedStart": "2027-04-14",
     "plannedEnd": "2027-10-17",
@@ -7994,7 +9060,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p24-017"
+    ]
   },
   {
     "id": "t-p24-010",
@@ -8008,7 +9077,7 @@
     "team": "Tổ điện nước số 3",
     "unit": "m² sàn",
     "contractQty": 49780,
-    "unitPrice": 1250000,
+    "unitPrice": 1145871,
     "actualQty": 0,
     "plannedStart": "2027-01-29",
     "plannedEnd": "2027-11-01",
@@ -8016,7 +9085,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p24-018"
+    ]
   },
   {
     "id": "t-p24-011",
@@ -8030,7 +9102,7 @@
     "team": "Tổ đường số 1",
     "unit": "m²",
     "contractQty": 47860,
-    "unitPrice": 650000,
+    "unitPrice": 688154,
     "actualQty": 0,
     "plannedStart": "2027-09-03",
     "plannedEnd": "2027-12-09",
@@ -8038,7 +9110,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p24-020"
+    ]
   },
   {
     "id": "t-p24-012",
@@ -8052,7 +9127,7 @@
     "team": "Tổ cảnh quan số 3",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 12444000000,
+    "unitPrice": 12715631266,
     "actualQty": 0,
     "plannedStart": "2027-10-17",
     "plannedEnd": "2027-12-31",
@@ -8060,7 +9135,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p24-021"
+    ]
   },
   {
     "id": "t-p25-001",
@@ -8074,7 +9152,7 @@
     "team": "Tổ đất số 1",
     "unit": "m³",
     "contractQty": 26670,
-    "unitPrice": 125000,
+    "unitPrice": 126686,
     "actualQty": 26670,
     "plannedStart": "2026-01-10",
     "plannedEnd": "2026-02-15",
@@ -8082,7 +9160,11 @@
     "actualEnd": "2026-02-14",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p25-001",
+      "el-p25-002"
+    ]
   },
   {
     "id": "t-p25-002",
@@ -8096,7 +9178,7 @@
     "team": "Tổ nề số 3",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 1667000000,
+    "unitPrice": 1627120390,
     "actualQty": 1,
     "plannedStart": "2026-01-22",
     "plannedEnd": "2026-02-21",
@@ -8104,7 +9186,10 @@
     "actualEnd": "2026-02-19",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p25-003"
+    ]
   },
   {
     "id": "t-p25-003",
@@ -8118,7 +9203,7 @@
     "team": "Tổ cọc số 3",
     "unit": "m",
     "contractQty": 19560,
-    "unitPrice": 1420000,
+    "unitPrice": 1478602,
     "actualQty": 19560,
     "plannedStart": "2026-02-15",
     "plannedEnd": "2026-04-28",
@@ -8126,7 +9211,10 @@
     "actualEnd": "2026-04-26",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p25-004"
+    ]
   },
   {
     "id": "t-p25-004",
@@ -8140,7 +9228,7 @@
     "team": "Tổ đất số 1",
     "unit": "m³",
     "contractQty": 47080,
-    "unitPrice": 118000,
+    "unitPrice": 103630,
     "actualQty": 47080,
     "plannedStart": "2026-04-10",
     "plannedEnd": "2026-05-22",
@@ -8148,7 +9236,10 @@
     "actualEnd": "2026-05-19",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p25-005"
+    ]
   },
   {
     "id": "t-p25-005",
@@ -8162,7 +9253,7 @@
     "team": "Tổ bê tông số 3",
     "unit": "m³",
     "contractQty": 7090,
-    "unitPrice": 2350000,
+    "unitPrice": 2114971,
     "actualQty": 7090,
     "plannedStart": "2026-05-10",
     "plannedEnd": "2026-07-20",
@@ -8170,7 +9261,11 @@
     "actualEnd": "2026-07-16",
     "status": "hoan_thanh",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p25-007",
+      "el-p25-008"
+    ]
   },
   {
     "id": "t-p25-006",
@@ -8184,7 +9279,7 @@
     "team": "Tổ bê tông số 3",
     "unit": "m³",
     "contractQty": 21160,
-    "unitPrice": 3150000,
+    "unitPrice": 3178929,
     "actualQty": 12935.6,
     "plannedStart": "2026-07-08",
     "plannedEnd": "2026-12-24",
@@ -8192,7 +9287,12 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p25-010",
+      "el-p25-011",
+      "el-p25-012"
+    ]
   },
   {
     "id": "t-p25-007",
@@ -8206,7 +9306,7 @@
     "team": "Tổ nề số 2",
     "unit": "m³",
     "contractQty": 12350,
-    "unitPrice": 1350000,
+    "unitPrice": 1011298,
     "actualQty": 6672.7,
     "plannedStart": "2026-10-06",
     "plannedEnd": "2027-02-15",
@@ -8214,7 +9314,10 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p25-013"
+    ]
   },
   {
     "id": "t-p25-008",
@@ -8228,7 +9331,7 @@
     "team": "Tổ hoàn thiện số 3",
     "unit": "m²",
     "contractQty": 150150,
-    "unitPrice": 185000,
+    "unitPrice": 187116,
     "actualQty": 0,
     "plannedStart": "2027-01-04",
     "plannedEnd": "2027-06-20",
@@ -8236,7 +9339,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p25-016"
+    ]
   },
   {
     "id": "t-p25-009",
@@ -8250,7 +9356,7 @@
     "team": "Tổ hoàn thiện số 2",
     "unit": "m²",
     "contractQty": 64100,
-    "unitPrice": 520000,
+    "unitPrice": 545451,
     "actualQty": 0,
     "plannedStart": "2027-02-03",
     "plannedEnd": "2027-07-02",
@@ -8258,7 +9364,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p25-017"
+    ]
   },
   {
     "id": "t-p25-010",
@@ -8272,7 +9381,7 @@
     "team": "Tổ điện nước số 2",
     "unit": "m² sàn",
     "contractQty": 35560,
-    "unitPrice": 1250000,
+    "unitPrice": 1027680,
     "actualQty": 0,
     "plannedStart": "2026-12-05",
     "plannedEnd": "2027-07-14",
@@ -8280,7 +9389,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p25-018"
+    ]
   },
   {
     "id": "t-p25-011",
@@ -8294,7 +9406,7 @@
     "team": "Tổ đường số 3",
     "unit": "m²",
     "contractQty": 34190,
-    "unitPrice": 650000,
+    "unitPrice": 637310,
     "actualQty": 0,
     "plannedStart": "2027-05-27",
     "plannedEnd": "2027-08-13",
@@ -8302,7 +9414,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p25-020"
+    ]
   },
   {
     "id": "t-p25-012",
@@ -8316,7 +9431,7 @@
     "team": "Tổ cảnh quan số 2",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 8889000000,
+    "unitPrice": 9312902054,
     "actualQty": 0,
     "plannedStart": "2027-07-02",
     "plannedEnd": "2027-08-31",
@@ -8324,7 +9439,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p25-021"
+    ]
   },
   {
     "id": "t-p26-001",
@@ -8338,7 +9456,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 30060,
-    "unitPrice": 125000,
+    "unitPrice": 128020,
     "actualQty": 30060,
     "plannedStart": "2026-04-01",
     "plannedEnd": "2026-05-15",
@@ -8346,7 +9464,11 @@
     "actualEnd": "2026-05-09",
     "status": "hoan_thanh",
     "order": 1,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p26-001",
+      "el-p26-002"
+    ]
   },
   {
     "id": "t-p26-002",
@@ -8360,7 +9482,7 @@
     "team": "Tổ nề số 2",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 1879000000,
+    "unitPrice": 1868569278,
     "actualQty": 1,
     "plannedStart": "2026-04-16",
     "plannedEnd": "2026-05-22",
@@ -8368,7 +9490,10 @@
     "actualEnd": "2026-05-21",
     "status": "hoan_thanh",
     "order": 2,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p26-003"
+    ]
   },
   {
     "id": "t-p26-003",
@@ -8382,7 +9507,7 @@
     "team": "Tổ cọc số 2",
     "unit": "m",
     "contractQty": 22050,
-    "unitPrice": 1420000,
+    "unitPrice": 1419749,
     "actualQty": 22050,
     "plannedStart": "2026-05-15",
     "plannedEnd": "2026-08-10",
@@ -8390,7 +9515,10 @@
     "actualEnd": "2026-08-10",
     "status": "hoan_thanh",
     "order": 3,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p26-004"
+    ]
   },
   {
     "id": "t-p26-004",
@@ -8404,7 +9532,7 @@
     "team": "Tổ đất số 2",
     "unit": "m³",
     "contractQty": 53070,
-    "unitPrice": 118000,
+    "unitPrice": 108483,
     "actualQty": 53070,
     "plannedStart": "2026-07-20",
     "plannedEnd": "2026-09-09",
@@ -8412,7 +9540,10 @@
     "actualEnd": "2026-09-10",
     "status": "hoan_thanh",
     "order": 4,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p26-005"
+    ]
   },
   {
     "id": "t-p26-005",
@@ -8426,7 +9557,7 @@
     "team": "Tổ bê tông số 2",
     "unit": "m³",
     "contractQty": 7990,
-    "unitPrice": 2350000,
+    "unitPrice": 2197682,
     "actualQty": 7411.4,
     "plannedStart": "2026-08-25",
     "plannedEnd": "2026-11-21",
@@ -8434,7 +9565,11 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 5,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p26-007",
+      "el-p26-008"
+    ]
   },
   {
     "id": "t-p26-006",
@@ -8448,7 +9583,7 @@
     "team": "Tổ bê tông số 1",
     "unit": "m³",
     "contractQty": 23860,
-    "unitPrice": 3150000,
+    "unitPrice": 3151904,
     "actualQty": 864.3,
     "plannedStart": "2026-11-06",
     "plannedEnd": "2027-06-28",
@@ -8456,7 +9591,12 @@
     "actualEnd": null,
     "status": "dang_thuc_hien",
     "order": 6,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p26-010",
+      "el-p26-011",
+      "el-p26-012"
+    ]
   },
   {
     "id": "t-p26-007",
@@ -8470,7 +9610,7 @@
     "team": "Tổ nề số 3",
     "unit": "m³",
     "contractQty": 13920,
-    "unitPrice": 1350000,
+    "unitPrice": 1184256,
     "actualQty": 0,
     "plannedStart": "2027-02-24",
     "plannedEnd": "2027-08-25",
@@ -8478,7 +9618,11 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 7,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p26-013",
+      "el-p26-015"
+    ]
   },
   {
     "id": "t-p26-008",
@@ -8492,7 +9636,7 @@
     "team": "Tổ hoàn thiện số 2",
     "unit": "m²",
     "contractQty": 169260,
-    "unitPrice": 185000,
+    "unitPrice": 182626,
     "actualQty": 0,
     "plannedStart": "2027-06-13",
     "plannedEnd": "2028-01-03",
@@ -8500,7 +9644,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 8,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p26-016"
+    ]
   },
   {
     "id": "t-p26-009",
@@ -8514,7 +9661,7 @@
     "team": "Tổ hoàn thiện số 2",
     "unit": "m²",
     "contractQty": 72260,
-    "unitPrice": 520000,
+    "unitPrice": 549212,
     "actualQty": 0,
     "plannedStart": "2027-07-20",
     "plannedEnd": "2028-01-18",
@@ -8522,7 +9669,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 9,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p26-017"
+    ]
   },
   {
     "id": "t-p26-010",
@@ -8536,7 +9686,7 @@
     "team": "Tổ điện nước số 3",
     "unit": "m² sàn",
     "contractQty": 40080,
-    "unitPrice": 1250000,
+    "unitPrice": 1334205,
     "actualQty": 0,
     "plannedStart": "2027-05-08",
     "plannedEnd": "2028-02-02",
@@ -8544,7 +9694,11 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 10,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p26-018",
+      "el-p26-019"
+    ]
   },
   {
     "id": "t-p26-011",
@@ -8558,7 +9712,7 @@
     "team": "Tổ đường số 1",
     "unit": "m²",
     "contractQty": 38540,
-    "unitPrice": 650000,
+    "unitPrice": 686576,
     "actualQty": 0,
     "plannedStart": "2027-12-05",
     "plannedEnd": "2028-03-09",
@@ -8566,7 +9720,10 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 11,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p26-020"
+    ]
   },
   {
     "id": "t-p26-012",
@@ -8580,7 +9737,7 @@
     "team": "Tổ cảnh quan số 3",
     "unit": "gói",
     "contractQty": 1,
-    "unitPrice": 10020000000,
+    "unitPrice": 9775741077,
     "actualQty": 0,
     "plannedStart": "2028-01-18",
     "plannedEnd": "2028-03-31",
@@ -8588,6 +9745,9 @@
     "actualEnd": null,
     "status": "chua_thuc_hien",
     "order": 12,
-    "note": ""
+    "note": "",
+    "estimateLineIds": [
+      "el-p26-021"
+    ]
   }
 ]

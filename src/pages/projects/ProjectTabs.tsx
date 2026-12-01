@@ -80,7 +80,8 @@ export function StaffTab({ projectId }: { projectId: string }) {
   const { db } = useDb();
   const navigate = useNavigate();
   const list = db.siteStaff.filter((s) => s.projectId === projectId && s.status === "dang_lam");
-  const teams = [...new Set(list.map((s) => s.team))];
+  const teams = [...new Set([...list.filter((s) => !s.subcontractorId), ...list.filter((s) => s.subcontractorId)].map((s) => s.team))];
+  const subOf = (t: string) => db.suppliers.find((x) => x.id === list.find((s) => s.team === t)?.subcontractorId)?.name;
   const go = () => navigate(`/construction/staff?project=${projectId}`);
   const kskLate = (s: SiteStaff) => !s.healthCheck || diffDays(s.healthCheck, DEMO_TODAY) > 365;
   return (
@@ -89,6 +90,8 @@ export function StaffTab({ projectId }: { projectId: string }) {
         <CardHeader>
           <CardTitle>Nhân sự thi công đang làm việc ({list.length})</CardTitle>
           <div className="flex flex-wrap items-center gap-2 text-[13px]">
+            <Badge tone="primary">Nhân sự TCT: {list.filter((s) => !s.subcontractorId).length}</Badge>
+            <Badge tone="purple">Nhà thầu phụ: {list.filter((s) => s.subcontractorId).length}</Badge>
             {Object.entries(STAFF_TYPE).map(([k, v]) => <Badge key={k} tone={v.tone}>{v.label}: {list.filter((s) => s.type === k).length}</Badge>)}
             <Badge tone="danger">Thiếu thẻ ATLĐ: {list.filter((s) => !hasSafety(s)).length}</Badge>
             <Badge tone="warning">Quá hạn KSK: {list.filter(kskLate).length}</Badge>
@@ -102,7 +105,7 @@ export function StaffTab({ projectId }: { projectId: string }) {
           const ms = list.filter((s) => s.team === t).sort((a, b) => Object.keys(STAFF_TYPE).indexOf(a.type) - Object.keys(STAFF_TYPE).indexOf(b.type));
           return (
             <Card key={t}>
-              <CardHeader><CardTitle>{t}</CardTitle><span className="text-[13px] text-slate-500">{ms.length} người</span></CardHeader>
+              <CardHeader><div><CardTitle>{t}</CardTitle>{subOf(t) && <div className="mt-0.5 text-[12px] font-medium text-violet-700">Nhà thầu phụ: {subOf(t)}</div>}</div><span className="text-[13px] text-slate-500">{ms.length} người</span></CardHeader>
               <div className="divide-y">
                 {ms.map((s) => { const m = missing(s); return (
                   <div key={s.id} className="flex items-center gap-3 px-5 py-2 text-[13.5px]">

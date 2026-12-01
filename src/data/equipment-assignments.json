@@ -624,5 +624,50 @@
     "requesterId": "u29",
     "reason": "Rải bê tông sân đỗ ô tô",
     "createdAt": "2026-01-25"
+  },
+  {
+    "id": "as-r5-1",
+    "code": "QĐ-ĐĐ-2026-90",
+    "equipmentId": "eq-030",
+    "fromProjectId": null,
+    "toProjectId": "p01",
+    "operatorId": "op21",
+    "startDate": "2026-10-20",
+    "endDate": "2027-04-25",
+    "status": "dang_dieu_dong",
+    "kind": "phan_bo",
+    "requesterId": "u04",
+    "reason": "Tưới nước bảo dưỡng BTXM và chống bụi khu bay",
+    "createdAt": "2026-10-17"
+  },
+  {
+    "id": "as-r5-2",
+    "code": "QĐ-ĐĐ-2026-91",
+    "equipmentId": "eq-032",
+    "fromProjectId": null,
+    "toProjectId": "p01",
+    "operatorId": "op17",
+    "startDate": "2026-10-20",
+    "endDate": "2027-04-25",
+    "status": "dang_dieu_dong",
+    "kind": "phan_bo",
+    "requesterId": "u04",
+    "reason": "Tưới nước bảo dưỡng BTXM và chống bụi khu bay",
+    "createdAt": "2026-10-17"
+  },
+  {
+    "id": "as-r5-3",
+    "code": "QĐ-ĐĐ-2026-092",
+    "equipmentId": "eq-055",
+    "fromProjectId": "p12",
+    "toProjectId": "p01",
+    "operatorId": "op22",
+    "startDate": "2026-11-12",
+    "endDate": "2027-01-31",
+    "status": "dang_dieu_dong",
+    "kind": "phan_bo",
+    "requesterId": "u04",
+    "reason": "Cẩu lắp cống hộp, đèn tín hiệu zone T3",
+    "createdAt": "2026-11-10"
   }
 ]

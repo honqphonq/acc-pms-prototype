@@ -17,6 +17,7 @@ const LANDING: Partial<Record<RoleKey, string>> = {
   phong_ktkt: "/construction/plan/p01",
   chi_huy_truong: "/projects/p01",
   to_truong: "/construction/plan/p01",
+  cmkt: "/equipment/shifts?tab=my",
   bp_vat_tu: "/materials/stock/p01",
   phong_thiet_bi: "/equipment/list",
   ke_toan: "/materials/stock",
@@ -29,7 +30,7 @@ export default function LoginPage() {
   const navigate = useNavigate();
   const location = useLocation() as { state?: { from?: string } };
   const demo = db.users.filter((u) => u.isDemoAccount);
-  const [selected, setSelected] = useState(demo[0]?.id);
+  const [selected, setSelected] = useState(demo.find((u) => u.id === "u01")?.id ?? demo[0]?.id);
   const sel = db.users.find((u) => u.id === selected);
   const [forgot, setForgot] = useState(false);
   const [acc, setAcc] = useState("");

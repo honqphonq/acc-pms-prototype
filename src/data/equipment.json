@@ -57,7 +57,8 @@
     "docFiles": [],
     "maintenanceMonths": 6,
     "lastMaintenanceDate": "2026-10-29",
-    "updatedAt": "2026-11-14T08:20:00"
+    "updatedAt": "2026-11-14T08:20:00",
+    "entryCheckDate": "2026-05-15"
   },
   {
     "id": "eq-002",
@@ -400,7 +401,7 @@
     "qualityGrade": "Cấp 3",
     "decisionNo": "HĐ thuê 23/2026/HĐTB",
     "inspectionDue": null,
-    "insuranceDue": null,
+    "insuranceDue": "2026-12-05",
     "ownerProof": true,
     "images": [
       {
@@ -414,7 +415,8 @@
     "docFiles": [],
     "maintenanceMonths": 6,
     "lastMaintenanceDate": "2026-08-14",
-    "updatedAt": "2026-11-13T17:20:00"
+    "updatedAt": "2026-11-13T17:20:00",
+    "entryCheckDate": "2026-05-15"
   },
   {
     "id": "eq-008",
@@ -458,7 +460,7 @@
     "qualityGrade": "Cấp 2",
     "decisionNo": "QĐ 748/QĐ-TBCN ngày 09/10/2020",
     "inspectionDue": null,
-    "insuranceDue": null,
+    "insuranceDue": "2027-03-01",
     "ownerProof": true,
     "images": [
       {
@@ -473,7 +475,8 @@
     "maintenanceMonths": 6,
     "lastMaintenanceDate": "2026-10-04",
     "purchasePrice": 4260000000,
-    "updatedAt": "2026-11-10T14:20:00"
+    "updatedAt": "2026-11-10T14:20:00",
+    "entryCheckDate": "2026-05-15"
   },
   {
     "id": "eq-009",
@@ -1681,13 +1684,13 @@
     "brand": "Hyundai HD210",
     "year": 2020,
     "manageUnitId": "d-acc244",
-    "status": "nhan_roi",
-    "currentProjectId": null,
-    "operatorId": null,
-    "totalHours": 28540,
+    "status": "hoat_dong",
+    "currentProjectId": "p01",
+    "operatorId": "op21",
+    "totalHours": 30250,
     "fuelNorm": 45,
     "maintenanceInterval": 8000,
-    "lastMaintenanceHours": 20960,
+    "lastMaintenanceHours": 25000,
     "maintenances": [
       {
         "id": "mt-30-1",
@@ -1728,7 +1731,8 @@
     "maintenanceMonths": 6,
     "lastMaintenanceDate": "2026-10-02",
     "purchasePrice": 1620000000,
-    "updatedAt": "2026-11-10T00:20:00"
+    "updatedAt": "2026-11-10T00:20:00",
+    "entryCheckDate": "2026-10-20"
   },
   {
     "id": "eq-031",
@@ -1799,13 +1803,13 @@
     "brand": "Hino FG8J",
     "year": 2022,
     "manageUnitId": "d-acc245",
-    "status": "nhan_roi",
-    "currentProjectId": null,
-    "operatorId": null,
-    "totalHours": 101240,
+    "status": "hoat_dong",
+    "currentProjectId": "p01",
+    "operatorId": "op17",
+    "totalHours": 102860,
     "fuelNorm": 45,
     "maintenanceInterval": 8000,
-    "lastMaintenanceHours": 93850,
+    "lastMaintenanceHours": 97000,
     "maintenances": [
       {
         "id": "mt-32-1",
@@ -1846,7 +1850,8 @@
     "maintenanceMonths": 6,
     "lastMaintenanceDate": "2026-11-06",
     "purchasePrice": 1800000000,
-    "updatedAt": "2026-11-01T00:20:00"
+    "updatedAt": "2026-11-01T00:20:00",
+    "entryCheckDate": "2026-10-20"
   },
   {
     "id": "eq-033",
@@ -2939,8 +2944,8 @@
     "year": 2017,
     "manageUnitId": "d-acc244",
     "status": "hoat_dong",
-    "currentProjectId": "p12",
-    "operatorId": null,
+    "currentProjectId": "p01",
+    "operatorId": "op22",
     "totalHours": 3111,
     "fuelNorm": 12,
     "maintenanceInterval": 250,
@@ -2961,7 +2966,8 @@
     "lastMaintenanceDate": "2026-09-07",
     "rentalRate": 5400000,
     "rentalSupplier": "Công ty TNHH Cẩu Hà Nội",
-    "updatedAt": "2026-11-03T21:20:00"
+    "updatedAt": "2026-11-03T21:20:00",
+    "entryCheckDate": null
   },
   {
     "id": "eq-056",
@@ -3024,7 +3030,7 @@
     "qualityGrade": "Cấp 2",
     "decisionNo": "QĐ 898/QĐ-TCT",
     "inspectionDue": null,
-    "insuranceDue": null,
+    "insuranceDue": "2027-06-30",
     "ownerProof": true,
     "images": [],
     "docFiles": [],
@@ -3033,7 +3039,8 @@
     "rentalRate": null,
     "rentalSupplier": null,
     "purchasePrice": 960000000,
-    "updatedAt": "2026-10-21T05:20:00"
+    "updatedAt": "2026-10-21T05:20:00",
+    "entryCheckDate": "2026-05-15"
   },
   {
     "id": "eq-058",

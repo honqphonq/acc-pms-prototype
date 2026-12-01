@@ -1,0 +1,932 @@
+[
+  {
+    "id": "si-001",
+    "code": "BBKT-AT-001",
+    "projectId": "p01",
+    "date": "2026-10-26",
+    "inspectorId": "u04",
+    "area": "CHC zone R2",
+    "kind": "hang_ngay",
+    "items": [
+      {
+        "key": "ptbvcn",
+        "label": "Sử dụng phương tiện bảo vệ cá nhân",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "rao_chan",
+        "label": "Rào chắn, biển báo, đèn cảnh báo",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "dien",
+        "label": "An toàn điện, tủ điện, dụng cụ điện cầm tay",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "may",
+        "label": "Máy, thiết bị thi công (kiểm định, người vận hành)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ho_dao",
+        "label": "Hố đào, mái taluy, chống sạt",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "tren_cao",
+        "label": "Làm việc trên cao, cẩu lắp",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "pccc",
+        "label": "Phòng cháy chữa cháy (bình chữa cháy, điểm hàn cắt)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ve_sinh",
+        "label": "Vệ sinh công trường, môi trường",
+        "ok": true,
+        "note": ""
+      }
+    ],
+    "photos": [],
+    "note": "",
+    "createdAt": "2026-10-26"
+  },
+  {
+    "id": "si-002",
+    "code": "BBKT-AT-002",
+    "projectId": "p01",
+    "date": "2026-10-28",
+    "inspectorId": "u05",
+    "area": "Đường lăn T3",
+    "kind": "hang_ngay",
+    "items": [
+      {
+        "key": "ptbvcn",
+        "label": "Sử dụng phương tiện bảo vệ cá nhân",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "rao_chan",
+        "label": "Rào chắn, biển báo, đèn cảnh báo",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "dien",
+        "label": "An toàn điện, tủ điện, dụng cụ điện cầm tay",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "may",
+        "label": "Máy, thiết bị thi công (kiểm định, người vận hành)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ho_dao",
+        "label": "Hố đào, mái taluy, chống sạt",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "tren_cao",
+        "label": "Làm việc trên cao, cẩu lắp",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "pccc",
+        "label": "Phòng cháy chữa cháy (bình chữa cháy, điểm hàn cắt)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ve_sinh",
+        "label": "Vệ sinh công trường, môi trường",
+        "ok": true,
+        "note": ""
+      }
+    ],
+    "photos": [],
+    "note": "",
+    "createdAt": "2026-10-28"
+  },
+  {
+    "id": "si-003",
+    "code": "BBKT-AT-003",
+    "projectId": "p01",
+    "date": "2026-10-30",
+    "inspectorId": "u04",
+    "area": "Sân đỗ A2",
+    "kind": "hang_ngay",
+    "items": [
+      {
+        "key": "ptbvcn",
+        "label": "Sử dụng phương tiện bảo vệ cá nhân",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "rao_chan",
+        "label": "Rào chắn, biển báo, đèn cảnh báo",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "dien",
+        "label": "An toàn điện, tủ điện, dụng cụ điện cầm tay",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "may",
+        "label": "Máy, thiết bị thi công (kiểm định, người vận hành)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ho_dao",
+        "label": "Hố đào, mái taluy, chống sạt",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "tren_cao",
+        "label": "Làm việc trên cao, cẩu lắp",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "pccc",
+        "label": "Phòng cháy chữa cháy (bình chữa cháy, điểm hàn cắt)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ve_sinh",
+        "label": "Vệ sinh công trường, môi trường",
+        "ok": true,
+        "note": ""
+      }
+    ],
+    "photos": [],
+    "note": "",
+    "createdAt": "2026-10-30"
+  },
+  {
+    "id": "si-004",
+    "code": "BBKT-AT-004",
+    "projectId": "p01",
+    "date": "2026-11-02",
+    "inspectorId": "u05",
+    "area": "CHC zone R4B",
+    "kind": "hang_ngay",
+    "items": [
+      {
+        "key": "ptbvcn",
+        "label": "Sử dụng phương tiện bảo vệ cá nhân",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "rao_chan",
+        "label": "Rào chắn, biển báo, đèn cảnh báo",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "dien",
+        "label": "An toàn điện, tủ điện, dụng cụ điện cầm tay",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "may",
+        "label": "Máy, thiết bị thi công (kiểm định, người vận hành)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ho_dao",
+        "label": "Hố đào, mái taluy, chống sạt",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "tren_cao",
+        "label": "Làm việc trên cao, cẩu lắp",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "pccc",
+        "label": "Phòng cháy chữa cháy (bình chữa cháy, điểm hàn cắt)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ve_sinh",
+        "label": "Vệ sinh công trường, môi trường",
+        "ok": true,
+        "note": ""
+      }
+    ],
+    "photos": [],
+    "note": "",
+    "createdAt": "2026-11-02"
+  },
+  {
+    "id": "si-005",
+    "code": "BBKT-AT-005",
+    "projectId": "p01",
+    "date": "2026-11-03",
+    "inspectorId": "u04",
+    "area": "Trạm trộn BTXM",
+    "kind": "hang_ngay",
+    "items": [
+      {
+        "key": "ptbvcn",
+        "label": "Sử dụng phương tiện bảo vệ cá nhân",
+        "ok": false,
+        "note": "Công nhân tổ BTXM không đội mũ, không đeo găng khi rải"
+      },
+      {
+        "key": "rao_chan",
+        "label": "Rào chắn, biển báo, đèn cảnh báo",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "dien",
+        "label": "An toàn điện, tủ điện, dụng cụ điện cầm tay",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "may",
+        "label": "Máy, thiết bị thi công (kiểm định, người vận hành)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ho_dao",
+        "label": "Hố đào, mái taluy, chống sạt",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "tren_cao",
+        "label": "Làm việc trên cao, cẩu lắp",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "pccc",
+        "label": "Phòng cháy chữa cháy (bình chữa cháy, điểm hàn cắt)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ve_sinh",
+        "label": "Vệ sinh công trường, môi trường",
+        "ok": true,
+        "note": ""
+      }
+    ],
+    "photos": [],
+    "note": "",
+    "createdAt": "2026-11-03"
+  },
+  {
+    "id": "si-006",
+    "code": "BBKT-AT-006",
+    "projectId": "p01",
+    "date": "2026-11-04",
+    "inspectorId": "u05",
+    "area": "Bãi tập kết vật liệu",
+    "kind": "hang_ngay",
+    "items": [
+      {
+        "key": "ptbvcn",
+        "label": "Sử dụng phương tiện bảo vệ cá nhân",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "rao_chan",
+        "label": "Rào chắn, biển báo, đèn cảnh báo",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "dien",
+        "label": "An toàn điện, tủ điện, dụng cụ điện cầm tay",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "may",
+        "label": "Máy, thiết bị thi công (kiểm định, người vận hành)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ho_dao",
+        "label": "Hố đào, mái taluy, chống sạt",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "tren_cao",
+        "label": "Làm việc trên cao, cẩu lắp",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "pccc",
+        "label": "Phòng cháy chữa cháy (bình chữa cháy, điểm hàn cắt)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ve_sinh",
+        "label": "Vệ sinh công trường, môi trường",
+        "ok": true,
+        "note": ""
+      }
+    ],
+    "photos": [],
+    "note": "",
+    "createdAt": "2026-11-04"
+  },
+  {
+    "id": "si-007",
+    "code": "BBKT-AT-007",
+    "projectId": "p01",
+    "date": "2026-11-05",
+    "inspectorId": "u04",
+    "area": "CHC zone R2",
+    "kind": "hang_ngay",
+    "items": [
+      {
+        "key": "ptbvcn",
+        "label": "Sử dụng phương tiện bảo vệ cá nhân",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "rao_chan",
+        "label": "Rào chắn, biển báo, đèn cảnh báo",
+        "ok": false,
+        "note": "Thiếu biển báo, đèn cảnh báo ban đêm khu vực giáp đường lăn đang khai thác"
+      },
+      {
+        "key": "dien",
+        "label": "An toàn điện, tủ điện, dụng cụ điện cầm tay",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "may",
+        "label": "Máy, thiết bị thi công (kiểm định, người vận hành)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ho_dao",
+        "label": "Hố đào, mái taluy, chống sạt",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "tren_cao",
+        "label": "Làm việc trên cao, cẩu lắp",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "pccc",
+        "label": "Phòng cháy chữa cháy (bình chữa cháy, điểm hàn cắt)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ve_sinh",
+        "label": "Vệ sinh công trường, môi trường",
+        "ok": true,
+        "note": ""
+      }
+    ],
+    "photos": [],
+    "note": "",
+    "createdAt": "2026-11-05"
+  },
+  {
+    "id": "si-008",
+    "code": "BBKT-AT-008",
+    "projectId": "p01",
+    "date": "2026-11-06",
+    "inspectorId": "u05",
+    "area": "Đường lăn T3",
+    "kind": "hang_ngay",
+    "items": [
+      {
+        "key": "ptbvcn",
+        "label": "Sử dụng phương tiện bảo vệ cá nhân",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "rao_chan",
+        "label": "Rào chắn, biển báo, đèn cảnh báo",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "dien",
+        "label": "An toàn điện, tủ điện, dụng cụ điện cầm tay",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "may",
+        "label": "Máy, thiết bị thi công (kiểm định, người vận hành)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ho_dao",
+        "label": "Hố đào, mái taluy, chống sạt",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "tren_cao",
+        "label": "Làm việc trên cao, cẩu lắp",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "pccc",
+        "label": "Phòng cháy chữa cháy (bình chữa cháy, điểm hàn cắt)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ve_sinh",
+        "label": "Vệ sinh công trường, môi trường",
+        "ok": true,
+        "note": ""
+      }
+    ],
+    "photos": [],
+    "note": "",
+    "createdAt": "2026-11-06"
+  },
+  {
+    "id": "si-009",
+    "code": "BBKT-AT-009",
+    "projectId": "p01",
+    "date": "2026-11-07",
+    "inspectorId": "u04",
+    "area": "Sân đỗ A2",
+    "kind": "hang_ngay",
+    "items": [
+      {
+        "key": "ptbvcn",
+        "label": "Sử dụng phương tiện bảo vệ cá nhân",
+        "ok": false,
+        "note": "Công nhân tổ BTXM không đội mũ, không đeo găng khi rải"
+      },
+      {
+        "key": "rao_chan",
+        "label": "Rào chắn, biển báo, đèn cảnh báo",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "dien",
+        "label": "An toàn điện, tủ điện, dụng cụ điện cầm tay",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "may",
+        "label": "Máy, thiết bị thi công (kiểm định, người vận hành)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ho_dao",
+        "label": "Hố đào, mái taluy, chống sạt",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "tren_cao",
+        "label": "Làm việc trên cao, cẩu lắp",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "pccc",
+        "label": "Phòng cháy chữa cháy (bình chữa cháy, điểm hàn cắt)",
+        "ok": false,
+        "note": "Điểm hàn cắt thép không có bình chữa cháy"
+      },
+      {
+        "key": "ve_sinh",
+        "label": "Vệ sinh công trường, môi trường",
+        "ok": true,
+        "note": ""
+      }
+    ],
+    "photos": [],
+    "note": "",
+    "createdAt": "2026-11-07"
+  },
+  {
+    "id": "si-010",
+    "code": "BBKT-AT-010",
+    "projectId": "p01",
+    "date": "2026-11-09",
+    "inspectorId": "u05",
+    "area": "CHC zone R4B",
+    "kind": "hang_ngay",
+    "items": [
+      {
+        "key": "ptbvcn",
+        "label": "Sử dụng phương tiện bảo vệ cá nhân",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "rao_chan",
+        "label": "Rào chắn, biển báo, đèn cảnh báo",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "dien",
+        "label": "An toàn điện, tủ điện, dụng cụ điện cầm tay",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "may",
+        "label": "Máy, thiết bị thi công (kiểm định, người vận hành)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ho_dao",
+        "label": "Hố đào, mái taluy, chống sạt",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "tren_cao",
+        "label": "Làm việc trên cao, cẩu lắp",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "pccc",
+        "label": "Phòng cháy chữa cháy (bình chữa cháy, điểm hàn cắt)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ve_sinh",
+        "label": "Vệ sinh công trường, môi trường",
+        "ok": true,
+        "note": ""
+      }
+    ],
+    "photos": [],
+    "note": "",
+    "createdAt": "2026-11-09"
+  },
+  {
+    "id": "si-011",
+    "code": "BBKT-AT-011",
+    "projectId": "p01",
+    "date": "2026-11-10",
+    "inspectorId": "u04",
+    "area": "Trạm trộn BTXM",
+    "kind": "hang_ngay",
+    "items": [
+      {
+        "key": "ptbvcn",
+        "label": "Sử dụng phương tiện bảo vệ cá nhân",
+        "ok": false,
+        "note": "Công nhân tổ BTXM không đội mũ, không đeo găng khi rải"
+      },
+      {
+        "key": "rao_chan",
+        "label": "Rào chắn, biển báo, đèn cảnh báo",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "dien",
+        "label": "An toàn điện, tủ điện, dụng cụ điện cầm tay",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "may",
+        "label": "Máy, thiết bị thi công (kiểm định, người vận hành)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ho_dao",
+        "label": "Hố đào, mái taluy, chống sạt",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "tren_cao",
+        "label": "Làm việc trên cao, cẩu lắp",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "pccc",
+        "label": "Phòng cháy chữa cháy (bình chữa cháy, điểm hàn cắt)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ve_sinh",
+        "label": "Vệ sinh công trường, môi trường",
+        "ok": true,
+        "note": ""
+      }
+    ],
+    "photos": [],
+    "note": "",
+    "createdAt": "2026-11-10"
+  },
+  {
+    "id": "si-012",
+    "code": "BBKT-AT-012",
+    "projectId": "p01",
+    "date": "2026-11-11",
+    "inspectorId": "u05",
+    "area": "Bãi tập kết vật liệu",
+    "kind": "hang_ngay",
+    "items": [
+      {
+        "key": "ptbvcn",
+        "label": "Sử dụng phương tiện bảo vệ cá nhân",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "rao_chan",
+        "label": "Rào chắn, biển báo, đèn cảnh báo",
+        "ok": false,
+        "note": "Chưa bổ sung đèn cảnh báo ban đêm tại ranh giới đường lăn đang khai thác"
+      },
+      {
+        "key": "dien",
+        "label": "An toàn điện, tủ điện, dụng cụ điện cầm tay",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "may",
+        "label": "Máy, thiết bị thi công (kiểm định, người vận hành)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ho_dao",
+        "label": "Hố đào, mái taluy, chống sạt",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "tren_cao",
+        "label": "Làm việc trên cao, cẩu lắp",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "pccc",
+        "label": "Phòng cháy chữa cháy (bình chữa cháy, điểm hàn cắt)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ve_sinh",
+        "label": "Vệ sinh công trường, môi trường",
+        "ok": true,
+        "note": ""
+      }
+    ],
+    "photos": [],
+    "note": "",
+    "createdAt": "2026-11-11"
+  },
+  {
+    "id": "si-013",
+    "code": "BBKT-AT-013",
+    "projectId": "p01",
+    "date": "2026-11-12",
+    "inspectorId": "u04",
+    "area": "CHC zone R2",
+    "kind": "hang_ngay",
+    "items": [
+      {
+        "key": "ptbvcn",
+        "label": "Sử dụng phương tiện bảo vệ cá nhân",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "rao_chan",
+        "label": "Rào chắn, biển báo, đèn cảnh báo",
+        "ok": false,
+        "note": "Thiếu biển báo, đèn cảnh báo ban đêm khu vực giáp đường lăn đang khai thác"
+      },
+      {
+        "key": "dien",
+        "label": "An toàn điện, tủ điện, dụng cụ điện cầm tay",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "may",
+        "label": "Máy, thiết bị thi công (kiểm định, người vận hành)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ho_dao",
+        "label": "Hố đào, mái taluy, chống sạt",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "tren_cao",
+        "label": "Làm việc trên cao, cẩu lắp",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "pccc",
+        "label": "Phòng cháy chữa cháy (bình chữa cháy, điểm hàn cắt)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ve_sinh",
+        "label": "Vệ sinh công trường, môi trường",
+        "ok": false,
+        "note": "Vật liệu thừa, bao xi măng chưa thu gom"
+      }
+    ],
+    "photos": [],
+    "note": "",
+    "createdAt": "2026-11-12"
+  },
+  {
+    "id": "si-014",
+    "code": "BBKT-AT-014",
+    "projectId": "p01",
+    "date": "2026-11-13",
+    "inspectorId": "u05",
+    "area": "Đường lăn T3",
+    "kind": "hang_ngay",
+    "items": [
+      {
+        "key": "ptbvcn",
+        "label": "Sử dụng phương tiện bảo vệ cá nhân",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "rao_chan",
+        "label": "Rào chắn, biển báo, đèn cảnh báo",
+        "ok": false,
+        "note": "Thiếu biển báo, đèn cảnh báo ban đêm khu vực giáp đường lăn đang khai thác"
+      },
+      {
+        "key": "dien",
+        "label": "An toàn điện, tủ điện, dụng cụ điện cầm tay",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "may",
+        "label": "Máy, thiết bị thi công (kiểm định, người vận hành)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ho_dao",
+        "label": "Hố đào, mái taluy, chống sạt",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "tren_cao",
+        "label": "Làm việc trên cao, cẩu lắp",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "pccc",
+        "label": "Phòng cháy chữa cháy (bình chữa cháy, điểm hàn cắt)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ve_sinh",
+        "label": "Vệ sinh công trường, môi trường",
+        "ok": true,
+        "note": ""
+      }
+    ],
+    "photos": [],
+    "note": "",
+    "createdAt": "2026-11-13"
+  },
+  {
+    "id": "si-dk1",
+    "code": "BBKT-AT-DK01",
+    "projectId": "p01",
+    "date": "2026-10-31",
+    "inspectorId": "u02",
+    "area": "Toàn công trường",
+    "kind": "dot_xuat",
+    "items": [
+      {
+        "key": "ptbvcn",
+        "label": "Sử dụng phương tiện bảo vệ cá nhân",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "rao_chan",
+        "label": "Rào chắn, biển báo, đèn cảnh báo",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "dien",
+        "label": "An toàn điện, tủ điện, dụng cụ điện cầm tay",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "may",
+        "label": "Máy, thiết bị thi công (kiểm định, người vận hành)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ho_dao",
+        "label": "Hố đào, mái taluy, chống sạt",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "tren_cao",
+        "label": "Làm việc trên cao, cẩu lắp",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "pccc",
+        "label": "Phòng cháy chữa cháy (bình chữa cháy, điểm hàn cắt)",
+        "ok": true,
+        "note": ""
+      },
+      {
+        "key": "ve_sinh",
+        "label": "Vệ sinh công trường, môi trường",
+        "ok": true,
+        "note": ""
+      }
+    ],
+    "photos": [],
+    "note": "Kiểm tra toàn diện trước đợt kiểm tra của Tổng công ty",
+    "createdAt": "2026-10-31"
+  }
+]

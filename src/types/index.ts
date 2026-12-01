@@ -7,6 +7,7 @@ export type RoleKey =
   | "phong_ktkt" // Phòng Kinh tế - Kỹ thuật
   | "chi_huy_truong" // Chỉ huy trưởng công trường (CHT)
   | "to_truong" // Tổ trưởng / mũi trưởng
+  | "cmkt" // Lái xe, lái máy (nhân viên CMKT)
   | "bp_vat_tu" // Bộ phận vật tư
   | "phong_thiet_bi" // Phòng Thiết bị - Công nghệ
   | "ke_toan" // Phòng Tài chính - Kế toán / BP Kế toán
@@ -36,7 +37,7 @@ export interface User {
   team?: string;
 }
 
-export type ProjectCategory = "quoc_phong" | "giao_thong" | "dan_dung";
+export type ProjectCategory = "giao_thong" | "dan_dung";
 export type ProjectStatus = "chuan_bi" | "dang_thi_cong" | "tam_dung" | "hoan_thanh";
 export type SettlementStatus = "chua_quyet_toan" | "dang_lap" | "da_trinh" | "da_quyet_toan";
 
@@ -117,7 +118,10 @@ export interface PlanTask {
   team: string; // tổ đội
   unit: string;
   contractQty: number;
+  /** đơn giá = Σ thành tiền các dòng dự toán gắn với việc ÷ khối lượng (tự tính khi gắn dự toán) */
   unitPrice: number;
+  /** các dòng dự toán (lá) gắn với công việc gộp */
+  estimateLineIds?: ID[];
   actualQty: number;
   plannedStart: string;
   plannedEnd: string;
@@ -325,6 +329,7 @@ export interface Equipment {
   purchasePrice?: number; // giá mua (máy sở hữu)
   updatedAt?: string; // thời gian cập nhật gần nhất
   maintenances: MaintenanceRecord[];
+  entryCheckDate?: string | null; // ngày kiểm tra an toàn trước khi đưa vào dự án
 }
 
 export interface EquipmentAssignment {
@@ -370,6 +375,17 @@ export interface EquipmentShift {
   note: string;
   km?: number;
   logged?: boolean; // đã cập nhật nhật trình
+  /** Phê duyệt nhật trình: lái xe / tổ trưởng gửi → Chỉ huy trưởng duyệt (chỉ ca đã duyệt mới được cộng giờ máy, km, nhiên liệu) */
+  approval?: "cho_duyet" | "da_duyet" | "tra_lai";
+  route?: string; // lịch trình (xe ô tô): điểm đi → điểm đến, nội dung
+  kmStart?: number; // chỉ số đồng hồ đầu ca
+  kmEnd?: number; // chỉ số đồng hồ cuối ca
+  fuelFiles?: Attachment[]; // ảnh hóa đơn / phiếu cấp nhiên liệu
+  submittedById?: ID;
+  approvedById?: ID;
+  approvedAt?: string;
+  rejectedById?: ID;
+  rejectReason?: string;
 }
 
 /** Giờ máy tổng hợp theo tháng tại một công trình (trước giai đoạn có ca máy chi tiết) */
@@ -518,6 +534,43 @@ export interface SiteStaff {
   healthFile?: Attachment | null;
   /** Giấy tờ đã nộp (tick Có / Không) */
   docs?: Partial<Record<StaffDocKey, boolean>>;
+  /** Nhà thầu phụ (null = nhân sự Tổng công ty) */
+  subcontractorId?: ID | null;
+  /** ATVSLĐ: nhóm huấn luyện (1–6 theo NĐ 44/2016), huấn luyện đầu vào, cấp PTBVCN, hạn thẻ ATLĐ */
+  safetyGroup?: number;
+  safetyTraining?: { date: string; trainer: string; content: string; files: Attachment[] } | null;
+  ppeIssuedAt?: string | null;
+  atldCardExpiry?: string | null;
+}
+
+/** Checklist công tác chuẩn bị ATVSLĐ trước thi công */
+export interface SafetyPrepItem {
+  id: ID;
+  projectId: ID;
+  key: string;
+  name: string;
+  needOwnerApproval: boolean; // cần Chủ đầu tư phê duyệt
+  assigneeId: ID;
+  deadline: string;
+  status: "chua" | "dang" | "cho_cdt" | "xong";
+  doneDate: string | null;
+  files: Attachment[];
+  note: string;
+}
+
+/** Biên bản kiểm tra an toàn hiện trường */
+export interface SafetyInspection {
+  id: ID;
+  code: string;
+  projectId: ID;
+  date: string;
+  inspectorId: ID;
+  area: string;
+  kind: "hang_ngay" | "dot_xuat";
+  items: { key: string; label: string; ok: boolean; note: string }[];
+  photos: Attachment[];
+  note: string;
+  createdAt: string;
 }
 export type StaffDocKey = "cccd" | "syll" | "ksk" | "the_at" | "hdld" | "chung_chi" | "bao_hiem";
 
@@ -806,6 +859,8 @@ export interface Database {
   estimates: Estimate[];
   debts: Debt[];
   valuePeriods: ValuePeriod[];
+  safetyPrep: SafetyPrepItem[];
+  safetyInspections: SafetyInspection[];
 }
 
 export type CollectionKey = keyof Database;

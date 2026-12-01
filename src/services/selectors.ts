@@ -3,6 +3,7 @@
  * nên Dashboard, trang dự án, báo cáo luôn nhất quán với nhau.
  */
 import type {
+  EquipmentShift,
   AcceptanceRecord,
   Database,
   Debt,
@@ -381,10 +382,12 @@ export function maintenanceLeft(e: Equipment) {
   const d = diffDays(DEMO_TODAY, due);
   return `${byMeter} · ${d < 0 ? `quá ${-d} ngày` : `hoặc ${d} ngày`}`;
 }
+/** Ca được tính vào số liệu: đã có nhật trình và đã được Chỉ huy trưởng duyệt */
+export const shiftCounted = (s: EquipmentShift) => s.logged !== false && (s.approval ?? "da_duyet") === "da_duyet";
 export const getEquipmentUsage = memo((db: Database) => {
   const from = addDays(DEMO_TODAY, -21);
   const map = new Map<ID, { hours: number; fuel: number; shifts: number; fuelNormTotal: number }>();
-  db.equipmentShifts.filter((s) => s.date >= from).forEach((s) => {
+  db.equipmentShifts.filter((s) => s.date >= from && shiftCounted(s)).forEach((s) => {
     const e = db.equipment.find((x) => x.id === s.equipmentId);
     const cur = map.get(s.equipmentId) ?? { hours: 0, fuel: 0, shifts: 0, fuelNormTotal: 0 };
     cur.hours += s.hours;
@@ -415,7 +418,7 @@ export const getEquipmentWork = memo((db: Database) => {
   const map = new Map<string, EquipmentWork>();
   const get = (k: string) => map.get(k) ?? (map.set(k, { hours: 0, availableDays: 0, fuel: 0 }), map.get(k)!);
   db.equipmentUsage.forEach((u) => { const w = get(ewKey(u.equipmentId, u.projectId)); w.hours += u.hours; w.availableDays += u.workingDays; w.fuel += u.fuelLiters; });
-  db.equipmentShifts.forEach((s) => { const w = get(ewKey(s.equipmentId, s.projectId)); w.hours += s.hours; w.fuel += s.fuelLiters; });
+  db.equipmentShifts.filter(shiftCounted).forEach((s) => { const w = get(ewKey(s.equipmentId, s.projectId)); w.hours += s.hours; w.fuel += s.fuelLiters; });
   db.equipmentAssignments.filter((a) => a.status === "dang_dieu_dong").forEach((a) => {
     const from = a.startDate > SHIFT_WINDOW_START ? a.startDate : SHIFT_WINDOW_START;
     const to = addDays(DEMO_TODAY, -1);

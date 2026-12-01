@@ -112,7 +112,7 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
             </div>
             {over > 0 && <div className="mt-3 flex items-center gap-2 rounded-md border border-amber-300 bg-amber-50 px-3 py-2 text-[13px] text-amber-800"><AlertTriangle className="h-4 w-4 shrink-0" />Vượt khối lượng hợp đồng <b>{n1(over)} {task.unit}</b> – khối lượng phát sinh. Vẫn cho lưu; tiến độ dừng ở 100%.</div>}
             <FormField label="Nội dung đã thực hiện / ghi chú" className="mt-3">
-              <Textarea value={content} onChange={(e) => setContent(e.target.value)} placeholder="VD: Đã rải 600 m³ BTXM M350 làn 8–9 CHC zone R2, phủ nilon bảo dưỡng; lấy 3 tổ mẫu uốn gửi thí nghiệm." />
+              <Textarea value={content} onChange={(e) => setContent(e.target.value)} placeholder="VD: Đã rải 600 m³ BTXM M350 làn 8–9 CHC zone R2, phủ bao tải ẩm bảo dưỡng; lấy 3 tổ mẫu gửi thí nghiệm." />
             </FormField>
           </FormSection>
 

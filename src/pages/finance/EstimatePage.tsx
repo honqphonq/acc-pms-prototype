@@ -14,7 +14,7 @@ import { FilterSelect } from "@/components/common/DataTable";
 import { FormField } from "@/components/common/FormField";
 import { EmptyState } from "@/components/common/EmptyState";
 import { useConfirm } from "@/components/common/ConfirmProvider";
-import { saveRow, deleteRow } from "@/services/actions";
+import { saveEstimate, deleteRow } from "@/services/actions";
 import { estimateNodeTotal, estimateTotal, estLineAmount } from "@/services/selectors";
 import { activeProjects } from "@/utils/labels";
 import { fmtNumber, fmtVnd } from "@/utils/format";
@@ -63,7 +63,7 @@ export default function EstimatePage() {
   const matchKw = (l: EstimateLine) => !kw || `${l.code} ${l.name}`.toLowerCase().includes(kw);
   const rows = kw ? all.filter((l) => l.level === 3 ? matchKw(l) : all.some((x) => x.level === 3 && x.stt.startsWith(l.stt + ".") && matchKw(x))) : all.filter((l) => !isHidden(l));
   const base = (): Estimate => est ?? { id: genId("dt"), code: `DT-${project?.code ?? pid}`, projectId: pid, name: `Dự toán thi công – ${project?.shortName}`, createdAt: DEMO_TODAY, createdById: user!.id, source: "Nhập tay", lines: [] };
-  const save = (e: Estimate) => run(saveRow, "estimates", { ...e, lines: renumber(e.lines) });
+  const save = (e: Estimate) => run(saveEstimate, { ...e, lines: renumber(e.lines) });
   const toggle = (stt: string) => setClosed((s) => { const n = new Set(s); if (n.has(stt)) n.delete(stt); else n.add(stt); return n; });
   const parents = (lv: 2 | 3) => all.filter((l) => l.level === lv - 1);
 
@@ -117,7 +117,7 @@ export default function EstimatePage() {
   };
   const doImport = () => {
     if (!imp) return;
-    run(saveRow, "estimates", { ...base(), source: `Excel (${imp.file})`, lines: imp.lines });
+    run(saveEstimate, { ...base(), source: `Excel (${imp.file})`, lines: imp.lines });
     toast.success(`Đã nhập ${imp.lines.length} dòng dự toán`);
     setImp(null);
   };

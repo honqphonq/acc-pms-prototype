@@ -99,10 +99,11 @@ export default function ProjectDetailPage() {
             </div>
             <dl className="mt-3 grid gap-x-6 gap-y-1.5 text-[13px] md:grid-cols-[130px_1fr]">
               <dt className="text-slate-500">Chủ đầu tư</dt><dd className="font-medium text-slate-800">{project.investor}</dd>
-              <dt className="text-slate-500">Nhà thầu thi công</dt><dd className="text-slate-800">{project.contractor}</dd>
+              <dt className="text-slate-500">Nhà thầu</dt><dd className="text-slate-800">{project.contractor || "Tổng công ty ACC"}</dd>
+              <dt className="text-slate-500">Đơn vị thực hiện</dt><dd className="text-slate-800">{unit?.name ?? "—"}</dd>
               <dt className="text-slate-500">Hợp đồng</dt><dd className="text-slate-800">HĐ số {project.contractNo} ngày {fmtDate(project.contractDate)}{db.contracts.filter((c) => c.projectId === project.id && c.kind === "phu_luc").length ? ` · ${db.contracts.filter((c) => c.projectId === project.id && c.kind === "phu_luc").length} phụ lục` : ""}</dd>
               <dt className="text-slate-500">Thời gian thực hiện</dt><dd className="font-medium text-slate-800">{fmtDate(project.startDate)} – {fmtDate(project.endDate)} · {project.status === "hoan_thanh" ? "đã hoàn thành" : `còn lại ${s.daysLeft} ngày`}</dd>
-              <dt className="text-slate-500">Đơn vị · Loại</dt><dd className="text-slate-800">{unit?.name} · {CATEGORY_LABELS[project.category]} · {project.location}</dd>
+              <dt className="text-slate-500">Loại · Địa điểm</dt><dd className="text-slate-800">{CATEGORY_LABELS[project.category]} · {project.location}</dd>
               <dt className="self-center text-slate-500">Người thực hiện</dt><dd><AvatarGroup userIds={project.memberIds} max={8} /></dd>
             </dl>
           </div>
@@ -139,7 +140,7 @@ export default function ProjectDetailPage() {
         <KpiCard label="Tiến độ thực hiện" value={fmtPct(s.actual)} unit="hoàn thành" icon={<TrendingUp />} tone={s.health === "cham_tien_do" ? "danger" : "success"} progress={s.actual} marker={s.planned} sub={<>Kế hoạch đến hôm nay {fmtPct(s.planned)} (vạch đen){!s.measured && " · chưa qua 1/3 thời gian, chưa đo tiến độ"}</>} />
         <KpiCard onClick={() => setTab("contracts")} label="Giá trị hợp đồng" value={fmtNumber(project.contractValue / 1e9, 0)} unit="tỷ đồng" icon={<Wallet />} tone="primary" progress={s.execValue / (project.contractValue || 1)} sub={`Giá trị khối lượng thực hiện ${fmtNumber(s.execValue / 1e9)} tỷ (${fmtPct(s.execValue / (project.contractValue || 1))})`} />
         <KpiCard label="Giá trị đã nghiệm thu" value={fmtNumber(s.acceptedValue / 1e9)} unit="tỷ đồng" icon={<CheckCircle2 />} tone="warning" progress={s.acceptedValue / (project.contractValue || 1)} sub={`${fmtPct(s.acceptedValue / (project.contractValue || 1))} giá trị HĐ · chờ duyệt ${fmtNumber(s.pendingAcceptanceValue / 1e9)} tỷ`} />
-        <KpiCard label="Chi phí thực hiện" value={fmtNumber(s.cost / 1e9)} unit="tỷ đồng" icon={<BarChart3 />} tone="navy" progress={s.cost / (project.budget || 1)} sub={`${fmtPct(s.cost / (project.budget || 1))} ngân sách dự kiến ${fmtNumber(project.budget / 1e9, 0)} tỷ`} />
+        <KpiCard label="Chi phí đã giải ngân" value={fmtNumber(s.cost / 1e9)} unit="tỷ đồng" icon={<BarChart3 />} tone="navy" progress={s.cost / (project.budget || 1)} sub={`${fmtPct(s.cost / (project.budget || 1))} ngân sách dự kiến ${fmtNumber(project.budget / 1e9, 0)} tỷ`} />
       </div>
 
       {(

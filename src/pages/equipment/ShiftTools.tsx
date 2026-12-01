@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Plus, RotateCcw, UserX } from "lucide-react";
 import { toast } from "sonner";
+import { useAuth } from "@/hooks/useAuth";
 import { useDb } from "@/hooks/useDb";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -80,6 +81,7 @@ type Row = { hours: string; km: string; fuel: string | null; output: string; not
 /** Tổ trưởng nhập nhật trình hàng loạt cho tất cả ca đã phân trong 1 ngày tại 1 dự án */
 export function BulkLogDialog({ open, onOpenChange, pid }: { open: boolean; onOpenChange: (o: boolean) => void; pid: string }) {
   const { db, run } = useDb();
+  const { user } = useAuth();
   const lastPending = db.equipmentShifts.filter((s) => s.projectId === pid && s.logged === false && s.date <= DEMO_TODAY).map((s) => s.date).sort().pop() ?? DEMO_TODAY;
   const [date, setDate] = useState(DEMO_TODAY);
   const [rows, setRows] = useState<Record<string, Row>>({});
@@ -109,12 +111,12 @@ export function BulkLogDialog({ open, onOpenChange, pid }: { open: boolean; onOp
     let n = 0, over = 0;
     list.forEach((s) => {
       const r = rows[s.id]; if (!r) return;
-      if (r.skip) { run(logShift, s.id, { hours: 0, km: 0, fuelLiters: 0, output: "", note: r.note || "Không làm" }); n++; return; }
+      if (r.skip) { run(logShift, s.id, { hours: 0, km: 0, fuelLiters: 0, output: "", note: r.note || "Không làm" }, user?.id); n++; return; }
       const fuel = fuelOf(s.id, r);
       if (fuel > normOf(s.id, r) * 1.08) over++;
-      run(logShift, s.id, { hours: Number(r.hours), km: Number(r.km) || 0, fuelLiters: fuel, output: r.output, note: r.note }); n++;
+      run(logShift, s.id, { hours: Number(r.hours), km: Number(r.km) || 0, fuelLiters: fuel, output: r.output, note: r.note }, user?.id); n++;
     });
-    toast.success(`Đã lưu nhật trình ${n} ca ngày ${date.split("-").reverse().join("/")}`, { description: over ? `⚠ ${over} ca vượt định mức nhiên liệu` : undefined });
+    toast.success(`Đã lưu nhật trình ${n} ca ngày ${date.split("-").reverse().join("/")}`, { description: `Đã gửi Chỉ huy trưởng duyệt${over ? ` · ⚠ ${over} ca vượt định mức nhiên liệu` : ""}` });
     onOpenChange(false);
   };
   const lbl = "text-[11px] font-medium text-slate-500 md:hidden";

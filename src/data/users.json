@@ -1,5 +1,16 @@
 [
   {
+    "id": "u00",
+    "code": "NV000",
+    "name": "Nguyễn Mai Đô",
+    "role": "lanh_dao",
+    "title": "Chủ tịch",
+    "departmentId": "d-hdtv",
+    "isDemoAccount": true,
+    "phone": "0912345099",
+    "email": "donm@acc.vn"
+  },
+  {
     "id": "u01",
     "code": "NV001",
     "name": "Nguyễn Đức Toàn",
@@ -8,7 +19,7 @@
     "departmentId": "d-btgd",
     "isDemoAccount": true,
     "phone": "0912345100",
-    "email": "toan.nv001@acc.vn"
+    "email": "toannd@acc.vn"
   },
   {
     "id": "u02",
@@ -18,7 +29,7 @@
     "title": "Phó Tổng Giám đốc",
     "departmentId": "d-btgd",
     "phone": "0919458137",
-    "email": "hung.nv002@acc.vn"
+    "email": "hungnv@acc.vn"
   },
   {
     "id": "u03",
@@ -29,7 +40,7 @@
     "departmentId": "d-ktkt",
     "isDemoAccount": true,
     "phone": "0926571174",
-    "email": "quang.nv003@acc.vn"
+    "email": "quangbm@acc.vn"
   },
   {
     "id": "u04",
@@ -37,10 +48,10 @@
     "name": "Nguyễn Văn Biên",
     "role": "chi_huy_truong",
     "title": "Chỉ huy trưởng",
-    "departmentId": "d-acc244",
+    "departmentId": "d-acc24",
     "isDemoAccount": true,
     "phone": "0933684211",
-    "email": "bien.nv004@acc.vn"
+    "email": "biennv@acc.vn"
   },
   {
     "id": "u05",
@@ -48,9 +59,9 @@
     "name": "Lê Thị Mai",
     "role": "chi_huy_truong",
     "title": "Phó chỉ huy trưởng kỹ thuật",
-    "departmentId": "d-acc244",
+    "departmentId": "d-acc24",
     "phone": "0940797248",
-    "email": "mai.nv005@acc.vn"
+    "email": "mailt@acc.vn"
   },
   {
     "id": "u06",
@@ -58,10 +69,10 @@
     "name": "Phạm Văn Long",
     "role": "to_truong",
     "title": "Tổ trưởng tổ móng CPĐD",
-    "departmentId": "d-acc244",
+    "departmentId": "d-acc24",
     "team": "Tổ móng CPĐD số 1",
     "phone": "0947910285",
-    "email": "long.nv006@acc.vn"
+    "email": "longpv@acc.vn"
   },
   {
     "id": "u07",
@@ -69,10 +80,10 @@
     "name": "Nguyễn Minh Anh",
     "role": "to_truong",
     "title": "Mũi trưởng thi công khu bay",
-    "departmentId": "d-acc244",
+    "departmentId": "d-acc24",
     "team": "Mũi thi công khu bay",
     "phone": "0954023322",
-    "email": "anh.nv007@acc.vn"
+    "email": "anhnm@acc.vn"
   },
   {
     "id": "u08",
@@ -80,11 +91,11 @@
     "name": "Hoàng Quang Huy",
     "role": "to_truong",
     "title": "Tổ trưởng tổ BTXM mặt đường",
-    "departmentId": "d-acc244",
+    "departmentId": "d-acc24",
     "team": "Tổ BTXM mặt đường số 1",
     "isDemoAccount": true,
     "phone": "0961136359",
-    "email": "huy.nv008@acc.vn"
+    "email": "huyhq@acc.vn"
   },
   {
     "id": "u09",
@@ -92,10 +103,10 @@
     "name": "Đỗ Thanh Tùng",
     "role": "to_truong",
     "title": "Tổ trưởng tổ BTXM móng M150",
-    "departmentId": "d-acc244",
+    "departmentId": "d-acc24",
     "team": "Tổ BTXM M150 số 1",
     "phone": "0968249396",
-    "email": "tung.nv009@acc.vn"
+    "email": "tungdt@acc.vn"
   },
   {
     "id": "u10",
@@ -103,10 +114,10 @@
     "name": "Chu Anh Tài",
     "role": "bp_vat_tu",
     "title": "Cán bộ vật tư công trường",
-    "departmentId": "d-acc244",
+    "departmentId": "d-acc24",
     "isDemoAccount": true,
     "phone": "0975362433",
-    "email": "tai.nv010@acc.vn"
+    "email": "taica@acc.vn"
   },
   {
     "id": "u11",
@@ -114,9 +125,9 @@
     "name": "Lê Phú Khang",
     "role": "bp_vat_tu",
     "title": "Trưởng bộ phận vật tư",
-    "departmentId": "d-acc244",
+    "departmentId": "d-acc24",
     "phone": "0982475470",
-    "email": "khang.nv011@acc.vn"
+    "email": "khanglp@acc.vn"
   },
   {
     "id": "u12",
@@ -127,7 +138,7 @@
     "departmentId": "d-tbcn",
     "isDemoAccount": true,
     "phone": "0989588507",
-    "email": "thieu.nv012@acc.vn"
+    "email": "thieuvt@acc.vn"
   },
   {
     "id": "u13",
@@ -135,9 +146,9 @@
     "name": "Trần Quang Huy",
     "role": "phong_thiet_bi",
     "title": "Cán bộ xe máy công trường",
-    "departmentId": "d-acc244",
+    "departmentId": "d-acc24",
     "phone": "0996701544",
-    "email": "huy.nv013@acc.vn"
+    "email": "huytq@acc.vn"
   },
   {
     "id": "u14",
@@ -148,7 +159,7 @@
     "departmentId": "d-tckt",
     "isDemoAccount": true,
     "phone": "0903814581",
-    "email": "ha.nv014@acc.vn"
+    "email": "haltt@acc.vn"
   },
   {
     "id": "u15",
@@ -156,9 +167,9 @@
     "name": "Nguyễn Thu Hằng",
     "role": "ke_toan",
     "title": "Kế toán công trường",
-    "departmentId": "d-acc244",
+    "departmentId": "d-acc24",
     "phone": "0910927618",
-    "email": "hang.nv015@acc.vn"
+    "email": "hangnt@acc.vn"
   },
   {
     "id": "u16",
@@ -179,7 +190,7 @@
     "title": "Phó phòng Kinh tế - Kỹ thuật",
     "departmentId": "d-ktkt",
     "phone": "0924153692",
-    "email": "chau.nv017@acc.vn"
+    "email": "chaudm@acc.vn"
   },
   {
     "id": "u20",
@@ -189,7 +200,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc244",
     "phone": "0931266729",
-    "email": "khoi.nv020@acc.vn"
+    "email": "khoivd@acc.vn"
   },
   {
     "id": "u21",
@@ -199,7 +210,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc245",
     "phone": "0938379766",
-    "email": "thang.nv021@acc.vn"
+    "email": "thangbv@acc.vn"
   },
   {
     "id": "u22",
@@ -209,7 +220,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc24",
     "phone": "0945492803",
-    "email": "son.nv022@acc.vn"
+    "email": "sondc@acc.vn"
   },
   {
     "id": "u23",
@@ -219,7 +230,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc25",
     "phone": "0952605840",
-    "email": "vinh.nv023@acc.vn"
+    "email": "vinhnq@acc.vn"
   },
   {
     "id": "u24",
@@ -229,7 +240,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc24",
     "phone": "0959718877",
-    "email": "luc.nv024@acc.vn"
+    "email": "lucpv@acc.vn"
   },
   {
     "id": "u25",
@@ -239,7 +250,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc25",
     "phone": "0966831914",
-    "email": "truong.nv025@acc.vn"
+    "email": "truongmx@acc.vn"
   },
   {
     "id": "u26",
@@ -249,7 +260,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc245",
     "phone": "0973944951",
-    "email": "anh.nv026@acc.vn"
+    "email": "anhlt@acc.vn"
   },
   {
     "id": "u27",
@@ -259,7 +270,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc24",
     "phone": "0980057988",
-    "email": "nghia.nv027@acc.vn"
+    "email": "nghiath@acc.vn"
   },
   {
     "id": "u28",
@@ -269,7 +280,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-accdtxl",
     "phone": "0987170025",
-    "email": "dung.nv028@acc.vn"
+    "email": "dunghs@acc.vn"
   },
   {
     "id": "u29",
@@ -279,7 +290,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc25",
     "phone": "0994283062",
-    "email": "binh.nv029@acc.vn"
+    "email": "binhcv@acc.vn"
   },
   {
     "id": "u60",
@@ -289,7 +300,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc24",
     "phone": "0901396099",
-    "email": "thanh.nv060@acc.vn"
+    "email": "thanhlv@acc.vn"
   },
   {
     "id": "u61",
@@ -299,7 +310,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc25",
     "phone": "0908509136",
-    "email": "phuoc.nv061@acc.vn"
+    "email": "phuocnh@acc.vn"
   },
   {
     "id": "u62",
@@ -309,7 +320,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc244",
     "phone": "0915622173",
-    "email": "trong.nv062@acc.vn"
+    "email": "trongtd@acc.vn"
   },
   {
     "id": "u63",
@@ -319,7 +330,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc245",
     "phone": "0922735210",
-    "email": "bao.nv063@acc.vn"
+    "email": "baopq@acc.vn"
   },
   {
     "id": "u64",
@@ -329,7 +340,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc24",
     "phone": "0929848247",
-    "email": "hung.nv064@acc.vn"
+    "email": "hungdv@acc.vn"
   },
   {
     "id": "u65",
@@ -339,7 +350,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc244",
     "phone": "0936961284",
-    "email": "duc.nv065@acc.vn"
+    "email": "duchm@acc.vn"
   },
   {
     "id": "u66",
@@ -349,7 +360,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc245",
     "phone": "0943074321",
-    "email": "tien.nv066@acc.vn"
+    "email": "tienvv@acc.vn"
   },
   {
     "id": "u67",
@@ -359,7 +370,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc25",
     "phone": "0950187358",
-    "email": "huy.nv067@acc.vn"
+    "email": "huybq@acc.vn"
   },
   {
     "id": "u68",
@@ -369,7 +380,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc244",
     "phone": "0957300395",
-    "email": "nghia.nv068@acc.vn"
+    "email": "nghiant@acc.vn"
   },
   {
     "id": "u69",
@@ -379,7 +390,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc245",
     "phone": "0964413432",
-    "email": "lam.nv069@acc.vn"
+    "email": "lamdv@acc.vn"
   },
   {
     "id": "u70",
@@ -389,7 +400,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-accdtxl",
     "phone": "0971526469",
-    "email": "minh.nv070@acc.vn"
+    "email": "minhlq@acc.vn"
   },
   {
     "id": "u71",
@@ -399,7 +410,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc24",
     "phone": "0978639506",
-    "email": "hoa.nv071@acc.vn"
+    "email": "hoatx@acc.vn"
   },
   {
     "id": "u72",
@@ -409,7 +420,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc25",
     "phone": "0985752543",
-    "email": "tung.nv072@acc.vn"
+    "email": "tungpt@acc.vn"
   },
   {
     "id": "u73",
@@ -419,7 +430,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-accdtxl",
     "phone": "0992865580",
-    "email": "thinh.nv073@acc.vn"
+    "email": "thinhnd@acc.vn"
   },
   {
     "id": "u74",
@@ -429,7 +440,7 @@
     "title": "Chỉ huy trưởng công trường",
     "departmentId": "d-acc244",
     "phone": "0999978617",
-    "email": "cuong.nv074@acc.vn"
+    "email": "cuonghm@acc.vn"
   },
   {
     "id": "u30",
@@ -437,10 +448,10 @@
     "name": "Trịnh Văn Nam",
     "role": "to_truong",
     "title": "Tổ trưởng tổ thảm bê tông nhựa",
-    "departmentId": "d-acc244",
+    "departmentId": "d-acc24",
     "team": "Tổ thảm BTN",
     "phone": "0906091654",
-    "email": "nam.nv030@acc.vn"
+    "email": "namtv@acc.vn"
   },
   {
     "id": "u31",
@@ -451,7 +462,7 @@
     "departmentId": "d-acc24",
     "team": "Tổ thi công số 2",
     "phone": "0913204691",
-    "email": "phuc.nv031@acc.vn"
+    "email": "phuclh@acc.vn"
   },
   {
     "id": "u32",
@@ -462,7 +473,7 @@
     "departmentId": "d-acc24",
     "team": "Tổ thi công số 3",
     "phone": "0920317728",
-    "email": "lan.nv032@acc.vn"
+    "email": "lannt@acc.vn"
   },
   {
     "id": "u33",
@@ -473,7 +484,7 @@
     "departmentId": "d-acc244",
     "team": "Tổ thi công số 4",
     "phone": "0927430765",
-    "email": "manh.nv033@acc.vn"
+    "email": "manhpd@acc.vn"
   },
   {
     "id": "u34",
@@ -484,7 +495,7 @@
     "departmentId": "d-acc24",
     "team": "Tổ thi công số 5",
     "phone": "0934543802",
-    "email": "tuan.nv034@acc.vn"
+    "email": "tuanvm@acc.vn"
   },
   {
     "id": "u35",
@@ -495,7 +506,7 @@
     "departmentId": "d-acc24",
     "team": "Tổ thi công số 6",
     "phone": "0941656839",
-    "email": "thinh.nv035@acc.vn"
+    "email": "thinhdq@acc.vn"
   },
   {
     "id": "u36",
@@ -506,7 +517,7 @@
     "departmentId": "d-acc244",
     "team": "Tổ thi công số 7",
     "phone": "0948769876",
-    "email": "quyet.nv036@acc.vn"
+    "email": "quyethv@acc.vn"
   },
   {
     "id": "u37",
@@ -517,7 +528,7 @@
     "departmentId": "d-acc25",
     "team": "Tổ thi công số 8",
     "phone": "0955882913",
-    "email": "hong.nv037@acc.vn"
+    "email": "honglt@acc.vn"
   },
   {
     "id": "u38",
@@ -528,7 +539,7 @@
     "departmentId": "d-acc25",
     "team": "Tổ thi công số 9",
     "phone": "0962995950",
-    "email": "toan.nv038@acc.vn"
+    "email": "toankv@acc.vn"
   },
   {
     "id": "u39",
@@ -539,7 +550,7 @@
     "departmentId": "d-acc24",
     "team": "Tổ thi công số 10",
     "phone": "0969108987",
-    "email": "thu.nv039@acc.vn"
+    "email": "thudt@acc.vn"
   },
   {
     "id": "u40",
@@ -550,7 +561,7 @@
     "departmentId": "d-acc245",
     "team": "Tổ thi công số 11",
     "phone": "0976221024",
-    "email": "dinh.nv040@acc.vn"
+    "email": "dinhtc@acc.vn"
   },
   {
     "id": "u41",
@@ -561,7 +572,7 @@
     "departmentId": "d-acc245",
     "team": "Tổ thi công số 12",
     "phone": "0983334061",
-    "email": "hai.nv041@acc.vn"
+    "email": "hainv@acc.vn"
   },
   {
     "id": "u42",
@@ -572,7 +583,7 @@
     "departmentId": "d-acc244",
     "team": "Tổ thi công số 13",
     "phone": "0990447098",
-    "email": "thang.nv042@acc.vn"
+    "email": "thangld@acc.vn"
   },
   {
     "id": "u43",
@@ -583,7 +594,7 @@
     "departmentId": "d-acc24",
     "team": "Tổ thi công số 14",
     "phone": "0997560135",
-    "email": "kien.nv043@acc.vn"
+    "email": "kienav@acc.vn"
   },
   {
     "id": "u44",
@@ -594,7 +605,7 @@
     "departmentId": "d-acc244",
     "team": "Tổ thi công số 15",
     "phone": "0904673172",
-    "email": "khanh.nv044@acc.vn"
+    "email": "khanhtm@acc.vn"
   },
   {
     "id": "u45",
@@ -605,270 +616,271 @@
     "departmentId": "d-acc25",
     "team": "Tổ thi công số 16",
     "phone": "0911786209",
-    "email": "phat.nv045@acc.vn"
+    "email": "phatcv@acc.vn"
   },
   {
     "id": "op01",
     "code": "CN001",
     "name": "Nguyễn Văn Bảy",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0918899246",
-    "email": "bay.cn001@acc.vn"
+    "email": "baynv@acc.vn"
   },
   {
     "id": "op02",
     "code": "CN002",
     "name": "Trần Văn Cường",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0925012283",
-    "email": "cuong.cn002@acc.vn"
+    "email": "cuongtv@acc.vn"
   },
   {
     "id": "op03",
     "code": "CN003",
     "name": "Lê Văn Dũng",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0932125320",
-    "email": "dung.cn003@acc.vn"
+    "email": "dunglv@acc.vn"
   },
   {
     "id": "op04",
     "code": "CN004",
     "name": "Phạm Văn Đông",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0939238357",
-    "email": "dong.cn004@acc.vn"
+    "email": "dongpv@acc.vn"
   },
   {
     "id": "op05",
     "code": "CN005",
     "name": "Hoàng Văn Giang",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0946351394",
-    "email": "giang.cn005@acc.vn"
+    "email": "gianghv@acc.vn"
   },
   {
     "id": "op06",
     "code": "CN006",
     "name": "Vũ Văn Hòa",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0953464431",
-    "email": "hoa.cn006@acc.vn"
+    "email": "hoavv@acc.vn"
   },
   {
     "id": "op07",
     "code": "CN007",
     "name": "Đỗ Văn Khải",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0960577468",
-    "email": "khai.cn007@acc.vn"
+    "email": "khaidv@acc.vn"
   },
   {
     "id": "op08",
     "code": "CN008",
     "name": "Bùi Văn Lâm",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0967690505",
-    "email": "lam.cn008@acc.vn"
+    "email": "lambv@acc.vn"
   },
   {
     "id": "op09",
     "code": "CN009",
     "name": "Ngô Văn Mạnh",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0974803542",
-    "email": "manh.cn009@acc.vn"
+    "email": "manhnv@acc.vn"
   },
   {
     "id": "op10",
     "code": "CN010",
     "name": "Dương Văn Nghĩa",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0981916579",
-    "email": "nghia.cn010@acc.vn"
+    "email": "nghiadv@acc.vn"
   },
   {
     "id": "op11",
     "code": "CN011",
     "name": "Đinh Văn Oanh",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0988029616",
-    "email": "oanh.cn011@acc.vn"
+    "email": "oanhdv@acc.vn"
   },
   {
     "id": "op12",
     "code": "CN012",
     "name": "Lại Văn Phong",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0995142653",
-    "email": "phong.cn012@acc.vn"
+    "email": "phonglv@acc.vn"
   },
   {
     "id": "op13",
     "code": "CN013",
     "name": "Mạc Văn Quang",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0902255690",
-    "email": "quang.cn013@acc.vn"
+    "email": "quangmv@acc.vn"
   },
   {
     "id": "op14",
     "code": "CN014",
     "name": "Tăng Văn Sáng",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0909368727",
-    "email": "sang.cn014@acc.vn"
+    "email": "sangtv@acc.vn"
   },
   {
     "id": "op15",
     "code": "CN015",
     "name": "Triệu Văn Tâm",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0916481764",
-    "email": "tam.cn015@acc.vn"
+    "email": "tamtv@acc.vn"
   },
   {
     "id": "op16",
     "code": "CN016",
     "name": "Thái Văn Uy",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0923594801",
-    "email": "uy.cn016@acc.vn"
+    "email": "uytv@acc.vn"
   },
   {
     "id": "op17",
     "code": "CN017",
     "name": "Hứa Văn Việt",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0930707838",
-    "email": "viet.cn017@acc.vn"
+    "email": "viethv@acc.vn"
   },
   {
     "id": "op18",
     "code": "CN018",
     "name": "Quách Văn Xuân",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0937820875",
-    "email": "xuan.cn018@acc.vn"
+    "email": "xuanqv@acc.vn"
   },
   {
     "id": "op19",
     "code": "CN019",
     "name": "Phùng Văn Yên",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0944933912",
-    "email": "yen.cn019@acc.vn"
+    "email": "yenpv@acc.vn"
   },
   {
     "id": "op20",
     "code": "CN020",
     "name": "Cù Văn An",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0951046949",
-    "email": "an.cn020@acc.vn"
+    "email": "ancv@acc.vn"
   },
   {
     "id": "op21",
     "code": "CN021",
     "name": "La Văn Bình",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0958159986",
-    "email": "binh.cn021@acc.vn"
+    "email": "binhlv@acc.vn",
+    "isDemoAccount": true
   },
   {
     "id": "op22",
     "code": "CN022",
     "name": "Khúc Văn Chiến",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0965272023",
-    "email": "chien.cn022@acc.vn"
+    "email": "chienkv@acc.vn"
   },
   {
     "id": "op23",
     "code": "CN023",
     "name": "Ninh Văn Đạt",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0972385060",
-    "email": "dat.cn023@acc.vn"
+    "email": "datnv@acc.vn"
   },
   {
     "id": "op24",
     "code": "CN024",
     "name": "Giáp Văn Hiếu",
-    "role": "to_truong",
-    "title": "Công nhân vận hành xe máy (CMKT)",
+    "role": "cmkt",
+    "title": "Lái xe, lái máy (CMKT)",
     "departmentId": "d-tbcn",
     "isOperator": true,
     "phone": "0979498097",
-    "email": "hieu.cn024@acc.vn"
+    "email": "hieugv@acc.vn"
   }
 ]

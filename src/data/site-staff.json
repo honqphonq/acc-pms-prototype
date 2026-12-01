@@ -61,7 +61,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 2,
+    "safetyTraining": {
+      "date": "2026-06-04",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-05"
   },
   {
     "id": "ns-002",
@@ -125,7 +134,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 2,
+    "safetyTraining": {
+      "date": "2026-07-09",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-10"
   },
   {
     "id": "ns-003",
@@ -189,7 +207,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 2,
+    "safetyTraining": {
+      "date": "2026-07-18",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-19"
   },
   {
     "id": "ns-004",
@@ -253,7 +280,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-06-30",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-01",
+    "atldCardExpiry": "2027-04-06"
   },
   {
     "id": "ns-005",
@@ -317,7 +354,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-07-04",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-05",
+    "atldCardExpiry": "2027-04-15"
   },
   {
     "id": "ns-006",
@@ -381,7 +428,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-05-31",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-01",
+    "atldCardExpiry": "2027-04-24"
   },
   {
     "id": "ns-007",
@@ -445,7 +502,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-05-03",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-04",
+    "atldCardExpiry": "2026-12-02"
   },
   {
     "id": "ss-r3-1",
@@ -509,7 +576,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-06-29",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-30"
   },
   {
     "id": "ss-r3-2",
@@ -573,7 +649,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-06-29",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-30"
   },
   {
     "id": "ns-008",
@@ -637,7 +722,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-06-29",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-30"
   },
   {
     "id": "ns-009",
@@ -701,7 +795,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-04-28",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-04-29"
   },
   {
     "id": "ns-010",
@@ -765,7 +868,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-05-26",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-27",
+    "atldCardExpiry": "2027-06-17"
   },
   {
     "id": "ns-011",
@@ -829,7 +942,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": false
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-24",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-25"
   },
   {
     "id": "ns-012",
@@ -893,7 +1015,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-05-18",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-19",
+    "atldCardExpiry": "2026-12-02"
   },
   {
     "id": "ns-013",
@@ -957,7 +1089,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-05-24",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-25",
+    "atldCardExpiry": "2027-07-14"
   },
   {
     "id": "ns-014",
@@ -1021,7 +1163,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-06-08",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-09",
+    "atldCardExpiry": "2027-07-23"
   },
   {
     "id": "ns-015",
@@ -1059,7 +1211,16 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": false
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-07-08",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-09"
   },
   {
     "id": "ns-016",
@@ -1097,7 +1258,16 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-07-04",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-05"
   },
   {
     "id": "ns-017",
@@ -1135,7 +1305,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": "s11",
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-10",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-11"
   },
   {
     "id": "ns-018",
@@ -1173,7 +1352,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": "s11",
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-13",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-14"
   },
   {
     "id": "ns-019",
@@ -1211,7 +1399,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": "s11",
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-05-26",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-27",
+    "atldCardExpiry": "2026-12-02"
   },
   {
     "id": "ns-020",
@@ -1249,7 +1447,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": "s11",
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-05-10",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-11",
+    "atldCardExpiry": "2026-10-30"
   },
   {
     "id": "ns-021",
@@ -1281,7 +1489,16 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": "s11",
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-23",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-24"
   },
   {
     "id": "ns-022",
@@ -1319,7 +1536,16 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": "s11",
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-07-13",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-14"
   },
   {
     "id": "ns-023",
@@ -1351,7 +1577,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-06-07",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-08"
   },
   {
     "id": "ns-024",
@@ -1389,7 +1624,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-06-20",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-21",
+    "atldCardExpiry": "2027-10-21"
   },
   {
     "id": "ns-025",
@@ -1427,7 +1672,16 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-28",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-29"
   },
   {
     "id": "ns-026",
@@ -1465,7 +1719,16 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-31",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-01"
   },
   {
     "id": "ns-027",
@@ -1497,7 +1760,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-05-11",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-12",
+    "atldCardExpiry": "2027-11-17"
   },
   {
     "id": "ns-028",
@@ -1535,7 +1808,16 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-06-08",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-09"
   },
   {
     "id": "ns-029",
@@ -1573,7 +1855,16 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-06-15",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-16"
   },
   {
     "id": "ns-030",
@@ -1611,7 +1902,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-05",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-06"
   },
   {
     "id": "ns-031",
@@ -1649,7 +1949,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-14",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-15"
   },
   {
     "id": "ns-032",
@@ -1687,7 +1996,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-05-26",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-27",
+    "atldCardExpiry": "2028-01-01"
   },
   {
     "id": "ns-033",
@@ -1725,7 +2044,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": false
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-07-01",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-02"
   },
   {
     "id": "ns-034",
@@ -1763,7 +2091,16 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-07-06",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-07"
   },
   {
     "id": "ns-035",
@@ -1801,7 +2138,16 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-03",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-04"
   },
   {
     "id": "ns-036",
@@ -1839,7 +2185,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": false
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-07-17",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-18"
   },
   {
     "id": "ns-037",
@@ -1877,7 +2232,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-06-22",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-23"
   },
   {
     "id": "ns-038",
@@ -1915,7 +2279,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": false
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-22",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-23"
   },
   {
     "id": "ns-039",
@@ -1953,7 +2326,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-06-11",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-12"
   },
   {
     "id": "ns-040",
@@ -1991,7 +2373,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-13",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-14"
   },
   {
     "id": "ns-041",
@@ -2029,7 +2420,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-05-16",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-17",
+    "atldCardExpiry": "2028-03-22"
   },
   {
     "id": "ns-042",
@@ -2067,7 +2468,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-07-09",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-10"
   },
   {
     "id": "ns-043",
@@ -2105,7 +2515,16 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-07-21",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-22"
   },
   {
     "id": "ns-044",
@@ -2143,7 +2562,16 @@
       "hdld": false,
       "chung_chi": false,
       "bao_hiem": false
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-06-03",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-04"
   },
   {
     "id": "ns-045",
@@ -2181,7 +2609,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-06-03",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-04"
   },
   {
     "id": "ns-046",
@@ -2219,7 +2656,16 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-13",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-14"
   },
   {
     "id": "ns-047",
@@ -2257,7 +2703,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-07-11",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-12"
   },
   {
     "id": "ns-048",
@@ -2295,7 +2750,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-07-21",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-22",
+    "atldCardExpiry": "2028-05-24"
   },
   {
     "id": "ns-049",
@@ -2333,7 +2798,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": false
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-06-17",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-18",
+    "atldCardExpiry": "2028-06-02"
   },
   {
     "id": "ns-050",
@@ -2371,7 +2846,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-29",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-30"
   },
   {
     "id": "ns-051",
@@ -2409,7 +2893,16 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-27",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-28"
   },
   {
     "id": "ns-052",
@@ -2447,7 +2940,16 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": false
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-07-21",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-22"
   },
   {
     "id": "ns-053",
@@ -2485,7 +2987,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-06-19",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-20"
   },
   {
     "id": "ns-054",
@@ -2523,7 +3034,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": false
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-20",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-21"
   },
   {
     "id": "ns-055",
@@ -2555,7 +3075,17 @@
       "hdld": false,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-05-30",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-31",
+    "atldCardExpiry": "2028-07-26"
   },
   {
     "id": "ns-056",
@@ -2593,7 +3123,16 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-06-14",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-15"
   },
   {
     "id": "ns-057",
@@ -2631,7 +3170,16 @@
       "hdld": false,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-05-04",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-05"
   },
   {
     "id": "ns-058",
@@ -2669,7 +3217,16 @@
       "hdld": false,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-07-25",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-26"
   },
   {
     "id": "ns-059",
@@ -2707,7 +3264,17 @@
       "hdld": true,
       "chung_chi": true,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-07-10",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-11",
+    "atldCardExpiry": "2028-08-31"
   },
   {
     "id": "ns-060",
@@ -2745,7 +3312,17 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-05-23",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-05-24",
+    "atldCardExpiry": "2028-09-09"
   },
   {
     "id": "ns-061",
@@ -2783,7 +3360,16 @@
       "hdld": true,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-06-28",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-06-29"
   },
   {
     "id": "ns-062",
@@ -2821,6 +3407,392 @@
       "hdld": false,
       "chung_chi": false,
       "bao_hiem": true
-    }
+    },
+    "subcontractorId": null,
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-07-07",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-07-08"
+  },
+  {
+    "id": "ss-tp01",
+    "code": "NS0101",
+    "projectId": "p01",
+    "phone": "0910007919",
+    "idNo": "030007919171",
+    "birthYear": 1981,
+    "hometown": "Thái Bình",
+    "joinDate": "2026-09-02",
+    "status": "dang_lam",
+    "certificates": "Thẻ an toàn nhóm 3",
+    "safetyCard": true,
+    "healthCheck": "2026-02-15",
+    "name": "Trần Văn Hiệp",
+    "type": "to_truong",
+    "position": "Đội trưởng lắp đặt điện",
+    "team": "Đội lắp đặt đèn tín hiệu",
+    "idFront": null,
+    "idBack": null,
+    "certFiles": [],
+    "safetyCardFile": {
+      "id": "att-12-3805",
+      "name": "The ATLD.svg",
+      "type": "image/svg+xml",
+      "size": 3000,
+      "url": "assets/samples/the-atld.svg"
+    },
+    "healthFile": null,
+    "docs": {
+      "cccd": true,
+      "syll": true,
+      "ksk": true,
+      "the_at": true,
+      "hdld": true,
+      "chung_chi": true,
+      "bao_hiem": true
+    },
+    "subcontractorId": "s12",
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-09-02",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-09-03",
+    "atldCardExpiry": "2028-10-06"
+  },
+  {
+    "id": "ss-tp02",
+    "code": "NS0102",
+    "projectId": "p01",
+    "phone": "0910015838",
+    "idNo": "030015838342",
+    "birthYear": 1982,
+    "hometown": "Thái Bình",
+    "joinDate": "2026-09-02",
+    "status": "dang_lam",
+    "certificates": "Thẻ an toàn nhóm 3",
+    "safetyCard": true,
+    "healthCheck": "2026-03-15",
+    "name": "Lê Quốc Khánh",
+    "type": "cong_nhan",
+    "position": "Thợ điện",
+    "team": "Đội lắp đặt đèn tín hiệu",
+    "idFront": null,
+    "idBack": null,
+    "certFiles": [],
+    "safetyCardFile": {
+      "id": "att-12-3805",
+      "name": "The ATLD.svg",
+      "type": "image/svg+xml",
+      "size": 3000,
+      "url": "assets/samples/the-atld.svg"
+    },
+    "healthFile": null,
+    "docs": {
+      "cccd": true,
+      "syll": true,
+      "ksk": true,
+      "the_at": true,
+      "hdld": true,
+      "chung_chi": true,
+      "bao_hiem": false
+    },
+    "subcontractorId": "s12",
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-09-02",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-09-03",
+    "atldCardExpiry": "2026-10-30"
+  },
+  {
+    "id": "ss-tp03",
+    "code": "NS0103",
+    "projectId": "p01",
+    "phone": "0910023757",
+    "idNo": "030023757513",
+    "birthYear": 1983,
+    "hometown": "Thái Bình",
+    "joinDate": "2026-09-05",
+    "status": "dang_lam",
+    "certificates": "Thẻ an toàn nhóm 3",
+    "safetyCard": true,
+    "healthCheck": "2026-04-15",
+    "name": "Phạm Đình Lộc",
+    "type": "cong_nhan",
+    "position": "Thợ điện",
+    "team": "Đội lắp đặt đèn tín hiệu",
+    "idFront": null,
+    "idBack": null,
+    "certFiles": [],
+    "safetyCardFile": {
+      "id": "att-12-3805",
+      "name": "The ATLD.svg",
+      "type": "image/svg+xml",
+      "size": 3000,
+      "url": "assets/samples/the-atld.svg"
+    },
+    "healthFile": null,
+    "docs": {
+      "cccd": true,
+      "syll": true,
+      "ksk": true,
+      "the_at": true,
+      "hdld": true,
+      "chung_chi": true,
+      "bao_hiem": true
+    },
+    "subcontractorId": "s12",
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-09-05",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-09-06",
+    "atldCardExpiry": "2028-10-24"
+  },
+  {
+    "id": "ss-tp04",
+    "code": "NS0104",
+    "projectId": "p01",
+    "phone": "0910031676",
+    "idNo": "030031676684",
+    "birthYear": 1984,
+    "hometown": "Thái Bình",
+    "joinDate": "2026-09-05",
+    "status": "dang_lam",
+    "certificates": "Thẻ an toàn nhóm 3",
+    "safetyCard": false,
+    "healthCheck": "2026-05-15",
+    "name": "Vũ Hữu Nam",
+    "type": "cong_nhan",
+    "position": "Thợ hàn",
+    "team": "Đội lắp đặt đèn tín hiệu",
+    "idFront": null,
+    "idBack": null,
+    "certFiles": [],
+    "safetyCardFile": {
+      "id": "att-12-3805",
+      "name": "The ATLD.svg",
+      "type": "image/svg+xml",
+      "size": 3000,
+      "url": "assets/samples/the-atld.svg"
+    },
+    "healthFile": null,
+    "docs": {
+      "cccd": true,
+      "syll": true,
+      "ksk": true,
+      "the_at": false,
+      "hdld": true,
+      "chung_chi": true,
+      "bao_hiem": true
+    },
+    "subcontractorId": "s12",
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-09-05",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-09-06",
+    "atldCardExpiry": "2028-11-02"
+  },
+  {
+    "id": "ss-tp05",
+    "code": "NS0105",
+    "projectId": "p01",
+    "phone": "0910039595",
+    "idNo": "030039595855",
+    "birthYear": 1985,
+    "hometown": "Thái Bình",
+    "joinDate": "2026-10-12",
+    "status": "dang_lam",
+    "certificates": "Thẻ an toàn nhóm 3",
+    "safetyCard": true,
+    "healthCheck": "2025-10-02",
+    "name": "Đỗ Minh Phương",
+    "type": "cong_nhan",
+    "position": "Thợ điện",
+    "team": "Đội lắp đặt đèn tín hiệu",
+    "idFront": null,
+    "idBack": null,
+    "certFiles": [],
+    "safetyCardFile": {
+      "id": "att-12-3805",
+      "name": "The ATLD.svg",
+      "type": "image/svg+xml",
+      "size": 3000,
+      "url": "assets/samples/the-atld.svg"
+    },
+    "healthFile": null,
+    "docs": {
+      "cccd": true,
+      "syll": false,
+      "ksk": true,
+      "the_at": false,
+      "hdld": true,
+      "chung_chi": false,
+      "bao_hiem": false
+    },
+    "subcontractorId": "s12",
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-10-12",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-10-13",
+    "atldCardExpiry": "2028-11-11"
+  },
+  {
+    "id": "ss-tp06",
+    "code": "NS0106",
+    "projectId": "p01",
+    "phone": "0910047514",
+    "idNo": "030047515026",
+    "birthYear": 1986,
+    "hometown": "Thái Bình",
+    "joinDate": "2026-10-20",
+    "status": "dang_lam",
+    "certificates": "Thẻ an toàn nhóm 3",
+    "safetyCard": true,
+    "healthCheck": "2026-07-15",
+    "name": "Nguyễn Hữu Quý",
+    "type": "to_truong",
+    "position": "Đội trưởng sơn kẻ",
+    "team": "Đội sơn kẻ vạch",
+    "idFront": null,
+    "idBack": null,
+    "certFiles": [],
+    "safetyCardFile": {
+      "id": "att-12-3805",
+      "name": "The ATLD.svg",
+      "type": "image/svg+xml",
+      "size": 3000,
+      "url": "assets/samples/the-atld.svg"
+    },
+    "healthFile": null,
+    "docs": {
+      "cccd": true,
+      "syll": true,
+      "ksk": true,
+      "the_at": true,
+      "hdld": true,
+      "chung_chi": true,
+      "bao_hiem": true
+    },
+    "subcontractorId": "s14",
+    "safetyGroup": 3,
+    "safetyTraining": {
+      "date": "2026-10-20",
+      "trainer": "Lê Thị Mai (Phó CHT kỹ thuật)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-10-21",
+    "atldCardExpiry": "2026-12-02"
+  },
+  {
+    "id": "ss-tp07",
+    "code": "NS0107",
+    "projectId": "p01",
+    "phone": "0910055433",
+    "idNo": "030055434197",
+    "birthYear": 1987,
+    "hometown": "Thái Bình",
+    "joinDate": "2026-10-20",
+    "status": "dang_lam",
+    "certificates": "Thẻ an toàn nhóm 3",
+    "safetyCard": true,
+    "healthCheck": "2026-08-15",
+    "name": "Bùi Văn Sơn",
+    "type": "cong_nhan",
+    "position": "Thợ sơn kẻ",
+    "team": "Đội sơn kẻ vạch",
+    "idFront": null,
+    "idBack": null,
+    "certFiles": [],
+    "safetyCardFile": {
+      "id": "att-12-3805",
+      "name": "The ATLD.svg",
+      "type": "image/svg+xml",
+      "size": 3000,
+      "url": "assets/samples/the-atld.svg"
+    },
+    "healthFile": null,
+    "docs": {
+      "cccd": true,
+      "syll": true,
+      "ksk": true,
+      "the_at": true,
+      "hdld": true,
+      "chung_chi": true,
+      "bao_hiem": true
+    },
+    "subcontractorId": "s14",
+    "safetyGroup": 4,
+    "safetyTraining": {
+      "date": "2026-10-20",
+      "trainer": "Đặng Văn Khoa (Cán bộ an toàn)",
+      "content": "Nội quy công trường; nhận diện mối nguy theo bảng đánh giá rủi ro; sử dụng PTBVCN; an toàn khi làm việc gần đường bay đang khai thác",
+      "files": []
+    },
+    "ppeIssuedAt": "2026-10-21"
+  },
+  {
+    "id": "ss-tp08",
+    "code": "NS0108",
+    "projectId": "p01",
+    "phone": "0910063352",
+    "idNo": "030063353368",
+    "birthYear": 1988,
+    "hometown": "Thái Bình",
+    "joinDate": "2026-11-10",
+    "status": "dang_lam",
+    "certificates": "Thẻ an toàn nhóm 3",
+    "safetyCard": false,
+    "healthCheck": "2026-01-15",
+    "name": "Hoàng Văn Thái",
+    "type": "cong_nhan",
+    "position": "Thợ sơn kẻ",
+    "team": "Đội sơn kẻ vạch",
+    "idFront": null,
+    "idBack": null,
+    "certFiles": [],
+    "safetyCardFile": {
+      "id": "att-12-3805",
+      "name": "The ATLD.svg",
+      "type": "image/svg+xml",
+      "size": 3000,
+      "url": "assets/samples/the-atld.svg"
+    },
+    "healthFile": null,
+    "docs": {
+      "cccd": true,
+      "syll": true,
+      "ksk": false,
+      "the_at": false,
+      "hdld": true,
+      "chung_chi": false,
+      "bao_hiem": false
+    },
+    "subcontractorId": "s14",
+    "safetyGroup": 4,
+    "safetyTraining": null,
+    "ppeIssuedAt": null
   }
 ]

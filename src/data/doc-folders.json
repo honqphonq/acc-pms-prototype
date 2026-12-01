@@ -124,5 +124,19 @@
     "parentId": null,
     "name": "2. Bản vẽ thiết kế thi công",
     "order": 18
+  },
+  {
+    "id": "fd-019",
+    "projectId": "p01",
+    "parentId": "fd-013",
+    "name": "Đánh giá rủi ro",
+    "order": 17
+  },
+  {
+    "id": "fd-020",
+    "projectId": "p01",
+    "parentId": "fd-013",
+    "name": "Giấy phép làm việc",
+    "order": 18
   }
 ]

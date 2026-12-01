@@ -1,3 +1,4 @@
+import { operatorEligibility } from "@/services/operatorCheck";
 import { useEffect, useState } from "react";
 import { toast } from "sonner";
 import { Dialog, DialogBody, DialogContent, DialogFooter, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
@@ -112,7 +113,7 @@ export function DispatchDialog({ open, onOpenChange, equipmentIds, onDone }: { o
             {eqs.map((e) => (
               <div key={e.id} className="flex items-center justify-between gap-3">
                 <span className="min-w-0 truncate"><b>{e.code}</b> – {e.name} <span className="text-slate-500">· {db.projects.find((p) => p.id === e.currentProjectId)?.shortName ?? "Kho TCT"}</span></span>
-                {!recall && <select value={ops[e.id] ?? ""} onChange={(ev) => setOps({ ...ops, [e.id]: ev.target.value })} className="h-8 w-48 shrink-0 rounded-md border border-slate-300 bg-white px-2 text-[12.5px]"><option value="">— Chưa giao —</option>{db.operators.map((o) => <option key={o.id} value={o.id}>{o.name}</option>)}</select>}
+                {!recall && <select value={ops[e.id] ?? ""} onChange={(ev) => setOps({ ...ops, [e.id]: ev.target.value })} className="h-8 w-48 shrink-0 rounded-md border border-slate-300 bg-white px-2 text-[12.5px]"><option value="">— Chưa giao —</option>{db.operators.map((o) => <option key={o.id} value={o.id}>{o.name}{operatorEligibility(e, o).ok ? "" : " ⚠ không đủ ĐK"}</option>)}</select>}
               </div>
             ))}
           </div>

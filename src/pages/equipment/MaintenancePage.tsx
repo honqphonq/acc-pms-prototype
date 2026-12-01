@@ -32,7 +32,7 @@ const STATE_OPTS = [{ value: "moi", label: "Mới giao" }, { value: "dang", labe
 /** Hoàn thành bảo dưỡng → ghi lý lịch máy, đặt lại mốc bảo dưỡng */
 const onResult = (r: FlowRow, _v: Record<string, unknown>, db: Database) => { const p = r as unknown as MaintenancePlan; return addMaintenance(db, p.equipmentId, { type: "bao_duong", content: `${p.code}: ${p.content}`, cost: p.cost, date: p.completedAt ?? DEMO_TODAY }, true); };
 
-const CFG_KEY = "acc-pms:v10:maint-reminder";
+const CFG_KEY = "acc-pms:v11:maint-reminder";
 const loadCfg = () => { try { return JSON.parse(localStorage.getItem(CFG_KEY) ?? "") as { days: number; hours: number }; } catch { return { days: 7, hours: 30 }; } };
 
 export default function MaintenancePage() {

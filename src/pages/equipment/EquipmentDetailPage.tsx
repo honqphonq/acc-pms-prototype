@@ -22,10 +22,13 @@ import { releaseEquipment, saveRow } from "@/services/actions";
 import { AttachmentList, FilePreview, fileUrl, readFiles } from "@/components/common/Attachments";
 import { cn } from "@/utils/cn";
 import type { Attachment } from "@/types";
-import { equipmentWork, fuelUnit, getEquipmentUsage, isVehicle, maintenanceDue, maintenanceLeft, meterUnit, shiftFuelNorm, shiftMeter, sinceMaintenance, utilizationOf } from "@/services/selectors";
+import { OperatorLink } from "@/components/equipment/OperatorLink";
+import { ApprovalBadge } from "./ShiftApproval";
+import { Select } from "@/components/ui/select";
+import { equipmentWork, shiftCounted, fuelUnit, getEquipmentUsage, isVehicle, maintenanceDue, maintenanceLeft, meterUnit, shiftFuelNorm, shiftMeter, sinceMaintenance, utilizationOf } from "@/services/selectors";
 import { ASSIGNMENT_STATUS, EQUIPMENT_STATUS, SERIES } from "@/utils/constants";
 import { fmtDate, fmtNumber, fmtPct, fmtVnd } from "@/utils/format";
-import { DEMO_TODAY, addDays } from "@/utils/date";
+import { DEMO_TODAY } from "@/utils/date";
 
 export default function EquipmentDetailPage() {
   const { id } = useParams();
@@ -34,6 +37,7 @@ export default function EquipmentDetailPage() {
   const navigate = useNavigate();
   const confirm = useConfirm();
   const [dlg, setDlg] = useState<"edit" | "dispatch" | "shift" | "maint" | null>(null);
+  const [monthSel, setMonth] = useState("");
   const e = db.equipment.find((x) => x.id === id);
   if (!e) return <Card><EmptyState title="Không tìm thấy thiết bị" action={<Button onClick={() => navigate("/equipment/list")}>Về danh sách</Button>} /></Card>;
   const project = db.projects.find((p) => p.id === e.currentProjectId);
@@ -44,10 +48,20 @@ export default function EquipmentDetailPage() {
   const sinceMaint = sinceMaintenance(e);
   const mu = meterUnit(e);
   const veh = isVehicle(e);
-  const daily = Array.from({ length: 21 }, (_, i) => addDays(DEMO_TODAY, i - 21)).map((d) => {
-    const ss = shifts.filter((s) => s.date === d);
-    return { date: d.slice(8, 10) + "/" + d.slice(5, 7), "Giờ máy": ss.reduce((x, s) => x + s.hours, 0), "Nhiên liệu (lít)": ss.reduce((x, s) => x + s.fuelLiters, 0) };
+  const usage = db.equipmentUsage.filter((x) => x.equipmentId === e.id);
+  const months = [...new Set([...shifts.map((s) => s.date.slice(0, 7)), ...usage.map((x) => x.month)])].sort().reverse();
+  const month = monthSel || months[0] || DEMO_TODAY.slice(0, 7);
+  const mShifts = shifts.filter((s) => s.date.startsWith(month) && shiftCounted(s));
+  const mUsage = usage.filter((x) => x.month === month);
+  const mPending = shifts.filter((s) => s.date.startsWith(month) && s.logged !== false && !shiftCounted(s)).length;
+  const daysIn = (() => { const [y, m] = month.split("-").map(Number); return new Date(Date.UTC(y, m, 0)).getUTCDate(); })();
+  const days = Array.from({ length: daysIn }, (_, i) => `${month}-${String(i + 1).padStart(2, "0")}`).map((d) => {
+    const ss = mShifts.filter((s) => s.date === d);
+    const norm = ss.reduce((x, s) => x + shiftFuelNorm(e, s), 0);
+    return { d, n: ss.length, hours: ss.reduce((x, s) => x + s.hours, 0), km: ss.reduce((x, s) => x + (s.km ?? 0), 0), fuel: ss.reduce((x, s) => x + s.fuelLiters, 0), norm };
   });
+  const tot = days.reduce((a, x) => ({ n: a.n + x.n, hours: a.hours + x.hours, km: a.km + x.km, fuel: a.fuel + x.fuel, norm: a.norm + x.norm }), { n: 0, hours: mUsage.reduce((x, u) => x + u.hours, 0), km: 0, fuel: mUsage.reduce((x, u) => x + u.fuelLiters, 0), norm: 0 });
+  const daily = days.map((x) => ({ date: x.d.slice(8, 10), [veh ? "Km" : "Giờ máy"]: veh ? x.km : x.hours, "Nhiên liệu (lít)": Math.round(x.fuel * 10) / 10 }));
 
   return (
     <div className="space-y-4">
@@ -68,7 +82,7 @@ export default function EquipmentDetailPage() {
       <EquipmentGallery equipmentId={e.id} />
 
       <div className="grid grid-cols-2 gap-4 xl:grid-cols-4">
-        <KpiCard label="Dự án đang sử dụng" value={<span className="text-base">{project?.shortName ?? "Chưa phân bổ"}</span>} tone="info" sub={e.operatorId ? `Vận hành: ${db.users.find((x) => x.id === e.operatorId)?.name}` : "Chưa phân công người vận hành"} icon={<Truck />} onClick={project ? () => navigate(`/projects/${project.id}`) : undefined} />
+        <KpiCard label="Dự án đang sử dụng" value={<span className="text-base">{project?.shortName ?? "Chưa phân bổ"}</span>} tone="info" sub={<span onClick={(ev) => ev.stopPropagation()}>Vận hành: <OperatorLink equipment={e} operatorId={e.operatorId} compact /></span>} icon={<Truck />} onClick={project ? () => navigate(`/projects/${project.id}`) : undefined} />
         <KpiCard label="Giờ máy tại dự án hiện tại" value={fmtNumber(work.hours, 0)} unit="giờ" tone="success" icon={<Clock />} progress={utilizationOf(work)} sub={project ? `Từ khi về công trình · hiệu suất ${fmtPct(utilizationOf(work), 0)} · đồng hồ ${fmtNumber(e.totalHours, 0)} ${mu}` : `Chưa phân bổ · đồng hồ ${fmtNumber(e.totalHours, 0)} ${mu}`} />
         <KpiCard label="Nhiên liệu tiêu hao (3 tuần)" value={fmtNumber(u?.fuel ?? 0, 0)} unit="lít" tone={u && u.fuel > u.fuelNormTotal * 1.08 ? "danger" : "warning"} icon={<Fuel />} progress={u?.fuelNormTotal ? u.fuel / u.fuelNormTotal : 0} sub={`Định mức ${e.fuelNorm} ${fuelUnit(e)} · ${fmtPct(u?.fuelNormTotal ? u.fuel / u.fuelNormTotal : 0, 0)} định mức`} />
         <KpiCard label="Bảo dưỡng định kỳ" value={fmtNumber(sinceMaint, 0)} unit={`/ ${fmtNumber(e.maintenanceInterval, 0)} ${mu}`} tone={maintenanceDue(e) ? "danger" : "navy"} icon={<Wrench />} progress={sinceMaint / e.maintenanceInterval} sub={`${maintenanceDue(e) ? "Đã đến hạn · " : ""}${maintenanceLeft(e)}${e.maintenanceMonths ? ` (chu kỳ ${e.maintenanceMonths} tháng)` : ""}`} />
@@ -83,25 +97,50 @@ export default function EquipmentDetailPage() {
         </TabsList>
         <TabsContent value="shifts" className="space-y-4">
           <Card>
-            <CardHeader><CardTitle>Giờ máy theo ngày (21 ngày gần nhất)</CardTitle></CardHeader>
-            <CardContent className="h-56">
-              <ResponsiveContainer>
-                <BarChart data={daily} margin={{ left: -20, right: 4 }}>
-                  <CartesianGrid stroke="#eef2f6" vertical={false} />
-                  <XAxis dataKey="date" tickLine={false} interval={1} />
-                  <YAxis tickLine={false} axisLine={false} />
-                  <Tooltip cursor={{ fill: "#f1f5f9" }} />
-                  <Legend />
-                  <Bar dataKey="Giờ máy" fill={SERIES[0]} radius={[4, 4, 0, 0]} maxBarSize={18} />
-                </BarChart>
-              </ResponsiveContainer>
+            <CardHeader>
+              <CardTitle>Tổng hợp theo tháng</CardTitle>
+              <Select className="w-40" value={month} onChange={(ev) => setMonth(ev.target.value)} options={(months.length ? months : [month]).map((m) => ({ value: m, label: `Tháng ${m.slice(5)}/${m.slice(0, 4)}` }))} />
+            </CardHeader>
+            <CardContent className="space-y-4">
+              <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+                <div className="rounded-lg bg-slate-50 p-3"><div className="text-[12px] text-slate-500">Số ca làm việc</div><div className="text-xl font-bold">{fmtNumber(tot.n, 0)}{mUsage.length > 0 && !tot.n && <span className="text-sm font-normal text-slate-500"> {mUsage[0].workingDays} ngày</span>}</div></div>
+                <div className="rounded-lg bg-slate-50 p-3"><div className="text-[12px] text-slate-500">Tổng giờ máy</div><div className="text-xl font-bold">{fmtNumber(tot.hours, 1)} <span className="text-sm font-normal text-slate-500">giờ</span></div></div>
+                {veh && <div className="rounded-lg bg-slate-50 p-3"><div className="text-[12px] text-slate-500">Tổng km</div><div className="text-xl font-bold">{fmtNumber(tot.km, 0)} <span className="text-sm font-normal text-slate-500">km</span></div></div>}
+                <div className={cn("rounded-lg p-3", tot.norm && tot.fuel > tot.norm * 1.03 ? "bg-rose-50" : "bg-slate-50")}><div className="text-[12px] text-slate-500">Nhiên liệu cấp (theo nhật trình)</div><div className="text-xl font-bold">{fmtNumber(tot.fuel, 0)} <span className="text-sm font-normal text-slate-500">lít</span></div>{tot.norm > 0 && <div className={cn("text-[12px]", tot.fuel > tot.norm * 1.03 ? "font-semibold text-rose-600" : "text-slate-500")}>Định mức {fmtNumber(tot.norm, 0)} lít · {fmtPct(tot.fuel / tot.norm, 0)}</div>}</div>
+              </div>
+              {mPending > 0 && <p className="text-[12.5px] text-amber-700">Còn {mPending} nhật trình trong tháng chưa được Chỉ huy trưởng duyệt – chưa cộng vào số liệu.</p>}
+              {mShifts.length > 0 ? <>
+                <div className="h-52">
+                  <ResponsiveContainer>
+                    <BarChart data={daily} margin={{ left: -20, right: 4 }}>
+                      <CartesianGrid stroke="#eef2f6" vertical={false} />
+                      <XAxis dataKey="date" tickLine={false} interval={1} tick={{ fontSize: 11 }} />
+                      <YAxis tickLine={false} axisLine={false} />
+                      <Tooltip cursor={{ fill: "#f1f5f9" }} labelFormatter={(l) => `Ngày ${l}/${month.slice(5)}`} />
+                      <Legend />
+                      <Bar dataKey={veh ? "Km" : "Giờ máy"} fill={SERIES[0]} radius={[4, 4, 0, 0]} maxBarSize={14} />
+                      <Bar dataKey="Nhiên liệu (lít)" fill={SERIES[3]} radius={[4, 4, 0, 0]} maxBarSize={14} />
+                    </BarChart>
+                  </ResponsiveContainer>
+                </div>
+                <div className="max-h-80 overflow-y-auto rounded-lg border">
+                  <Table>
+                    <TableHeader><TableRow><TableHead>Ngày</TableHead><TableHead className="text-right">Số ca</TableHead><TableHead className="text-right">Giờ máy</TableHead>{veh && <TableHead className="text-right">Km</TableHead>}<TableHead className="text-right">Nhiên liệu (lít)</TableHead><TableHead className="text-right">Định mức (lít)</TableHead></TableRow></TableHeader>
+                    <TableBody>
+                      {days.filter((x) => x.n).map((x) => { const over = x.norm > 0 && x.fuel > x.norm * 1.08; return (
+                        <TableRow key={x.d} className={over ? "bg-rose-50/60" : undefined}><TableCell>{fmtDate(x.d)}</TableCell><TableCell className="tabular text-right">{x.n}</TableCell><TableCell className="tabular text-right">{fmtNumber(x.hours, 1)}</TableCell>{veh && <TableCell className="tabular text-right">{fmtNumber(x.km, 0)}</TableCell>}<TableCell className={cn("tabular text-right", over && "font-semibold text-rose-600")}>{fmtNumber(x.fuel, 1)}</TableCell><TableCell className="tabular text-right text-slate-500">{fmtNumber(x.norm, 1)}</TableCell></TableRow>
+                      ); })}
+                    </TableBody>
+                  </Table>
+                </div>
+              </> : <p className="text-[13px] text-slate-500">{mUsage.length ? "Tháng này chỉ có số liệu tổng hợp (trước khi áp dụng nhật trình theo ca)." : "Chưa có nhật trình trong tháng."}</p>}
             </CardContent>
           </Card>
           <Card>
             <CardHeader><CardTitle>Nhật ký ca máy</CardTitle>{e.status === "hoat_dong" && <Button size="sm" onClick={() => setDlg("shift")}><Plus /> Ghi ca máy</Button>}</CardHeader>
             {shifts.length === 0 ? <EmptyState title="Chưa có ca máy" /> : (
               <Table>
-                <TableHeader><TableRow><TableHead>Ngày</TableHead><TableHead>Ca</TableHead><TableHead>Công trình</TableHead><TableHead>Người vận hành</TableHead><TableHead className="text-right">{veh ? "Km" : "Giờ máy"}</TableHead><TableHead className="text-right">Nhiên liệu</TableHead><TableHead>Khối lượng</TableHead><TableHead>Ghi chú</TableHead></TableRow></TableHeader>
+                <TableHeader><TableRow><TableHead>Ngày</TableHead><TableHead>Ca</TableHead><TableHead>Công trình</TableHead><TableHead>Người vận hành</TableHead><TableHead className="text-right">{veh ? "Km" : "Giờ máy"}</TableHead><TableHead className="text-right">Nhiên liệu</TableHead><TableHead>{veh ? "Lịch trình / khối lượng" : "Khối lượng"}</TableHead><TableHead>Ghi chú</TableHead><TableHead>Duyệt</TableHead></TableRow></TableHeader>
                 <TableBody>
                   {shifts.slice(0, 30).map((s) => {
                     const over = s.fuelLiters > shiftFuelNorm(e, s) * 1.08;
@@ -111,7 +150,7 @@ export default function EquipmentDetailPage() {
                         <TableCell><UserCell userId={s.operatorId} /></TableCell>
                         <TableCell className="tabular text-right">{fmtNumber(shiftMeter(e, s))}</TableCell>
                         <TableCell className={`tabular text-right ${over ? "font-semibold text-rose-600" : ""}`}>{fmtNumber(s.fuelLiters)} l</TableCell>
-                        <TableCell className="text-xs">{s.output}</TableCell><TableCell className="text-xs text-rose-600">{s.note}</TableCell>
+                        <TableCell className="max-w-[260px] text-xs">{s.route && <div>{s.route}</div>}{s.output}</TableCell><TableCell className="text-xs text-rose-600">{s.note}</TableCell><TableCell><ApprovalBadge s={s} /></TableCell>
                       </TableRow>
                     );
                   })}
@@ -157,7 +196,7 @@ export default function EquipmentDetailPage() {
         <TabsContent value="info">
           <Card className="p-5">
             <dl className="grid gap-x-8 gap-y-3 text-[13px] md:grid-cols-3">
-              {[["Mã máy", e.code], ["XMTB", e.name], ["Nhóm XMTB", e.group], ["Hãng / model", e.brand], ["Biển số / số hiệu", e.plate], ["Năm sản xuất", e.year], ["Nguồn gốc", e.ownership === "so_huu" ? "Sở hữu" : "Thuê ngoài"], ...(e.ownership === "so_huu" ? [["Giá mua", e.purchasePrice ? `${fmtVnd(e.purchasePrice)} đ` : "—"]] : [["Đơn vị cho thuê", e.rentalSupplier ?? "—"], ["Đơn giá thuê", e.rentalRate ? `${fmtVnd(e.rentalRate)} đ/ca` : "—"]]), ["Người sử dụng", db.operators.find((o) => o.id === e.operatorId)?.name ?? "—"], ["Định mức nhiên liệu", `${e.fuelNorm} ${fuelUnit(e)}`], ["Chu kỳ bảo dưỡng", `${fmtNumber(e.maintenanceInterval, 0)} ${mu}${e.maintenanceMonths ? ` hoặc ${e.maintenanceMonths} tháng` : ""}`], ["Chỉ số đồng hồ", `${fmtNumber(e.totalHours, 0)} ${mu}`], ["Bảo dưỡng gần nhất", e.lastMaintenanceDate ? e.lastMaintenanceDate.split("-").reverse().join("/") : "—"], ["Loại", { o_to: "Xe ô tô", xe_bien_do: "Xe biển đỏ", may_thiet_bi: "Máy thiết bị" }[e.kind] ?? "—"], ["Mã tài sản", e.assetCode || "—"], ["Số khung / số máy", `${e.chassisNo || "—"} / ${e.engineNo || "—"}`], ["Cấp chất lượng", e.qualityGrade || "—"], ["QĐ điều động / HĐ thuê", e.decisionNo || "—"], ["Hạn kiểm định", e.inspectionDue ? e.inspectionDue.split("-").reverse().join("/") : "—"], ["Hạn bảo hiểm", e.insuranceDue ? e.insuranceDue.split("-").reverse().join("/") : "—"], ["Chứng minh chủ sở hữu", e.ownership === "so_huu" ? "Tài sản TCT" : e.ownerProof ? "Đã có" : "Chưa có"], ...(e.vetcCode ? [["Thẻ VETC / ePass", e.vetcCode]] : [])].map(([k, v]) => (
+              {[["Mã máy", e.code], ["XMTB", e.name], ["Nhóm XMTB", e.group], ["Hãng / model", e.brand], ["Biển số / số hiệu", e.plate], ["Năm sản xuất", e.year], ["Nguồn gốc", e.ownership === "so_huu" ? "Sở hữu" : "Thuê ngoài"], ...(e.ownership === "so_huu" ? [["Giá mua", e.purchasePrice ? `${fmtVnd(e.purchasePrice)} đ` : "—"]] : [["Đơn vị cho thuê", e.rentalSupplier ?? "—"], ["Đơn giá thuê", e.rentalRate ? `${fmtVnd(e.rentalRate)} đ/ca` : "—"]]), ["Người sử dụng", <OperatorLink key="op" equipment={e} operatorId={e.operatorId} />], ["Định mức nhiên liệu", `${e.fuelNorm} ${fuelUnit(e)}`], ["Chu kỳ bảo dưỡng", `${fmtNumber(e.maintenanceInterval, 0)} ${mu}${e.maintenanceMonths ? ` hoặc ${e.maintenanceMonths} tháng` : ""}`], ["Chỉ số đồng hồ", `${fmtNumber(e.totalHours, 0)} ${mu}`], ["Bảo dưỡng gần nhất", e.lastMaintenanceDate ? e.lastMaintenanceDate.split("-").reverse().join("/") : "—"], ["Loại", { o_to: "Xe ô tô", xe_bien_do: "Xe biển đỏ", may_thiet_bi: "Máy thiết bị" }[e.kind] ?? "—"], ["Mã tài sản", e.assetCode || "—"], ["Số khung / số máy", `${e.chassisNo || "—"} / ${e.engineNo || "—"}`], ["Cấp chất lượng", e.qualityGrade || "—"], ["QĐ điều động / HĐ thuê", e.decisionNo || "—"], ["Hạn kiểm định", e.inspectionDue ? e.inspectionDue.split("-").reverse().join("/") : "—"], ["Hạn bảo hiểm", e.insuranceDue ? e.insuranceDue.split("-").reverse().join("/") : "—"], ["Chứng minh chủ sở hữu", e.ownership === "so_huu" ? "Tài sản TCT" : e.ownerProof ? "Đã có" : "Chưa có"], ...(e.vetcCode ? [["Thẻ VETC / ePass", e.vetcCode]] : [])].map(([k, v]) => (
                 <div key={k as string}><dt className="text-xs text-slate-500">{k}</dt><dd className="font-medium text-slate-800">{v}</dd></div>
               ))}
             </dl>

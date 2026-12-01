@@ -17,7 +17,7 @@ import type { Project } from "@/types";
 
 type Form = Omit<Project, "id" | "approvalStatus" | "settlementStatus">;
 const empty: Form = {
-  code: "", name: "", shortName: "", category: "dan_dung", location: "", investor: "", contractor: "Tổng công ty ACC", unitId: "d-acc244", commanderId: "u04",
+  code: "", name: "", shortName: "", category: "dan_dung", location: "", investor: "", contractor: "Tổng công ty ACC", unitId: "d-acc24", commanderId: "u04",
   packageName: "", contractNo: "", contractDate: "2026-11-14", startDate: "2027-01-04", endDate: "2028-06-30", contractValue: 0, budget: 0, costRatio: 0.9,
   status: "chuan_bi", memberIds: [], description: "",
 };
@@ -98,9 +98,9 @@ export function ProjectFormDialog({ open, onOpenChange, project, onSaved }: { op
           <div>
             <div className="mb-2 text-[11px] font-semibold uppercase tracking-wide text-slate-500">Đơn vị thực hiện</div>
             <div className="grid gap-3 md:grid-cols-3">
-              <FormField label="Đơn vị thành viên"><Select value={f.unitId} onChange={(e) => set("unitId", e.target.value)} options={db.departments.filter(isUnit).map((d) => ({ value: d.id, label: d.name }))} /></FormField>
+              <FormField label="Đơn vị thực hiện"><Select value={f.unitId} onChange={(e) => set("unitId", e.target.value)} options={db.departments.filter(isUnit).map((d) => ({ value: d.id, label: d.name }))} /></FormField>
               <FormField label="Chỉ huy trưởng công trường"><Select value={f.commanderId} onChange={(e) => set("commanderId", e.target.value)} options={commanders.map((u) => ({ value: u.id, label: u.name }))} /></FormField>
-              <FormField label="Nhà thầu thi công"><Input value={f.contractor} onChange={(e) => set("contractor", e.target.value)} /></FormField>
+              <FormField label="Nhà thầu"><Input value={f.contractor} onChange={(e) => set("contractor", e.target.value)} /></FormField>
               <FormField label="Mô tả" className="md:col-span-3"><Textarea value={f.description} onChange={(e) => set("description", e.target.value)} /></FormField>
             </div>
           </div>

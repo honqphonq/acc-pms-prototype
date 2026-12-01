@@ -23,6 +23,7 @@ export const NAV: NavItem[] = [
       { label: "Tiến độ thi công", to: "/construction/plan" },
       { label: "Nhân sự thi công", to: "/construction/staff" },
       { label: "Hồ sơ thi công", to: "/construction/documents" },
+      { label: "An toàn vệ sinh lao động", to: "/construction/safety" },
     ],
   },
   {
@@ -72,6 +73,7 @@ export const PATH_LABELS: Record<string, string> = {
   methods: "Phương án tổ chức thi công",
   staff: "Nhân sự thi công",
   documents: "Hồ sơ thi công",
+  safety: "An toàn vệ sinh lao động",
   logs: "Nhật ký thi công",
   "value-report": "Giá trị thực hiện",
   materials: "Tài chính kế toán",

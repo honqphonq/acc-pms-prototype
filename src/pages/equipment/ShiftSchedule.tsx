@@ -41,17 +41,18 @@ export function fitsMachine(o: Operator | undefined, e: Equipment) {
   return !key || L.some((l) => l.kind === "chung_chi" && l.name.toLowerCase().includes(key));
 }
 
-type ChipState = "future" | "logged" | "missing";
+type ChipState = "future" | "logged" | "pending" | "missing";
 const CHIP: Record<ChipState, string> = {
   future: "border-sky-200 bg-sky-50 text-sky-800",
   logged: "border-green-200 bg-green-50 text-green-800",
+  pending: "border-violet-200 bg-violet-50 text-violet-800",
   missing: "border-amber-300 bg-amber-50 text-amber-800",
 };
 
 /** Lịch phân ca kiểu Base Shift: chọn tháng → tuần → ngày; mỗi ô ngày gồm các ca (Ca 1/2/3) với người vận hành */
 export function ShiftSchedule() {
   const { db, run } = useDb();
-  const { can } = useAuth();
+  const { can, user } = useAuth();
   const [pid, setPid] = useState("p01");
   const [view, setView] = useState<"month" | "week">("month");
   const [month, setMonth] = useState(DEMO_TODAY.slice(0, 7));
@@ -77,7 +78,7 @@ export function ShiftSchedule() {
   const eqOf = (id: string) => db.equipment.find((e) => e.id === id);
   const busy = (s: EquipmentShift) => db.equipmentShifts.some((x) => x.id !== s.id && x.operatorId === s.operatorId && x.date === s.date && x.shift === s.shift);
   const warn = (s: EquipmentShift) => busy(s) || !fitsMachine(db.operators.find((o) => o.id === s.operatorId), eqOf(s.equipmentId)!);
-  const state = (s: EquipmentShift): ChipState => (s.logged !== false ? "logged" : s.date < DEMO_TODAY ? "missing" : "future");
+  const state = (s: EquipmentShift): ChipState => (s.logged !== false ? (s.approval === "cho_duyet" ? "pending" : s.approval === "tra_lai" ? "missing" : "logged") : s.date < DEMO_TODAY ? "missing" : "future");
   const pending = db.equipmentShifts.filter((s) => s.projectId === pid && s.logged === false && s.date < DEMO_TODAY).length;
   const groups = [...new Set(db.equipment.filter((e) => e.currentProjectId === pid).map((e) => e.group))];
   const rows = axis === "eq" ? machines.map((e) => ({ id: e.id, title: e.code, sub: e.name })) : opsRows.map((o) => ({ id: o.id, title: o.name, sub: o.code }));
@@ -164,8 +165,8 @@ export function ShiftSchedule() {
       </div>
       <div className="flex flex-wrap items-center gap-4 border-t px-4 py-2 text-[12px] text-slate-600">
         <span className="flex items-center gap-1.5"><span className={cn("h-3 w-5 rounded border", CHIP.future)} />Đã phân, chưa đến ca</span>
-        <span className="flex items-center gap-1.5"><span className={cn("h-3 w-5 rounded border", CHIP.logged)} />Đã nhập nhật trình</span>
-        <span className="flex items-center gap-1.5"><span className={cn("h-3 w-5 rounded border", CHIP.missing)} />Ca đã qua, chưa nhập nhật trình</span>
+        <span className="flex items-center gap-1.5"><span className={cn("h-3 w-5 rounded border", CHIP.pending)} />Chờ CHT duyệt</span><span className="flex items-center gap-1.5"><span className={cn("h-3 w-5 rounded border", CHIP.logged)} />Đã duyệt nhật trình</span>
+        <span className="flex items-center gap-1.5"><span className={cn("h-3 w-5 rounded border", CHIP.missing)} />Chưa nhập / bị trả lại</span>
         <span className="flex items-center gap-1.5"><span className="h-3 w-5 rounded border ring-1 ring-rose-500" />Trùng người / chưa có chứng chỉ phù hợp</span>
         <span className="ml-auto text-slate-400">Bấm vào ô ngày để phân ca, đổi người hoặc nhập nhật trình</span>
       </div>
@@ -174,7 +175,7 @@ export function ShiftSchedule() {
       <BulkDialog open={bulk} onOpenChange={setBulk} pid={pid} machines={machines} defFrom={DEMO_TODAY > from ? DEMO_TODAY : from} defTo={to} />
       <ShiftConfigDialog open={cfg} onOpenChange={setCfg} />
       <BulkLogDialog open={bulkLog} onOpenChange={setBulkLog} pid={pid} />
-      <LogDialog shift={logS ?? null} onClose={() => setLogId(null)} onSave={(data) => { run(logShift, logId!, data); toast.success("Đã cập nhật nhật trình ca"); setLogId(null); }} opName={opName} />
+      <LogDialog shift={logS ?? null} onClose={() => setLogId(null)} onSave={(data) => { run(logShift, logId!, data, user?.id); toast.success("Đã cập nhật nhật trình ca"); setLogId(null); }} opName={opName} />
     </Card>
   );
 }

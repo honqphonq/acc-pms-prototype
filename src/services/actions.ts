@@ -132,7 +132,7 @@ export function deleteItem(db: Database, itemId: ID): Database {
   db = remove(db, "constructionPlans", (t) => t.itemId === itemId);
   return remove(db, "constructionLogs", (l) => ids.has(l.taskId));
 }
-export type TaskInput = Pick<PlanTask, "projectId" | "itemId" | "parentId" | "name" | "assigneeId" | "team" | "unit" | "contractQty" | "unitPrice" | "plannedStart" | "plannedEnd" | "isGroup"> & { note?: string; predecessors?: PlanTask["predecessors"] };
+export type TaskInput = Pick<PlanTask, "projectId" | "itemId" | "parentId" | "name" | "assigneeId" | "team" | "unit" | "contractQty" | "unitPrice" | "plannedStart" | "plannedEnd" | "isGroup"> & { note?: string; predecessors?: PlanTask["predecessors"]; estimateLineIds?: ID[] };
 export function createTask(db: Database, input: TaskInput): Database {
   const siblings = db.constructionPlans.filter((t) => t.itemId === input.itemId && t.parentId === input.parentId);
   const parentCode = input.parentId ? db.constructionPlans.find((t) => t.id === input.parentId)!.code : db.constructionItems.find((i) => i.id === input.itemId)!.code;
@@ -404,9 +404,7 @@ export function releaseEquipment(db: Database, equipmentId: ID): Database {
 }
 /** Bước 3–5 – ghi nhận ca máy, giờ máy, nhiên liệu */
 export function addShift(db: Database, s: Omit<EquipmentShift, "id">): Database {
-  db = insert(db, "equipmentShifts", { ...s, id: genId("sh") }, true);
-  const e = db.equipment.find((x) => x.id === s.equipmentId)!;
-  return patch(db, "equipment", e.id, { totalHours: Math.round((e.totalHours + shiftMeter(e, s)) * 10) / 10 });
+  return insert(db, "equipmentShifts", { ...s, id: genId("sh"), logged: true, approval: "cho_duyet" }, true);
 }
 export const deleteShift = (db: Database, id: ID) => remove(db, "equipmentShifts", (s) => s.id === id);
 export function addMaintenance(db: Database, equipmentId: ID, m: { type: "bao_duong" | "sua_chua"; content: string; cost: number; date: string }, finish: boolean): Database {
@@ -560,14 +558,26 @@ export function assignShift(db: Database, equipmentId: ID, projectId: ID, date: 
   return insert(db, "equipmentShifts", { id: genId("sh"), equipmentId, projectId, date, shift, operatorId, hours: 0, fuelLiters: 0, output: "", note: "", km: 0, logged: false }, true);
 }
 /** Nhật trình cuối ca: giờ máy / km, khối lượng, nhiên liệu → cộng giờ máy cho thiết bị */
-export function logShift(db: Database, id: ID, data: { hours: number; km: number; fuelLiters: number; output: string; note: string }): Database {
+export function logShift(db: Database, id: ID, data: Partial<EquipmentShift> & { hours: number; km: number; fuelLiters: number; output: string; note: string }, byId?: ID): Database {
   const s = db.equipmentShifts.find((x) => x.id === id);
   if (!s) return db;
   const e = db.equipment.find((x) => x.id === s.equipmentId)!;
-  const delta = shiftMeter(e, data) - (s.logged ? shiftMeter(e, s) : 0);
-  db = patch(db, "equipmentShifts", id, { ...data, logged: true });
-  return patch(db, "equipment", e.id, { totalHours: Math.round((e.totalHours + delta) * 10) / 10 });
+  // ca đã duyệt bị sửa lại → trừ số đã cộng, chờ duyệt lại
+  if (s.logged !== false && (s.approval ?? "da_duyet") === "da_duyet") db = patch(db, "equipment", e.id, { totalHours: Math.round((e.totalHours - shiftMeter(e, s)) * 10) / 10 });
+  return patch(db, "equipmentShifts", id, { ...data, logged: true, approval: "cho_duyet", submittedById: byId ?? s.submittedById, rejectReason: undefined, rejectedById: undefined, approvedById: undefined, approvedAt: undefined });
 }
+/** Chỉ huy trưởng duyệt nhật trình → cộng giờ máy / km vào đồng hồ thiết bị */
+export function approveShifts(db: Database, ids: ID[], byId: ID): Database {
+  ids.forEach((id) => {
+    const s = db.equipmentShifts.find((x) => x.id === id);
+    if (!s || s.approval !== "cho_duyet") return;
+    const e = db.equipment.find((x) => x.id === s.equipmentId)!;
+    db = patch(db, "equipmentShifts", id, { approval: "da_duyet", approvedById: byId, approvedAt: DEMO_TODAY });
+    db = patch(db, "equipment", e.id, { totalHours: Math.round((e.totalHours + shiftMeter(e, s)) * 10) / 10 });
+  });
+  return db;
+}
+export const rejectShift = (db: Database, id: ID, byId: ID, reason: string) => patch(db, "equipmentShifts", id, { approval: "tra_lai", rejectedById: byId, rejectReason: reason });
 
 // ======================= PHIẾU NHẬP / XUẤT NHIỀU DÒNG =======================
 export interface VoucherLine { materialId: ID; docQty: number; qty: number }
@@ -667,4 +677,24 @@ export function reviewDirective(db: Database, id: ID, userId: ID, ok: boolean, r
   let next = logDirective(db, id, userId, `yêu cầu làm lại: ${reason}`, { status: "dang_thuc_hien", completedAt: undefined, reviewedAt: undefined });
   next = addDirectiveComment(next, id, userId, `Yêu cầu làm lại: ${reason}`);
   return pushNotification(next, { type: "task", severity: "warning", title: `Yêu cầu làm lại: ${d.title}`, message: `${d.code} · ${reason}`, projectId: d.projectId, link: `/directives?id=${id}` });
+}
+
+/** Đơn giá công việc lấy từ dự toán: Σ thành tiền các dòng dự toán gắn với việc ÷ khối lượng kế hoạch */
+export function estimateUnitPrice(db: Database, projectId: ID, lineIds: ID[] | undefined, qty: number): number | null {
+  if (!lineIds?.length || !(qty > 0)) return null;
+  const est = db.estimates.find((e) => e.projectId === projectId);
+  if (!est) return null;
+  const v = est.lines.filter((l) => lineIds.includes(l.id) && l.level === 3).reduce((s, l) => s + l.qty * l.price, 0);
+  return v > 0 ? Math.round(v / qty) : null;
+}
+/** Lưu dự toán và cập nhật lại đơn giá các công việc đã gắn dòng dự toán */
+export function saveEstimate(db: Database, est: Database["estimates"][number]): Database {
+  db = db.estimates.some((e) => e.id === est.id) ? patch(db, "estimates", est.id, est) : insert(db, "estimates", est, true);
+  const tasks = db.constructionPlans.map((t) => {
+    if (t.projectId !== est.projectId || t.isGroup || !t.estimateLineIds?.length) return t;
+    const ids = t.estimateLineIds.filter((id) => est.lines.some((l) => l.id === id));
+    const p = estimateUnitPrice(db, t.projectId, ids, t.contractQty);
+    return { ...t, estimateLineIds: ids, unitPrice: p ?? 0 };
+  });
+  return setCol(db, "constructionPlans", tasks);
 }

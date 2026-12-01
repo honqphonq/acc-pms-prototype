@@ -18,7 +18,7 @@ const SCENARIOS: Scenario[] = [
   {
     no: 1, title: "Ban lãnh đạo giám sát dự án", role: "lanh_dao", userId: "u01", goal: "Nắm tình hình các dự án, dự án đúng / chậm tiến độ, lãi – lỗ theo hợp đồng, chi phí, nghiệm thu và máy móc thiết bị.",
     steps: [
-      { text: "Trang chủ: trạng thái dự án (Chưa bắt đầu / Đúng tiến độ / Chậm tiến độ), biểu đồ Hợp đồng – Chi phí – Nghiệm thu theo dự án (xếp theo lãi), số lượng XMTB theo loại", to: "/" },
+      { text: "Trang chủ: trạng thái dự án (Chưa bắt đầu / Đúng tiến độ / Chậm tiến độ), biểu đồ Hợp đồng – Sản lượng – Nghiệm thu – Chi phí đã giải ngân theo dự án (sản lượng = KL đã làm × đơn giá dự toán), số lượng XMTB theo loại", to: "/" },
       { text: "Danh sách dự án: bấm thanh tiến độ để xem % hoàn thành, % kế hoạch đến hôm nay và lý do trạng thái", to: "/projects" },
       { text: "Tiến độ Gantt SB Gia Bình kiểu Tracking Gantt: kế hoạch xám mờ, thực tế đè lên (đậm = đã làm, xanh = đúng / đỏ = chậm); di chuột xem kế hoạch đến hôm nay, chậm bao nhiêu, năng suất cần để kịp hạn", to: "/construction/plan/p01" },
       { text: "Công việc điều hành: mở CV-003 đang “Chờ review” → Đạt hoặc Yêu cầu làm lại", to: "/directives?id=cv03" },
@@ -45,7 +45,10 @@ const SCENARIOS: Scenario[] = [
     steps: [
       { text: "Danh mục XMTB: sắp xếp Mới cập nhật / Tên A → Z; cột Người sử dụng, Giá mua / Đơn giá thuê", to: "/equipment/list" },
       { text: "Tick nhiều máy → Điều động: chọn dự án và người sử dụng cho từng máy, có hiệu lực ngay", to: "/equipment/list" },
-      { text: "Phân ca: Cấu hình ca (ca mẫu dùng chung), Phân ca hàng loạt, Nhập nhật trình theo ngày (tổ trưởng nhập hộ, Lưu tất cả)", to: "/equipment/shifts" },
+      { text: "Phân ca: Cấu hình ca (ca mẫu dùng chung), Phân ca hàng loạt, Nhập nhật trình theo ngày (tổ trưởng nhập hộ máy thi công)", to: "/equipment/shifts" },
+      { text: "Lái xe La Văn Bình (tài khoản demo “Lái xe”): Nhật trình của tôi → nhập lịch trình, km đầu / cuối ca, nhiên liệu, ảnh → Gửi Chỉ huy trưởng duyệt", to: "/equipment/shifts?tab=my" },
+      { text: "Chỉ huy trưởng: Duyệt nhật trình (vượt định mức tô đỏ) → Duyệt / Trả lại kèm lý do; chỉ ca đã duyệt mới cộng giờ máy, km, nhiên liệu", to: "/equipment/shifts?tab=approve" },
+      { text: "Chi tiết xe M245.0147: bấm tên người vận hành → hồ sơ Nhân viên CMKT, nhãn Đủ / Không đủ điều kiện; tab Ca máy & nhiên liệu chọn tháng xem giờ máy, km, nhiên liệu", to: "/equipment/eq-030" },
       { text: "Sửa chữa / Bảo dưỡng / Sự cố: tạo và giao việc → người được giao Tiếp nhận → Cập nhật kết quả, chi phí, biên bản; chi tiết có lịch sử hoạt động", to: "/equipment/repairs" },
       { text: "Bảo dưỡng: cảnh báo đến hạn theo giờ máy / km hoặc theo tháng", to: "/equipment/maintenance" },
     ],
@@ -55,7 +58,8 @@ const SCENARIOS: Scenario[] = [
     steps: [
       { text: "Phương án TCTC: mở phương án → Tải bản mới (bản cũ tự lưu) · góp ý · thêm người theo dõi · lịch sử hoạt động", to: "/construction/methods" },
       { text: "Hồ sơ thi công: thư mục nhiều cấp, tải lên tài liệu", to: "/construction/documents" },
-      { text: "Nhân sự thi công: lọc theo loại chức danh, giấy tờ Có / Không", to: "/construction/staff" },
+      { text: "Nhân sự thi công: 2 tab Nhân sự TCT / Nhân sự nhà thầu phụ, lọc theo loại chức danh, giấy tờ Có / Không", to: "/construction/staff" },
+      { text: "An toàn vệ sinh lao động: checklist chuẩn bị trước thi công, checklist đầu vào từng nhân sự (thẻ chính thức / thẻ tạm), máy thiết bị (YCNN không kiểm định → không được đưa vào), kiểm tra hiện trường – lỗi lặp lần 3 đề xuất dừng thi công", to: "/construction/safety" },
     ],
   },
   {
@@ -73,11 +77,13 @@ const SCENARIOS: Scenario[] = [
 const ASSUMPTIONS = [
   "Ngày dữ liệu demo cố định 14/11/2026 để kịch bản trình diễn luôn nhất quán.",
   "Dự án Sân bay Gia Bình dùng tiến độ thi công chi tiết thật (28/04/2026 – 25/04/2027); khối lượng thực hiện là giả lập. Các dự án khác là dữ liệu minh họa rút gọn.",
-  "Tiến độ không quy ra tiền: % công việc = KL lũy kế ÷ KL hợp đồng; % nhóm, hạng mục, dự án = trung bình cộng các việc con. % kế hoạch đến hôm nay nội suy theo ngày của từng công việc.",
+  "Sản lượng thi công = KL đã làm × đơn giá; đơn giá công việc = Σ thành tiền các dòng dự toán gắn với việc ÷ khối lượng kế hoạch. Tiến độ (% hoàn thành) vẫn không quy ra tiền: % công việc = KL lũy kế ÷ KL hợp đồng; % nhóm, hạng mục, dự án = trung bình cộng các việc con. % kế hoạch đến hôm nay nội suy theo ngày của từng công việc.",
   "Trạng thái dự án: Chưa bắt đầu (chưa khởi công); chưa qua 1/3 thời gian thi công = Đúng tiến độ; sau đó % hoàn thành ≥ % kế hoạch = Đúng tiến độ, thấp hơn = Chậm tiến độ (cách đo đang chờ ACC xác nhận).",
   "Kế hoạch tiến độ chỉ Chỉ huy trưởng được điều chỉnh. Trạng thái công việc so với mốc kế hoạch (KL hợp đồng ÷ số ngày × số ngày đã qua tính từ ngày bắt đầu kế hoạch), không phụ thuộc ngày bắt đầu thực tế; thiếu dù ít cũng là chậm.",
   "Phân hệ kế toán không thay phần mềm kế toán: số liệu được nhập tay hoặc import Excel theo file mẫu.",
-  "Lãi / lỗ trên Trang chủ = giá trị nghiệm thu − chi phí thực hiện, lũy kế từ khởi công đến nay.",
+  "Lãi / lỗ trên Trang chủ = giá trị nghiệm thu − chi phí đã giải ngân (chi phí tập hợp), lũy kế từ khởi công đến nay.",
+  "Nhật trình xe máy: lái xe / tổ trưởng gửi → Chỉ huy trưởng dự án duyệt; chỉ nhật trình đã duyệt mới được cộng vào giờ máy, km, nhiên liệu và mốc bảo dưỡng.",
+  "Đủ điều kiện vận hành: có GPLX (xe) hoặc chứng chỉ đúng loại máy còn hạn, khám sức khỏe còn hạn (12 tháng), có thẻ ATLĐ.",
   "File đính kèm (ảnh, PDF) được lưu ngay trên trình duyệt để xem trước; prototype không có máy chủ lưu file.",
   "Cảnh báo vật tư: tồn < tồn tối thiểu = thiếu hụt; tiêu hao ≥ 90% định mức = sắp vượt; > 100% = vượt định mức.",
 ];

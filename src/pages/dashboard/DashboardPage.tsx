@@ -79,7 +79,7 @@ export default function DashboardPage() {
 
   if (loading) return <PageSkeleton />;
 
-  const CAT_SHORT: Record<ProjectCategory, string> = { quoc_phong: "Quốc phòng", giao_thong: "Giao thông", dan_dung: "Dân dụng" };
+  const CAT_SHORT: Record<ProjectCategory, string> = { giao_thong: "Giao thông", dan_dung: "Dân dụng" };
   const catData = (Object.keys(CATEGORY_LABELS) as ProjectCategory[]).map((c) => {
     const l = running.filter((s) => s.project.category === c);
     return { cat: c, name: CAT_SHORT[c], total: l.length, chua_bat_dau: l.filter((s) => s.health === "chua_bat_dau").length, dung_tien_do: l.filter((s) => s.health === "dung_tien_do").length, cham_tien_do: l.filter((s) => s.health === "cham_tien_do").length };
@@ -108,7 +108,7 @@ export default function DashboardPage() {
         <KpiCard label="Số dự án" value={running.length} unit="dự án" icon={<Construction />} tone="info" onClick={() => openHealth()} sub={`${countHealth("cham_tien_do")} chậm · ${countHealth("dung_tien_do")} đúng tiến độ${countHealth("chua_bat_dau") ? ` · ${countHealth("chua_bat_dau")} chưa bắt đầu` : ""}`} />
         <KpiCard label="Giá trị hợp đồng" value={fmtNumber(contract / 1e9, 0)} unit="tỷ đồng" icon={<Wallet />} tone="primary" onClick={() => openValue("Giá trị hợp đồng", `Tổng ${ty(contract)} · ${stats.length} dự án`, (s) => s.project.contractValue, "Giá trị hợp đồng", (Object.keys(CATEGORY_LABELS) as ProjectCategory[]).map((c) => ({ key: c, label: CATEGORY_LABELS[c], color: CATEGORY_COLORS[c], test: (s) => s.project.category === c })))} sub={`Tổng giá trị hợp đồng của ${stats.length} dự án`} />
         <KpiCard label="Giá trị đã nghiệm thu" value={fmtNumber(accepted / 1e9, 0)} unit="tỷ đồng" icon={<ClipboardCheck />} tone="warning" progress={contract ? accepted / contract : 0} sub={`${fmtPct(contract ? accepted / contract : 0)} giá trị hợp đồng`} onClick={() => openValue("Giá trị đã nghiệm thu", `Tổng ${ty(accepted)} · ${fmtPct(contract ? accepted / contract : 0)} giá trị hợp đồng`, (s) => s.acceptedValue, "Đã nghiệm thu", [{ key: "co", label: "Đã có nghiệm thu", color: CHART_COLORS.success, test: (s) => s.acceptedValue > 0 }, { key: "chua", label: "Chưa nghiệm thu", color: CHART_COLORS.warning, test: (s) => s.acceptedValue <= 0 }])} />
-        <KpiCard label="Chi phí thực hiện" value={fmtNumber(cost / 1e9, 0)} unit="tỷ đồng" icon={<Receipt />} tone="navy" onClick={() => openValue("Chi phí thực hiện", `Tổng ${ty(cost)} · ${fmtPct(budget ? cost / budget : 0)} ngân sách dự kiến`, (s) => s.cost, "Chi phí", [{ key: "trong", label: "Trong ngân sách", color: CHART_COLORS.success, test: (s) => s.cost <= s.project.budget }, { key: "vuot", label: "Vượt ngân sách", color: CHART_COLORS.danger, test: (s) => s.cost > s.project.budget }])} progress={budget ? cost / budget : 0} sub={`${fmtPct(budget ? cost / budget : 0)} ngân sách dự kiến (${fmtNumber(budget / 1e9, 0)} tỷ)`} />
+        <KpiCard label="Chi phí đã giải ngân" value={fmtNumber(cost / 1e9, 0)} unit="tỷ đồng" icon={<Receipt />} tone="navy" onClick={() => openValue("Chi phí đã giải ngân", `Tổng ${ty(cost)} · ${fmtPct(budget ? cost / budget : 0)} ngân sách dự kiến`, (s) => s.cost, "Chi phí", [{ key: "trong", label: "Trong ngân sách", color: CHART_COLORS.success, test: (s) => s.cost <= s.project.budget }, { key: "vuot", label: "Vượt ngân sách", color: CHART_COLORS.danger, test: (s) => s.cost > s.project.budget }])} progress={budget ? cost / budget : 0} sub={`${fmtPct(budget ? cost / budget : 0)} ngân sách dự kiến (${fmtNumber(budget / 1e9, 0)} tỷ)`} />
         <KpiCard label="Đã thu từ Chủ đầu tư" value={fmtNumber(paid / 1e9, 0)} unit="tỷ đồng" icon={<Banknote />} tone="success" progress={accepted ? paid / accepted : 0} sub={`${fmtPct(accepted ? paid / accepted : 0)} giá trị nghiệm thu`} onClick={() => openValue("Đã thu từ Chủ đầu tư", `Tổng ${ty(paid)} · ${fmtPct(accepted ? paid / accepted : 0)} giá trị nghiệm thu`, (s) => s.paidValue, "Đã thu", [{ key: "con", label: "Còn phải thu", color: CHART_COLORS.warning, test: (s) => s.paidValue < s.acceptedValue }, { key: "du", label: "Đã thu đủ", color: CHART_COLORS.success, test: (s) => s.acceptedValue > 0 && s.paidValue >= s.acceptedValue }])} />
       </div>
 
@@ -149,7 +149,7 @@ export default function DashboardPage() {
       <div className="mt-4"><ContractCostAcceptance stats={stats.filter((s) => s.project.status === "dang_thi_cong")} /></div>
 
       {/* 3. Thẻ công trình theo loại – cuộn ngang, tối đa 2 dòng */}
-      {(["quoc_phong", "giao_thong", "dan_dung"] as ProjectCategory[]).map((cat) => {
+      {(["giao_thong", "dan_dung"] as ProjectCategory[]).map((cat) => {
         const list = stats.filter((s) => s.project.category === cat);
         return list.length ? <CategoryRow key={cat} category={cat} list={list} /> : null;
       })}

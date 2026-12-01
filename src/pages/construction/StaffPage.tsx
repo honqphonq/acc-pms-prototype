@@ -1,5 +1,7 @@
 import { HealthDate, healthState } from "@/components/common/HealthDate";
 import { useDb } from "@/hooks/useDb";
+import { useQueryParam } from "@/hooks/useQueryParam";
+import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { StatusBadge } from "@/components/common/StatusBadge";
 import { RegistryPage } from "@/components/registry/RegistryPage";
 import { DEMO_TODAY } from "@/utils/date";
@@ -30,24 +32,35 @@ const docOptions = [{ value: "co", label: "Có" }, { value: "khong", label: "Kh�
 
 export default function StaffPage() {
   const { db } = useDb();
-  const teams = [...new Set(db.siteStaff.map((s) => s.team))].sort().map((t) => ({ value: t, label: t }));
+  const [tab, setTab] = useQueryParam("tab", "tct");
+  const tp = tab === "thau_phu";
+  const isTp = (s: SiteStaff) => !!s.subcontractorId;
+  const rows = db.siteStaff.filter((s) => isTp(s) === tp);
+  const subs = db.suppliers.filter((x) => x.type === "thau_phu");
+  const subName = (id?: string | null) => subs.find((x) => x.id === id)?.name ?? "—";
+  const teams = [...new Set(rows.map((s) => s.team))].sort().map((t) => ({ value: t, label: t }));
+  const cnt = (b: boolean) => db.siteStaff.filter((s) => isTp(s) === b && s.status === "dang_lam").length;
   return (
     <RegistryPage<SiteStaff>
-      title="Nhân sự thi công" entityLabel="nhân sự" addLabel="Thêm nhân sự" codePrefix="NS" collection="siteStaff"
-      searchText={(s) => `${s.code} ${s.name} ${s.position} ${s.team} ${s.phone}`}
+      key={tab}
+      title="Nhân sự thi công" entityLabel={tp ? "nhân sự nhà thầu phụ" : "nhân sự"} addLabel={tp ? "Thêm nhân sự thầu phụ" : "Thêm nhân sự"} codePrefix="NS" collection="siteStaff" rows={rows}
+      above={<Tabs value={tab} onValueChange={setTab} className="mb-3"><TabsList className="rounded-xl bg-white px-2"><TabsTrigger value="tct">Nhân sự TCT ({cnt(false)})</TabsTrigger><TabsTrigger value="thau_phu">Nhân sự nhà thầu phụ ({cnt(true)})</TabsTrigger></TabsList></Tabs>}
+      searchText={(s) => `${s.code} ${s.name} ${s.position} ${s.team} ${s.phone} ${tp ? subName(s.subcontractorId) : ""}`}
       filters={[
         { label: "Tất cả dự án", options: projectOptions, test: (s, v) => s.projectId === v, initial: new URLSearchParams(window.location.search).get("project") ?? "p01" },
+        ...(tp ? [{ label: "Tất cả nhà thầu phụ", options: subs.map((x) => ({ value: x.id, label: x.name })), test: (s: SiteStaff, v: string) => s.subcontractorId === v }] : []),
         { label: "Loại chức danh", options: toOptions(STAFF_TYPE), test: (s, v) => s.type === v },
         { label: "Tổ đội", options: teams, test: (s, v) => s.team === v },
         { label: "Trạng thái", options: toOptions(STAFF_STATUS), test: (s, v) => s.status === v },
         ...STAFF_DOCS.map((d) => ({ label: d.label, options: docOptions, test: (s: SiteStaff, v: string) => (v === "co" ? docState(s, d.key) === "co" : docState(s, d.key) !== "co") })),
       ]}
-      inlineFilters={1}
-      newRecord={() => ({ projectId: "p01", type: "cong_nhan", status: "dang_lam", joinDate: DEMO_TODAY, safetyCard: false, certificates: "", healthCheck: null, birthYear: 1990, idFront: null, idBack: null, certFiles: [], safetyCardFile: null, healthFile: null, docs: {} })}
+      inlineFilters={tp ? 2 : 1}
+      newRecord={() => ({ projectId: "p01", subcontractorId: tp ? subs[0]?.id ?? null : null, type: "cong_nhan", status: "dang_lam", joinDate: DEMO_TODAY, safetyCard: false, certificates: "", healthCheck: null, birthYear: 1990, idFront: null, idBack: null, certFiles: [], safetyCardFile: null, healthFile: null, docs: {} })}
       rowClassName={(s) => (s.status === "da_nghi" ? "opacity-60" : undefined)}
       columns={[
         { key: "n", header: "Họ và tên", sticky: true, sortValue: (s) => s.name, cell: (s) => <span className="whitespace-nowrap font-medium text-slate-800">{s.name}</span> },
         { key: "code", header: "Mã", sortValue: (s) => s.code, cell: (s) => <span className="whitespace-nowrap text-slate-600">{s.code}</span> },
+        ...(tp ? [{ key: "sub", header: "Nhà thầu phụ", sortValue: (s: SiteStaff) => subName(s.subcontractorId), filterValue: (s: SiteStaff) => subName(s.subcontractorId), cell: (s: SiteStaff) => <span className="block max-w-[240px] truncate" title={subName(s.subcontractorId)}>{subName(s.subcontractorId)}</span> }] : []),
         { key: "ph", header: "Điện thoại", cell: (s) => <span className="whitespace-nowrap">{s.phone}</span> },
         { key: "t", header: "Loại chức danh", sortValue: (s) => s.type, filterValue: (s) => STAFF_TYPE[s.type]?.label ?? s.type, cell: (s) => <StatusBadge map={STAFF_TYPE} value={s.type} dot={false} /> },
         { key: "p", header: "Chức danh", cell: (s) => <span className="whitespace-nowrap">{s.position}</span> },
@@ -72,6 +85,7 @@ export default function StaffPage() {
       fields={[
         { key: "name", label: "Họ và tên", required: true },
         { key: "projectId", label: "Dự án", type: "select", options: projectOptions, required: true },
+        ...(tp ? [{ key: "subcontractorId" as const, label: "Nhà thầu phụ", type: "select" as const, options: (d: typeof db) => d.suppliers.filter((x) => x.type === "thau_phu").map((x) => ({ value: x.id, label: x.name })), required: true }] : []),
         { key: "type", label: "Loại chức danh", type: "select", options: toOptions(STAFF_TYPE) },
         { key: "position", label: "Chức danh" },
         { key: "team", label: "Tổ đội" },

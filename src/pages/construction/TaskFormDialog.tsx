@@ -7,7 +7,8 @@ import { Select } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
 import { FormField } from "@/components/common/FormField";
 import { useDb } from "@/hooks/useDb";
-import { createItem, createTask, updateTask, type TaskInput } from "@/services/actions";
+import { createItem, createTask, estimateUnitPrice, updateTask, type TaskInput } from "@/services/actions";
+import { EstimateLinePicker } from "./EstimateLinePicker";
 import { DEMO_TODAY, addDays, diffDays } from "@/utils/date";
 import type { PlanTask } from "@/types";
 
@@ -42,11 +43,13 @@ export function TaskFormDialog({ open, onOpenChange, projectId, task, defaults }
     if (!f.isGroup && f.contractQty <= 0) e.contractQty = "Khối lượng kế hoạch phải > 0";
     setErr(e);
     if (Object.keys(e).length) return;
+    const price = f.isGroup ? 0 : estimateUnitPrice(db, projectId, f.estimateLineIds, f.contractQty);
+    const data = { ...f, estimateLineIds: f.isGroup ? [] : f.estimateLineIds ?? [], unitPrice: price ?? (f.estimateLineIds?.length ? f.unitPrice : 0) };
     if (task) {
-      run(updateTask, task.id, f);
+      run(updateTask, task.id, data);
       toast.success("Đã cập nhật công việc");
     } else {
-      run(createTask, f);
+      run(createTask, data);
       toast.success("Đã thêm công việc và gửi thông báo giao việc cho người phụ trách");
     }
     onOpenChange(false);
@@ -79,6 +82,7 @@ export function TaskFormDialog({ open, onOpenChange, projectId, task, defaults }
               <>
                 <FormField label="Đơn vị tính"><Select value={f.unit} onChange={(e) => set("unit", e.target.value)} options={UNITS.map((u) => ({ value: u, label: u }))} /></FormField>
                 <FormField label="Khối lượng kế hoạch (hợp đồng)" required error={err.contractQty}><Input type="number" value={f.contractQty || ""} onChange={(e) => set("contractQty", Number(e.target.value))} /></FormField>
+                <FormField label="Dòng dự toán (lấy đơn giá)" className="md:col-span-2" hint="Sản lượng thi công = khối lượng đã làm × đơn giá này"><EstimateLinePicker projectId={projectId} value={f.estimateLineIds ?? []} qty={f.contractQty} unit={f.unit} onChange={(ids) => set("estimateLineIds", ids)} /></FormField>
               </>
             )}
             <FormField label="Công việc liền trước (liên kết)" hint="FS: bắt đầu sau khi việc trước kết thúc · SS: bắt đầu sau khi việc trước bắt đầu">

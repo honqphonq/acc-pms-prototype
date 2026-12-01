@@ -1,7 +1,7 @@
 [
   {
     "id": "pay-001",
-    "code": "HSTT-ACC244-GB-001",
+    "code": "HSTT-ACC24-GB-001",
     "direction": "thu_cdt",
     "projectId": "p01",
     "acceptanceIds": [
@@ -43,7 +43,7 @@
   },
   {
     "id": "pay-002",
-    "code": "HSTT-ACC244-GB-002",
+    "code": "HSTT-ACC24-GB-002",
     "direction": "thu_cdt",
     "projectId": "p01",
     "acceptanceIds": [

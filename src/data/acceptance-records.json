@@ -1,7 +1,7 @@
 [
   {
     "id": "ac-001",
-    "code": "BBNT-ACC244-GB-001",
+    "code": "BBNT-ACC24-GB-001",
     "projectId": "p01",
     "itemId": "i-p01-A",
     "title": "Nghiệm thu khu phụ trợ sản xuất và tập kết thiết bị",
@@ -55,7 +55,7 @@
   },
   {
     "id": "ac-002",
-    "code": "BBNT-ACC244-GB-002",
+    "code": "BBNT-ACC24-GB-002",
     "projectId": "p01",
     "itemId": "i-p01-B",
     "title": "Nghiệm thu móng CPĐD và BTXM M150 lòng đường CHC zone R2",
@@ -110,7 +110,7 @@
   },
   {
     "id": "ac-003",
-    "code": "BBNT-ACC244-GB-003",
+    "code": "BBNT-ACC24-GB-003",
     "projectId": "p01",
     "itemId": "i-p01-B",
     "title": "Nghiệm thu móng CPĐD, BTXM M150 lòng đường CHC zone R3, R4A",
@@ -168,7 +168,7 @@
   },
   {
     "id": "ac-004",
-    "code": "BBNT-ACC244-GB-004",
+    "code": "BBNT-ACC24-GB-004",
     "projectId": "p01",
     "itemId": "i-p01-B",
     "title": "Nghiệm thu BTXM M350 mặt đường CHC zone R4A",

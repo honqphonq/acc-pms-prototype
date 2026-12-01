@@ -21,13 +21,17 @@ import { deleteShift } from "@/services/actions";
 import { CHART_COLORS, SERIES } from "@/utils/constants";
 import { fmtDate, fmtNumber, fmtPct } from "@/utils/format";
 import { DEMO_TODAY, addDays } from "@/utils/date";
-import { shiftFuelNorm } from "@/services/selectors";
+import { shiftCounted, shiftFuelNorm } from "@/services/selectors";
+import { useQueryParam } from "@/hooks/useQueryParam";
+import { ApprovalBadge, MyLogs, ShiftApprovalPanel, approvalOf } from "./ShiftApproval";
 import type { EquipmentShift } from "@/types";
 import { activeProjects } from "@/utils/labels";
 
 export default function ShiftsPage() {
   const { db, run } = useDb();
-  const { can } = useAuth();
+  const { can, user } = useAuth();
+  const isDriver = user?.role === "cmkt";
+  const [tab, setTab] = useQueryParam("tab", isDriver ? "my" : "schedule");
   const loading = useSimulatedLoading();
   const [projectId, setProjectId] = useState("");
   const [group, setGroup] = useState("");
@@ -36,11 +40,13 @@ export default function ShiftsPage() {
   const eq = (id: string) => db.equipment.find((e) => e.id === id);
   const normOf = (s: EquipmentShift) => shiftFuelNorm(eq(s.equipmentId), s);
   const rows = db.equipmentShifts.filter((s) => s.logged !== false && (!projectId || s.projectId === projectId) && (!group || eq(s.equipmentId)?.group === group) && (!onlyOver || s.fuelLiters > normOf(s) * 1.08)).sort((a, b) => b.date.localeCompare(a.date));
-  const hours = rows.reduce((x, s) => x + s.hours, 0);
-  const fuel = rows.reduce((x, s) => x + s.fuelLiters, 0);
-  const norm = rows.reduce((x, s) => x + normOf(s), 0);
+  const ok = rows.filter(shiftCounted);
+  const hours = ok.reduce((x, s) => x + s.hours, 0);
+  const fuel = ok.reduce((x, s) => x + s.fuelLiters, 0);
+  const norm = ok.reduce((x, s) => x + normOf(s), 0);
+  const pendingCount = db.equipmentShifts.filter((s) => approvalOf(s) === "cho_duyet" && (can("admin") || db.projects.find((p) => p.id === s.projectId)?.commanderId === user?.id)).length;
   const byProject = activeProjects(db).map((p) => {
-    const ss = db.equipmentShifts.filter((s) => s.logged !== false && s.projectId === p.id && (!group || eq(s.equipmentId)?.group === group));
+    const ss = db.equipmentShifts.filter((s) => shiftCounted(s) && s.projectId === p.id && (!group || eq(s.equipmentId)?.group === group));
     return { name: p.shortName, "Nhiên liệu thực tế": Math.round(ss.reduce((x, s) => x + s.fuelLiters, 0)), "Định mức": Math.round(ss.reduce((x, s) => x + normOf(s), 0)) };
   }).filter((x) => x["Định mức"] > 0);
   const cols: Column<EquipmentShift>[] = [
@@ -51,18 +57,23 @@ export default function ShiftsPage() {
     { key: "h", header: "Giờ máy", align: "right", sortValue: (s) => s.hours, cell: (s) => fmtNumber(s.hours) },
     { key: "f", header: "Nhiên liệu / ĐM (lít)", align: "right", sortValue: (s) => s.fuelLiters / (normOf(s) || 1), cell: (s) => { const over = s.fuelLiters > normOf(s) * 1.08; return <span className={over ? "font-semibold text-rose-600" : ""}>{fmtNumber(s.fuelLiters)} / {fmtNumber(normOf(s))} {over && <Badge tone="danger" className="ml-1">+{Math.round((s.fuelLiters / normOf(s) - 1) * 100)}%</Badge>}</span>; } },
     { key: "km", header: "Km", align: "right", sortValue: (s) => s.km ?? 0, cell: (s) => (s.km ? fmtNumber(s.km, 0) : "—") },
-    { key: "o", header: "Khối lượng", cell: (s) => <span className="text-xs">{s.output}</span> },
+    { key: "o", header: "Lịch trình / khối lượng", cell: (s) => <div className="max-w-[260px] text-xs">{s.route && <div>{s.route}</div>}<div className="text-slate-500">{s.output}</div></div> },
+    { key: "st", header: "Duyệt", sortValue: (s) => approvalOf(s) ?? "", cell: (s) => <ApprovalBadge s={s} /> },
     { key: "a", header: "", cell: (s) => can("equipment.edit") && <Button size="icon-sm" variant="ghost" className="text-slate-400 hover:text-rose-600" onClick={() => { run(deleteShift, s.id); toast.success("Đã xóa ca máy"); }}><Trash2 /></Button> },
   ];
   return (
     <div>
-      <PageHeader title="Phân ca và nhật trình" description="Phân giao nhân viên CMKT vận hành XMTB theo từng ca; hết ca cập nhật nhật trình (giờ máy, km, khối lượng, nhiên liệu) và cảnh báo nhiên liệu vượt định mức." />
-      <Tabs defaultValue="schedule">
+      <PageHeader title="Phân ca và nhật trình" description="Phân ca cho nhân viên CMKT → lái xe tự cập nhật nhật trình (lịch trình, km, nhiên liệu), tổ trưởng nhập hàng loạt cho máy thi công → Chỉ huy trưởng duyệt. Chỉ nhật trình đã duyệt mới được cộng giờ máy, km, nhiên liệu." />
+      <Tabs value={tab} onValueChange={setTab}>
         <TabsList className="mb-4 rounded-xl bg-white px-2">
-          <TabsTrigger value="schedule">Lịch phân ca</TabsTrigger>
-          <TabsTrigger value="log">Nhật trình ca ({db.equipmentShifts.filter((s) => s.logged !== false).length})</TabsTrigger>
+          {!isDriver && <TabsTrigger value="schedule">Lịch phân ca</TabsTrigger>}
+          {(isDriver || can("admin")) && <TabsTrigger value="my">{isDriver ? "Nhật trình của tôi" : "Nhật trình lái xe"}</TabsTrigger>}
+          {!isDriver && <TabsTrigger value="approve">Duyệt nhật trình{pendingCount ? <span className="ml-1.5 rounded-full bg-amber-500 px-1.5 text-[11px] font-semibold text-white">{pendingCount}</span> : null}</TabsTrigger>}
+          {!isDriver && <TabsTrigger value="log">Nhật trình ca ({db.equipmentShifts.filter((s) => s.logged !== false).length})</TabsTrigger>}
         </TabsList>
         <TabsContent value="schedule"><ShiftSchedule /></TabsContent>
+        <TabsContent value="my"><MyLogs /></TabsContent>
+        <TabsContent value="approve"><ShiftApprovalPanel /></TabsContent>
         <TabsContent value="log">
       <div className="mb-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
         <KpiCard label="Số ca máy (3 tuần)" value={rows.length} tone="navy" />

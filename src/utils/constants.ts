@@ -23,6 +23,7 @@ export const ROLE_LABELS: Record<RoleKey, string> = {
   phong_ktkt: "Phòng Kinh tế - Kỹ thuật",
   chi_huy_truong: "Chỉ huy trưởng công trường",
   to_truong: "Tổ trưởng / Mũi trưởng",
+  cmkt: "Lái xe, lái máy (CMKT)",
   bp_vat_tu: "Bộ phận Vật tư",
   phong_thiet_bi: "Phòng Thiết bị - Công nghệ",
   ke_toan: "Tài chính - Kế toán",
@@ -34,6 +35,7 @@ export const ROLE_DESCRIPTIONS: Record<RoleKey, string> = {
   phong_ktkt: "Lập, phân giao kế hoạch thi công, theo dõi tiến độ, nghiệm thu",
   chi_huy_truong: "Phân giao công việc, xác nhận nhật ký, phê duyệt đề xuất vật tư",
   to_truong: "Tiếp nhận công việc, cập nhật khối lượng & nhật ký thi công",
+  cmkt: "Cập nhật nhật trình xe: lịch trình, km, nhiên liệu – gửi Chỉ huy trưởng duyệt",
   bp_vat_tu: "Lập đề xuất, chọn NCC, đặt hàng, nhập – xuất kho",
   phong_thiet_bi: "Quản lý xe máy, điều động, ca máy, nhiên liệu, bảo dưỡng",
   ke_toan: "Đối chiếu khối lượng, hồ sơ thanh toán, công nợ, quyết toán",
@@ -41,7 +43,6 @@ export const ROLE_DESCRIPTIONS: Record<RoleKey, string> = {
 };
 
 export const CATEGORY_LABELS: Record<ProjectCategory, string> = {
-  quoc_phong: "Công trình quốc phòng",
   giao_thong: "Công trình giao thông",
   dan_dung: "Công trình dân dụng",
 };
@@ -172,4 +173,4 @@ export const CHART_COLORS = {
 
 /** Bảng màu chuỗi dữ liệu (đã kiểm tra CVD bằng validator) – gán theo thứ tự cố định */
 export const SERIES = ["#2563EB", "#E60028", "#0D9488", "#D97706", "#7C3AED"];
-export const CATEGORY_COLORS: Record<ProjectCategory, string> = { quoc_phong: SERIES[2], giao_thong: SERIES[0], dan_dung: SERIES[3] };
+export const CATEGORY_COLORS: Record<ProjectCategory, string> = { giao_thong: SERIES[0], dan_dung: SERIES[3] };

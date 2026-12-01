@@ -564,5 +564,119 @@
         "note": "Tải lên"
       }
     ]
+  },
+  {
+    "id": "doc-0101",
+    "projectId": "p01",
+    "folderId": "fd-019",
+    "name": "Bang nhan dien moi nguy va danh gia rui ro du an.xlsx",
+    "fileType": "xlsx",
+    "sizeKb": 642,
+    "version": 1,
+    "uploadedById": "u05",
+    "uploadedAt": "2026-04-25",
+    "versions": [
+      {
+        "version": 1,
+        "at": "2026-04-25",
+        "byId": "u05",
+        "note": "Tải lên"
+      }
+    ]
+  },
+  {
+    "id": "doc-0102",
+    "projectId": "p01",
+    "folderId": "fd-019",
+    "name": "Danh gia rui ro cong tac do BTXM mat duong.pdf",
+    "fileType": "pdf",
+    "sizeKb": 1210,
+    "version": 1,
+    "uploadedById": "u05",
+    "uploadedAt": "2026-06-02",
+    "versions": [
+      {
+        "version": 1,
+        "at": "2026-06-02",
+        "byId": "u05",
+        "note": "Tải lên"
+      }
+    ]
+  },
+  {
+    "id": "doc-0103",
+    "projectId": "p01",
+    "folderId": "fd-019",
+    "name": "Danh gia rui ro thi cong gan duong bay dang khai thac.pdf",
+    "fileType": "pdf",
+    "sizeKb": 980,
+    "version": 1,
+    "uploadedById": "u05",
+    "uploadedAt": "2026-07-15",
+    "versions": [
+      {
+        "version": 1,
+        "at": "2026-07-15",
+        "byId": "u05",
+        "note": "Tải lên"
+      }
+    ]
+  },
+  {
+    "id": "doc-0104",
+    "projectId": "p01",
+    "folderId": "fd-020",
+    "name": "GPLV-001 Cau lap ong cong hop zone T3.pdf",
+    "fileType": "pdf",
+    "sizeKb": 356,
+    "version": 1,
+    "uploadedById": "u04",
+    "uploadedAt": "2026-08-11",
+    "versions": [
+      {
+        "version": 1,
+        "at": "2026-08-11",
+        "byId": "u04",
+        "note": "Tải lên"
+      }
+    ]
+  },
+  {
+    "id": "doc-0105",
+    "projectId": "p01",
+    "folderId": "fd-020",
+    "name": "GPLV-002 Han cat thep thanh truyen luc.pdf",
+    "fileType": "pdf",
+    "sizeKb": 298,
+    "version": 1,
+    "uploadedById": "u04",
+    "uploadedAt": "2026-09-20",
+    "versions": [
+      {
+        "version": 1,
+        "at": "2026-09-20",
+        "byId": "u04",
+        "note": "Tải lên"
+      }
+    ]
+  },
+  {
+    "id": "doc-0106",
+    "projectId": "p01",
+    "folderId": "fd-020",
+    "name": "GPLV-003 Dao ho mong sau tren 2m zone A2.pdf",
+    "fileType": "pdf",
+    "sizeKb": 311,
+    "version": 1,
+    "uploadedById": "u04",
+    "uploadedAt": "2026-10-28",
+    "versions": [
+      {
+        "version": 1,
+        "at": "2026-10-28",
+        "byId": "u04",
+        "note": "Tải lên"
+      }
+    ]
   }
 ]

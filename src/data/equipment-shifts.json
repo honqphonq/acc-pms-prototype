@@ -11,7 +11,10 @@
     "output": "88 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0018",
@@ -25,7 +28,10 @@
     "output": "285 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0034",
@@ -39,7 +45,10 @@
     "output": "54 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0050",
@@ -53,7 +62,10 @@
     "output": "182 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0067",
@@ -67,7 +79,10 @@
     "output": "65 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0083",
@@ -81,7 +96,10 @@
     "output": "165 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0100",
@@ -95,7 +113,10 @@
     "output": "255 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0116",
@@ -109,7 +130,10 @@
     "output": "72 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0132",
@@ -123,7 +147,10 @@
     "output": "56 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0147",
@@ -137,7 +164,10 @@
     "output": "80 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0163",
@@ -151,7 +181,10 @@
     "output": "189 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0180",
@@ -165,7 +198,10 @@
     "output": "143 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0197",
@@ -179,7 +215,10 @@
     "output": "298 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0214",
@@ -193,7 +232,10 @@
     "output": "120 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0228",
@@ -207,7 +249,10 @@
     "output": "75 m² lu lèn",
     "note": "Tiêu hao nhiên liệu cao hơn định mức – cần kiểm tra",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0242",
@@ -221,7 +266,10 @@
     "output": "288 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0257",
@@ -235,7 +283,10 @@
     "output": "143 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0273",
@@ -249,7 +300,10 @@
     "output": "280 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0289",
@@ -263,7 +317,10 @@
     "output": "120 chuyến",
     "note": "",
     "logged": true,
-    "km": 105
+    "km": 105,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0307",
@@ -277,7 +334,10 @@
     "output": "285 chuyến",
     "note": "",
     "logged": true,
-    "km": 164
+    "km": 164,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0320",
@@ -291,7 +351,10 @@
     "output": "228 chuyến",
     "note": "",
     "logged": true,
-    "km": 133
+    "km": 133,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0353",
@@ -305,7 +368,10 @@
     "output": "160 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0368",
@@ -319,7 +385,10 @@
     "output": "182 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0385",
@@ -333,7 +402,10 @@
     "output": "180 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0398",
@@ -347,7 +419,10 @@
     "output": "298 chuyến",
     "note": "",
     "logged": true,
-    "km": 338
+    "km": 338,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0414",
@@ -361,7 +436,10 @@
     "output": "155 chuyến",
     "note": "",
     "logged": true,
-    "km": 157
+    "km": 157,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0430",
@@ -375,7 +453,10 @@
     "output": "156 chuyến",
     "note": "",
     "logged": true,
-    "km": 209
+    "km": 209,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0446",
@@ -389,7 +470,10 @@
     "output": "210 chuyến",
     "note": "",
     "logged": true,
-    "km": 212
+    "km": 212,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0459",
@@ -403,7 +487,10 @@
     "output": "189 chuyến",
     "note": "",
     "logged": true,
-    "km": 309
+    "km": 309,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0477",
@@ -417,7 +504,10 @@
     "output": "169 chuyến",
     "note": "",
     "logged": true,
-    "km": 215
+    "km": 215,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0493",
@@ -431,7 +521,10 @@
     "output": "138 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0508",
@@ -445,7 +538,10 @@
     "output": "145 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0523",
@@ -459,7 +555,10 @@
     "output": "136 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0533",
@@ -473,7 +572,10 @@
     "output": "44 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0002",
@@ -487,7 +589,10 @@
     "output": "173 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0019",
@@ -501,7 +606,10 @@
     "output": "163 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0035",
@@ -515,7 +623,10 @@
     "output": "173 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0051",
@@ -529,7 +640,10 @@
     "output": "312 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0068",
@@ -543,7 +657,10 @@
     "output": "111 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0084",
@@ -557,7 +674,10 @@
     "output": "81 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0117",
@@ -571,7 +691,10 @@
     "output": "192 m³ đất đào",
     "note": "Tiêu hao nhiên liệu cao hơn định mức – cần kiểm tra",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0148",
@@ -585,7 +708,10 @@
     "output": "192 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0164",
@@ -599,7 +725,10 @@
     "output": "203 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0181",
@@ -613,7 +742,10 @@
     "output": "285 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0198",
@@ -627,7 +759,10 @@
     "output": "180 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0243",
@@ -641,7 +776,10 @@
     "output": "247 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0258",
@@ -655,7 +793,10 @@
     "output": "232 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0290",
@@ -669,7 +810,10 @@
     "output": "40 chuyến",
     "note": "",
     "logged": true,
-    "km": 95
+    "km": 95,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0308",
@@ -683,7 +827,10 @@
     "output": "127 chuyến",
     "note": "",
     "logged": true,
-    "km": 116
+    "km": 116,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0321",
@@ -697,7 +844,10 @@
     "output": "132 chuyến",
     "note": "",
     "logged": true,
-    "km": 108
+    "km": 108,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0336",
@@ -711,7 +861,10 @@
     "output": "192 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0354",
@@ -725,7 +878,10 @@
     "output": "281 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0369",
@@ -739,7 +895,10 @@
     "output": "259 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0386",
@@ -753,7 +912,10 @@
     "output": "202 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0399",
@@ -767,7 +929,10 @@
     "output": "238 chuyến",
     "note": "",
     "logged": true,
-    "km": 272
+    "km": 272,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0415",
@@ -781,7 +946,10 @@
     "output": "144 chuyến",
     "note": "",
     "logged": true,
-    "km": 288
+    "km": 288,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0431",
@@ -795,7 +963,10 @@
     "output": "55 chuyến",
     "note": "",
     "logged": true,
-    "km": 234
+    "km": 234,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0460",
@@ -809,7 +980,10 @@
     "output": "220 chuyến",
     "note": "",
     "logged": true,
-    "km": 235
+    "km": 235,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0478",
@@ -823,7 +997,10 @@
     "output": "221 chuyến",
     "note": "",
     "logged": true,
-    "km": 244
+    "km": 244,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0494",
@@ -837,7 +1014,10 @@
     "output": "188 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0509",
@@ -851,7 +1031,10 @@
     "output": "182 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0534",
@@ -865,7 +1048,10 @@
     "output": "207 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0020",
@@ -879,7 +1065,10 @@
     "output": "266 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0036",
@@ -893,7 +1082,10 @@
     "output": "288 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0052",
@@ -907,7 +1099,10 @@
     "output": "280 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0069",
@@ -921,7 +1116,10 @@
     "output": "263 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0085",
@@ -935,7 +1133,10 @@
     "output": "176 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0101",
@@ -949,7 +1150,10 @@
     "output": "68 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0118",
@@ -963,7 +1167,10 @@
     "output": "273 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0133",
@@ -977,7 +1184,10 @@
     "output": "208 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0149",
@@ -991,7 +1201,10 @@
     "output": "99 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0165",
@@ -1005,7 +1218,10 @@
     "output": "120 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0182",
@@ -1019,7 +1235,10 @@
     "output": "156 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0199",
@@ -1033,7 +1252,10 @@
     "output": "218 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0215",
@@ -1047,7 +1269,10 @@
     "output": "220 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0229",
@@ -1061,7 +1286,10 @@
     "output": "304 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0274",
@@ -1075,7 +1303,10 @@
     "output": "179 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0291",
@@ -1089,7 +1320,10 @@
     "output": "75 chuyến",
     "note": "",
     "logged": true,
-    "km": 174
+    "km": 174,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0309",
@@ -1103,7 +1337,10 @@
     "output": "158 chuyến",
     "note": "",
     "logged": true,
-    "km": 160
+    "km": 160,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0322",
@@ -1117,7 +1354,10 @@
     "output": "119 chuyến",
     "note": "",
     "logged": true,
-    "km": 159
+    "km": 159,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0337",
@@ -1131,7 +1371,10 @@
     "output": "232 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0355",
@@ -1145,7 +1388,10 @@
     "output": "230 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0370",
@@ -1159,7 +1405,10 @@
     "output": "184 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0387",
@@ -1173,7 +1422,10 @@
     "output": "255 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0400",
@@ -1187,7 +1439,10 @@
     "output": "75 chuyến",
     "note": "",
     "logged": true,
-    "km": 177
+    "km": 177,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0416",
@@ -1201,7 +1456,10 @@
     "output": "45 chuyến",
     "note": "",
     "logged": true,
-    "km": 210
+    "km": 210,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0432",
@@ -1215,7 +1473,10 @@
     "output": "94 chuyến",
     "note": "",
     "logged": true,
-    "km": 206
+    "km": 206,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0447",
@@ -1229,7 +1490,10 @@
     "output": "108 chuyến",
     "note": "",
     "logged": true,
-    "km": 225
+    "km": 225,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0461",
@@ -1243,7 +1507,10 @@
     "output": "54 chuyến",
     "note": "",
     "logged": true,
-    "km": 240
+    "km": 240,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0479",
@@ -1257,7 +1524,10 @@
     "output": "112 chuyến",
     "note": "",
     "logged": true,
-    "km": 235
+    "km": 235,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0495",
@@ -1271,7 +1541,10 @@
     "output": "84 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0535",
@@ -1285,7 +1558,10 @@
     "output": "112 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0003",
@@ -1299,7 +1575,10 @@
     "output": "234 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0021",
@@ -1313,7 +1592,10 @@
     "output": "105 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0037",
@@ -1327,7 +1609,10 @@
     "output": "78 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0053",
@@ -1341,7 +1626,10 @@
     "output": "77 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0070",
@@ -1355,7 +1643,10 @@
     "output": "111 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0102",
@@ -1369,7 +1660,10 @@
     "output": "296 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0119",
@@ -1383,7 +1677,10 @@
     "output": "162 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0150",
@@ -1397,7 +1694,10 @@
     "output": "176 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0166",
@@ -1411,7 +1711,10 @@
     "output": "222 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0183",
@@ -1425,7 +1728,10 @@
     "output": "186 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0200",
@@ -1439,7 +1745,10 @@
     "output": "54 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0216",
@@ -1453,7 +1762,10 @@
     "output": "98 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0230",
@@ -1467,7 +1779,10 @@
     "output": "240 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0244",
@@ -1481,7 +1796,10 @@
     "output": "83 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0259",
@@ -1495,7 +1813,10 @@
     "output": "147 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0275",
@@ -1509,7 +1830,10 @@
     "output": "77 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0292",
@@ -1523,7 +1847,10 @@
     "output": "85 chuyến",
     "note": "",
     "logged": true,
-    "km": 174
+    "km": 174,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0323",
@@ -1537,7 +1864,10 @@
     "output": "248 chuyến",
     "note": "",
     "logged": true,
-    "km": 173
+    "km": 173,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0338",
@@ -1551,7 +1881,10 @@
     "output": "180 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0371",
@@ -1565,7 +1898,10 @@
     "output": "195 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0388",
@@ -1579,7 +1915,10 @@
     "output": "100 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0401",
@@ -1593,7 +1932,10 @@
     "output": "156 chuyến",
     "note": "",
     "logged": true,
-    "km": 215
+    "km": 215,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0417",
@@ -1607,7 +1949,10 @@
     "output": "233 chuyến",
     "note": "",
     "logged": true,
-    "km": 242
+    "km": 242,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0433",
@@ -1621,7 +1966,10 @@
     "output": "102 chuyến",
     "note": "",
     "logged": true,
-    "km": 304
+    "km": 304,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0448",
@@ -1635,7 +1983,10 @@
     "output": "90 chuyến",
     "note": "",
     "logged": true,
-    "km": 338
+    "km": 338,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0462",
@@ -1649,7 +2000,10 @@
     "output": "128 chuyến",
     "note": "",
     "logged": true,
-    "km": 303
+    "km": 303,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0480",
@@ -1663,7 +2017,10 @@
     "output": "240 chuyến",
     "note": "",
     "logged": true,
-    "km": 210
+    "km": 210,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0496",
@@ -1677,7 +2034,10 @@
     "output": "88 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0510",
@@ -1691,7 +2051,10 @@
     "output": "163 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0524",
@@ -1705,7 +2068,10 @@
     "output": "75 m³ bê tông",
     "note": "Tiêu hao nhiên liệu cao hơn định mức – cần kiểm tra",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0536",
@@ -1719,7 +2085,10 @@
     "output": "196 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0004",
@@ -1733,7 +2102,10 @@
     "output": "94 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0022",
@@ -1747,7 +2119,10 @@
     "output": "240 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0038",
@@ -1761,7 +2136,10 @@
     "output": "234 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0054",
@@ -1775,7 +2153,10 @@
     "output": "150 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0071",
@@ -1789,7 +2170,10 @@
     "output": "184 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0086",
@@ -1803,7 +2187,10 @@
     "output": "120 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0103",
@@ -1817,7 +2204,10 @@
     "output": "135 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0120",
@@ -1831,7 +2221,10 @@
     "output": "203 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0134",
@@ -1845,7 +2238,10 @@
     "output": "300 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0151",
@@ -1859,7 +2255,10 @@
     "output": "143 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0167",
@@ -1873,7 +2272,10 @@
     "output": "238 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0184",
@@ -1887,7 +2289,10 @@
     "output": "180 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0201",
@@ -1901,7 +2306,10 @@
     "output": "137 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0217",
@@ -1915,7 +2323,10 @@
     "output": "126 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0245",
@@ -1929,7 +2340,10 @@
     "output": "105 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0260",
@@ -1943,7 +2357,10 @@
     "output": "126 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0276",
@@ -1957,7 +2374,10 @@
     "output": "54 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0293",
@@ -1971,7 +2391,10 @@
     "output": "170 chuyến",
     "note": "",
     "logged": true,
-    "km": 93
+    "km": 93,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0324",
@@ -1985,7 +2408,10 @@
     "output": "150 chuyến",
     "note": "",
     "logged": true,
-    "km": 129
+    "km": 129,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0339",
@@ -1999,7 +2425,10 @@
     "output": "203 m khe cắt",
     "note": "Tiêu hao nhiên liệu cao hơn định mức – cần kiểm tra",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0356",
@@ -2013,7 +2442,10 @@
     "output": "144 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0372",
@@ -2027,7 +2459,10 @@
     "output": "247 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0402",
@@ -2041,7 +2476,10 @@
     "output": "187 chuyến",
     "note": "",
     "logged": true,
-    "km": 225
+    "km": 225,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0418",
@@ -2055,7 +2493,10 @@
     "output": "247 chuyến",
     "note": "",
     "logged": true,
-    "km": 334
+    "km": 334,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0434",
@@ -2069,7 +2510,10 @@
     "output": "111 chuyến",
     "note": "",
     "logged": true,
-    "km": 248
+    "km": 248,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0463",
@@ -2083,7 +2527,10 @@
     "output": "170 chuyến",
     "note": "",
     "logged": true,
-    "km": 199
+    "km": 199,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0481",
@@ -2097,7 +2544,10 @@
     "output": "68 chuyến",
     "note": "",
     "logged": true,
-    "km": 251
+    "km": 251,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0497",
@@ -2111,7 +2561,10 @@
     "output": "300 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0511",
@@ -2125,7 +2578,10 @@
     "output": "175 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0525",
@@ -2139,7 +2595,10 @@
     "output": "180 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0537",
@@ -2153,7 +2612,10 @@
     "output": "182 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0005",
@@ -2167,7 +2629,10 @@
     "output": "188 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0023",
@@ -2181,7 +2646,10 @@
     "output": "108 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0039",
@@ -2195,7 +2663,10 @@
     "output": "210 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0055",
@@ -2209,7 +2680,10 @@
     "output": "230 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0072",
@@ -2223,7 +2697,10 @@
     "output": "143 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0087",
@@ -2237,7 +2714,10 @@
     "output": "187 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0104",
@@ -2251,7 +2731,10 @@
     "output": "168 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0135",
@@ -2265,7 +2748,10 @@
     "output": "124 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0152",
@@ -2279,7 +2765,10 @@
     "output": "175 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0168",
@@ -2293,7 +2782,10 @@
     "output": "158 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0185",
@@ -2307,7 +2799,10 @@
     "output": "162 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0202",
@@ -2321,7 +2816,10 @@
     "output": "216 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0231",
@@ -2335,7 +2833,10 @@
     "output": "104 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0261",
@@ -2349,7 +2850,10 @@
     "output": "127 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0277",
@@ -2363,7 +2867,10 @@
     "output": "315 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0294",
@@ -2377,7 +2884,10 @@
     "output": "281 chuyến",
     "note": "",
     "logged": true,
-    "km": 164
+    "km": 164,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0325",
@@ -2391,7 +2901,10 @@
     "output": "165 chuyến",
     "note": "",
     "logged": true,
-    "km": 151
+    "km": 151,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0340",
@@ -2405,7 +2918,10 @@
     "output": "150 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0357",
@@ -2419,7 +2935,10 @@
     "output": "232 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0373",
@@ -2433,7 +2952,10 @@
     "output": "111 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0403",
@@ -2447,7 +2969,10 @@
     "output": "220 chuyến",
     "note": "",
     "logged": true,
-    "km": 191
+    "km": 191,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0435",
@@ -2461,7 +2986,10 @@
     "output": "228 chuyến",
     "note": "",
     "logged": true,
-    "km": 214
+    "km": 214,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0464",
@@ -2475,7 +3003,10 @@
     "output": "168 chuyến",
     "note": "",
     "logged": true,
-    "km": 263
+    "km": 263,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0482",
@@ -2489,7 +3020,10 @@
     "output": "145 chuyến",
     "note": "",
     "logged": true,
-    "km": 303
+    "km": 303,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0498",
@@ -2503,7 +3037,10 @@
     "output": "80 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0512",
@@ -2517,7 +3054,10 @@
     "output": "50 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0538",
@@ -2531,7 +3071,10 @@
     "output": "150 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0006",
@@ -2545,7 +3088,10 @@
     "output": "208 m³ bê tông rải",
     "note": "Tiêu hao nhiên liệu cao hơn định mức – cần kiểm tra",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0024",
@@ -2559,7 +3105,10 @@
     "output": "184 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0040",
@@ -2573,7 +3122,10 @@
     "output": "104 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0056",
@@ -2587,7 +3139,10 @@
     "output": "182 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0073",
@@ -2601,7 +3156,10 @@
     "output": "115 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0088",
@@ -2615,7 +3173,10 @@
     "output": "117 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0105",
@@ -2629,7 +3190,10 @@
     "output": "232 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0121",
@@ -2643,7 +3207,10 @@
     "output": "160 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0136",
@@ -2657,7 +3224,10 @@
     "output": "195 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0153",
@@ -2671,7 +3241,10 @@
     "output": "126 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0169",
@@ -2685,7 +3258,10 @@
     "output": "281 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0186",
@@ -2699,7 +3275,10 @@
     "output": "263 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0203",
@@ -2713,7 +3292,10 @@
     "output": "60 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0218",
@@ -2727,7 +3309,10 @@
     "output": "55 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0232",
@@ -2741,7 +3326,10 @@
     "output": "340 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0262",
@@ -2755,7 +3343,10 @@
     "output": "210 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0278",
@@ -2769,7 +3360,10 @@
     "output": "176 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0295",
@@ -2783,7 +3377,10 @@
     "output": "230 chuyến",
     "note": "",
     "logged": true,
-    "km": 188
+    "km": 188,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0310",
@@ -2797,7 +3394,10 @@
     "output": "80 chuyến",
     "note": "",
     "logged": true,
-    "km": 98
+    "km": 98,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0326",
@@ -2811,7 +3411,10 @@
     "output": "240 chuyến",
     "note": "",
     "logged": true,
-    "km": 168
+    "km": 168,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0341",
@@ -2825,7 +3428,10 @@
     "output": "179 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0358",
@@ -2839,7 +3445,10 @@
     "output": "138 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0374",
@@ -2853,7 +3462,10 @@
     "output": "115 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0389",
@@ -2867,7 +3479,10 @@
     "output": "188 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0404",
@@ -2881,7 +3496,10 @@
     "output": "70 chuyến",
     "note": "",
     "logged": true,
-    "km": 265
+    "km": 265,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0419",
@@ -2895,7 +3513,10 @@
     "output": "112 chuyến",
     "note": "",
     "logged": true,
-    "km": 294
+    "km": 294,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0436",
@@ -2909,7 +3530,10 @@
     "output": "204 chuyến",
     "note": "",
     "logged": true,
-    "km": 202
+    "km": 202,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0449",
@@ -2923,7 +3547,10 @@
     "output": "140 chuyến",
     "note": "",
     "logged": true,
-    "km": 221
+    "km": 221,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0465",
@@ -2937,7 +3564,10 @@
     "output": "114 chuyến",
     "note": "",
     "logged": true,
-    "km": 228
+    "km": 228,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0483",
@@ -2951,7 +3581,10 @@
     "output": "105 chuyến",
     "note": "",
     "logged": true,
-    "km": 212
+    "km": 212,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0499",
@@ -2965,7 +3598,10 @@
     "output": "149 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0513",
@@ -2979,7 +3615,10 @@
     "output": "180 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0526",
@@ -2993,7 +3632,10 @@
     "output": "61 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0539",
@@ -3007,7 +3649,10 @@
     "output": "168 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0007",
@@ -3021,7 +3666,10 @@
     "output": "259 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0025",
@@ -3035,7 +3683,10 @@
     "output": "75 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0057",
@@ -3049,7 +3700,10 @@
     "output": "203 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0074",
@@ -3063,7 +3717,10 @@
     "output": "75 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0089",
@@ -3077,7 +3734,10 @@
     "output": "255 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0106",
@@ -3091,7 +3751,10 @@
     "output": "248 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0122",
@@ -3105,7 +3768,10 @@
     "output": "104 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0137",
@@ -3119,7 +3785,10 @@
     "output": "198 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0170",
@@ -3133,7 +3802,10 @@
     "output": "56 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0187",
@@ -3147,7 +3819,10 @@
     "output": "94 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0204",
@@ -3161,7 +3836,10 @@
     "output": "165 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0219",
@@ -3175,7 +3853,10 @@
     "output": "55 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0246",
@@ -3189,7 +3870,10 @@
     "output": "94 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0263",
@@ -3203,7 +3887,10 @@
     "output": "173 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0279",
@@ -3217,7 +3904,10 @@
     "output": "150 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0296",
@@ -3231,7 +3921,10 @@
     "output": "207 chuyến",
     "note": "",
     "logged": true,
-    "km": 197
+    "km": 197,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0311",
@@ -3245,7 +3938,10 @@
     "output": "126 chuyến",
     "note": "",
     "logged": true,
-    "km": 106
+    "km": 106,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0327",
@@ -3259,7 +3955,10 @@
     "output": "88 chuyến",
     "note": "",
     "logged": true,
-    "km": 111
+    "km": 111,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0342",
@@ -3273,7 +3972,10 @@
     "output": "245 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0359",
@@ -3287,7 +3989,10 @@
     "output": "153 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0375",
@@ -3301,7 +4006,10 @@
     "output": "173 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0390",
@@ -3315,7 +4023,10 @@
     "output": "220 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0405",
@@ -3329,7 +4040,10 @@
     "output": "245 chuyến",
     "note": "",
     "logged": true,
-    "km": 253
+    "km": 253,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0420",
@@ -3343,7 +4057,10 @@
     "output": "155 chuyến",
     "note": "",
     "logged": true,
-    "km": 185
+    "km": 185,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0437",
@@ -3357,7 +4074,10 @@
     "output": "108 chuyến",
     "note": "",
     "logged": true,
-    "km": 194
+    "km": 194,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0450",
@@ -3371,7 +4091,10 @@
     "output": "136 chuyến",
     "note": "Tiêu hao nhiên liệu cao hơn định mức – cần kiểm tra",
     "logged": true,
-    "km": 431
+    "km": 431,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0466",
@@ -3385,7 +4108,10 @@
     "output": "248 chuyến",
     "note": "",
     "logged": true,
-    "km": 299
+    "km": 299,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0500",
@@ -3399,7 +4125,10 @@
     "output": "162 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0540",
@@ -3413,7 +4142,10 @@
     "output": "156 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0008",
@@ -3427,7 +4159,10 @@
     "output": "154 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0026",
@@ -3441,7 +4176,10 @@
     "output": "104 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0058",
@@ -3455,7 +4193,10 @@
     "output": "188 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0075",
@@ -3469,7 +4210,10 @@
     "output": "222 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0090",
@@ -3483,7 +4227,10 @@
     "output": "266 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0107",
@@ -3497,7 +4244,10 @@
     "output": "180 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0123",
@@ -3511,7 +4261,10 @@
     "output": "204 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0138",
@@ -3525,7 +4278,10 @@
     "output": "160 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0154",
@@ -3539,7 +4295,10 @@
     "output": "59 m³ đất đào",
     "note": "Tiêu hao nhiên liệu cao hơn định mức – cần kiểm tra",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0171",
@@ -3553,7 +4312,10 @@
     "output": "61 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0188",
@@ -3567,7 +4329,10 @@
     "output": "209 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0205",
@@ -3581,7 +4346,10 @@
     "output": "150 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0220",
@@ -3595,7 +4363,10 @@
     "output": "184 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0233",
@@ -3609,7 +4380,10 @@
     "output": "153 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0247",
@@ -3623,7 +4397,10 @@
     "output": "266 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0297",
@@ -3637,7 +4414,10 @@
     "output": "203 chuyến",
     "note": "",
     "logged": true,
-    "km": 157
+    "km": 157,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0312",
@@ -3651,7 +4431,10 @@
     "output": "136 chuyến",
     "note": "",
     "logged": true,
-    "km": 156
+    "km": 156,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0328",
@@ -3665,7 +4448,10 @@
     "output": "351 chuyến",
     "note": "",
     "logged": true,
-    "km": 165
+    "km": 165,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0343",
@@ -3679,7 +4465,10 @@
     "output": "132 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0360",
@@ -3693,7 +4482,10 @@
     "output": "140 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0376",
@@ -3707,7 +4499,10 @@
     "output": "78 m khe cắt",
     "note": "Tiêu hao nhiên liệu cao hơn định mức – cần kiểm tra",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0406",
@@ -3721,7 +4516,10 @@
     "output": "176 chuyến",
     "note": "",
     "logged": true,
-    "km": 345
+    "km": 345,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0421",
@@ -3735,7 +4533,10 @@
     "output": "238 chuyến",
     "note": "",
     "logged": true,
-    "km": 265
+    "km": 265,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0438",
@@ -3749,7 +4550,10 @@
     "output": "300 chuyến",
     "note": "",
     "logged": true,
-    "km": 329
+    "km": 329,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0451",
@@ -3763,7 +4567,10 @@
     "output": "120 chuyến",
     "note": "",
     "logged": true,
-    "km": 282
+    "km": 282,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0467",
@@ -3777,7 +4584,10 @@
     "output": "216 chuyến",
     "note": "",
     "logged": true,
-    "km": 339
+    "km": 339,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0484",
@@ -3791,7 +4601,10 @@
     "output": "135 chuyến",
     "note": "",
     "logged": true,
-    "km": 165
+    "km": 165,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0501",
@@ -3805,7 +4618,10 @@
     "output": "78 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0514",
@@ -3819,7 +4635,10 @@
     "output": "297 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0541",
@@ -3833,7 +4652,10 @@
     "output": "173 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0009",
@@ -3847,7 +4669,10 @@
     "output": "187 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0027",
@@ -3861,7 +4686,10 @@
     "output": "168 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0041",
@@ -3875,7 +4703,10 @@
     "output": "248 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0059",
@@ -3889,7 +4720,10 @@
     "output": "300 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0076",
@@ -3903,7 +4737,10 @@
     "output": "266 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0091",
@@ -3917,7 +4754,10 @@
     "output": "165 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0108",
@@ -3931,7 +4771,10 @@
     "output": "306 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0124",
@@ -3945,7 +4788,10 @@
     "output": "77 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0139",
@@ -3959,7 +4805,10 @@
     "output": "55 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0172",
@@ -3973,7 +4822,10 @@
     "output": "204 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0189",
@@ -3987,7 +4839,10 @@
     "output": "285 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0221",
@@ -4001,7 +4856,10 @@
     "output": "60 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0234",
@@ -4015,7 +4873,10 @@
     "output": "60 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0248",
@@ -4029,7 +4890,10 @@
     "output": "215 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0264",
@@ -4043,7 +4907,10 @@
     "output": "72 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0280",
@@ -4057,7 +4924,10 @@
     "output": "270 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0298",
@@ -4071,7 +4941,10 @@
     "output": "208 chuyến",
     "note": "",
     "logged": true,
-    "km": 121
+    "km": 121,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0313",
@@ -4085,7 +4958,10 @@
     "output": "56 chuyến",
     "note": "",
     "logged": true,
-    "km": 150
+    "km": 150,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0329",
@@ -4099,7 +4975,10 @@
     "output": "60 chuyến",
     "note": "",
     "logged": true,
-    "km": 111
+    "km": 111,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0344",
@@ -4113,7 +4992,10 @@
     "output": "132 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0361",
@@ -4127,7 +5009,10 @@
     "output": "176 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0377",
@@ -4141,7 +5026,10 @@
     "output": "68 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0391",
@@ -4155,7 +5043,10 @@
     "output": "189 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0422",
@@ -4169,7 +5060,10 @@
     "output": "60 chuyến",
     "note": "",
     "logged": true,
-    "km": 225
+    "km": 225,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0468",
@@ -4183,7 +5077,10 @@
     "output": "224 chuyến",
     "note": "",
     "logged": true,
-    "km": 272
+    "km": 272,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0485",
@@ -4197,7 +5094,10 @@
     "output": "315 chuyến",
     "note": "",
     "logged": true,
-    "km": 355
+    "km": 355,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0502",
@@ -4211,7 +5111,10 @@
     "output": "210 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0515",
@@ -4225,7 +5128,10 @@
     "output": "68 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0542",
@@ -4239,7 +5145,10 @@
     "output": "189 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0010",
@@ -4253,7 +5162,10 @@
     "output": "105 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0028",
@@ -4267,7 +5179,10 @@
     "output": "218 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0042",
@@ -4281,7 +5196,10 @@
     "output": "162 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0060",
@@ -4295,7 +5213,10 @@
     "output": "104 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0077",
@@ -4309,7 +5230,10 @@
     "output": "168 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0092",
@@ -4323,7 +5247,10 @@
     "output": "126 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0109",
@@ -4337,7 +5264,10 @@
     "output": "90 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0125",
@@ -4351,7 +5281,10 @@
     "output": "63 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0140",
@@ -4365,7 +5298,10 @@
     "output": "216 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0155",
@@ -4379,7 +5315,10 @@
     "output": "187 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0173",
@@ -4393,7 +5332,10 @@
     "output": "168 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0190",
@@ -4407,7 +5349,10 @@
     "output": "128 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0206",
@@ -4421,7 +5366,10 @@
     "output": "160 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0222",
@@ -4435,7 +5383,10 @@
     "output": "204 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0249",
@@ -4449,7 +5400,10 @@
     "output": "248 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0265",
@@ -4463,7 +5417,10 @@
     "output": "198 m² lu lèn",
     "note": "Tiêu hao nhiên liệu cao hơn định mức – cần kiểm tra",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0281",
@@ -4477,7 +5434,10 @@
     "output": "333 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0299",
@@ -4491,7 +5451,10 @@
     "output": "126 chuyến",
     "note": "",
     "logged": true,
-    "km": 197
+    "km": 197,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0330",
@@ -4505,7 +5468,10 @@
     "output": "255 chuyến",
     "note": "",
     "logged": true,
-    "km": 175
+    "km": 175,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0345",
@@ -4519,7 +5485,10 @@
     "output": "136 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0362",
@@ -4533,7 +5502,10 @@
     "output": "60 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0378",
@@ -4547,7 +5519,10 @@
     "output": "133 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0392",
@@ -4561,7 +5536,10 @@
     "output": "117 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0407",
@@ -4575,7 +5553,10 @@
     "output": "184 chuyến",
     "note": "",
     "logged": true,
-    "km": 337
+    "km": 337,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0423",
@@ -4589,7 +5570,10 @@
     "output": "196 chuyến",
     "note": "",
     "logged": true,
-    "km": 246
+    "km": 246,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0439",
@@ -4603,7 +5587,10 @@
     "output": "193 chuyến",
     "note": "",
     "logged": true,
-    "km": 210
+    "km": 210,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0452",
@@ -4617,7 +5604,10 @@
     "output": "108 chuyến",
     "note": "",
     "logged": true,
-    "km": 219
+    "km": 219,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0469",
@@ -4631,7 +5621,10 @@
     "output": "221 chuyến",
     "note": "",
     "logged": true,
-    "km": 248
+    "km": 248,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0486",
@@ -4645,7 +5638,10 @@
     "output": "270 chuyến",
     "note": "",
     "logged": true,
-    "km": 316
+    "km": 316,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0503",
@@ -4659,7 +5655,10 @@
     "output": "233 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0516",
@@ -4673,7 +5672,10 @@
     "output": "182 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0543",
@@ -4687,7 +5689,10 @@
     "output": "63 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0011",
@@ -4701,7 +5706,10 @@
     "output": "195 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0029",
@@ -4715,7 +5723,10 @@
     "output": "60 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0043",
@@ -4729,7 +5740,10 @@
     "output": "121 m³ bê tông rải",
     "note": "Tiêu hao nhiên liệu cao hơn định mức – cần kiểm tra",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0078",
@@ -4743,7 +5757,10 @@
     "output": "285 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0093",
@@ -4757,7 +5774,10 @@
     "output": "66 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0110",
@@ -4771,7 +5791,10 @@
     "output": "170 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0126",
@@ -4785,7 +5808,10 @@
     "output": "323 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0141",
@@ -4799,7 +5825,10 @@
     "output": "240 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0156",
@@ -4813,7 +5842,10 @@
     "output": "144 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0174",
@@ -4827,7 +5859,10 @@
     "output": "248 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0191",
@@ -4841,7 +5876,10 @@
     "output": "169 m³ san gạt",
     "note": "Tiêu hao nhiên liệu cao hơn định mức – cần kiểm tra",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0207",
@@ -4855,7 +5893,10 @@
     "output": "180 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0235",
@@ -4869,7 +5910,10 @@
     "output": "147 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0250",
@@ -4883,7 +5927,10 @@
     "output": "91 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0266",
@@ -4897,7 +5944,10 @@
     "output": "88 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0282",
@@ -4911,7 +5961,10 @@
     "output": "94 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0300",
@@ -4925,7 +5978,10 @@
     "output": "119 chuyến",
     "note": "",
     "logged": true,
-    "km": 143
+    "km": 143,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0314",
@@ -4939,7 +5995,10 @@
     "output": "264 chuyến",
     "note": "",
     "logged": true,
-    "km": 188
+    "km": 188,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0331",
@@ -4953,7 +6012,10 @@
     "output": "61 chuyến",
     "note": "",
     "logged": true,
-    "km": 103
+    "km": 103,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0346",
@@ -4967,7 +6029,10 @@
     "output": "315 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0363",
@@ -4981,7 +6046,10 @@
     "output": "132 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0379",
@@ -4995,7 +6063,10 @@
     "output": "186 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0408",
@@ -5009,7 +6080,10 @@
     "output": "155 chuyến",
     "note": "",
     "logged": true,
-    "km": 208
+    "km": 208,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0424",
@@ -5023,7 +6097,10 @@
     "output": "215 chuyến",
     "note": "",
     "logged": true,
-    "km": 232
+    "km": 232,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0440",
@@ -5037,7 +6114,10 @@
     "output": "220 chuyến",
     "note": "",
     "logged": true,
-    "km": 229
+    "km": 229,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0453",
@@ -5051,7 +6131,10 @@
     "output": "61 chuyến",
     "note": "",
     "logged": true,
-    "km": 215
+    "km": 215,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0470",
@@ -5065,7 +6148,10 @@
     "output": "59 chuyến",
     "note": "",
     "logged": true,
-    "km": 213
+    "km": 213,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0487",
@@ -5079,7 +6165,10 @@
     "output": "228 chuyến",
     "note": "Tiêu hao nhiên liệu cao hơn định mức – cần kiểm tra",
     "logged": true,
-    "km": 310
+    "km": 310,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0504",
@@ -5093,7 +6182,10 @@
     "output": "228 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0517",
@@ -5107,7 +6199,10 @@
     "output": "209 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0527",
@@ -5121,7 +6216,10 @@
     "output": "169 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0012",
@@ -5135,7 +6233,10 @@
     "output": "280 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0030",
@@ -5149,7 +6250,10 @@
     "output": "273 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0044",
@@ -5163,7 +6267,10 @@
     "output": "60 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0061",
@@ -5177,7 +6284,10 @@
     "output": "77 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0079",
@@ -5191,7 +6301,10 @@
     "output": "126 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0094",
@@ -5205,7 +6318,10 @@
     "output": "187 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0111",
@@ -5219,7 +6335,10 @@
     "output": "90 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0127",
@@ -5233,7 +6352,10 @@
     "output": "165 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0142",
@@ -5247,7 +6369,10 @@
     "output": "116 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0157",
@@ -5261,7 +6386,10 @@
     "output": "125 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0175",
@@ -5275,7 +6403,10 @@
     "output": "104 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0208",
@@ -5289,7 +6420,10 @@
     "output": "68 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0223",
@@ -5303,7 +6437,10 @@
     "output": "169 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0236",
@@ -5317,7 +6454,10 @@
     "output": "72 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0251",
@@ -5331,7 +6471,10 @@
     "output": "54 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0267",
@@ -5345,7 +6488,10 @@
     "output": "323 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0283",
@@ -5359,7 +6505,10 @@
     "output": "66 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0301",
@@ -5373,7 +6522,10 @@
     "output": "189 chuyến",
     "note": "",
     "logged": true,
-    "km": 135
+    "km": 135,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0315",
@@ -5387,7 +6539,10 @@
     "output": "208 chuyến",
     "note": "",
     "logged": true,
-    "km": 117
+    "km": 117,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0332",
@@ -5401,7 +6556,10 @@
     "output": "143 chuyến",
     "note": "",
     "logged": true,
-    "km": 165
+    "km": 165,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0347",
@@ -5415,7 +6573,10 @@
     "output": "140 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0364",
@@ -5429,7 +6590,10 @@
     "output": "259 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0380",
@@ -5443,7 +6607,10 @@
     "output": "91 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0393",
@@ -5457,7 +6624,10 @@
     "output": "264 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0409",
@@ -5471,7 +6641,10 @@
     "output": "77 chuyến",
     "note": "",
     "logged": true,
-    "km": 273
+    "km": 273,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0425",
@@ -5485,7 +6658,10 @@
     "output": "136 chuyến",
     "note": "",
     "logged": true,
-    "km": 353
+    "km": 353,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0441",
@@ -5499,7 +6675,10 @@
     "output": "176 chuyến",
     "note": "",
     "logged": true,
-    "km": 195
+    "km": 195,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0454",
@@ -5513,7 +6692,10 @@
     "output": "136 chuyến",
     "note": "",
     "logged": true,
-    "km": 342
+    "km": 342,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0471",
@@ -5527,7 +6709,10 @@
     "output": "288 chuyến",
     "note": "",
     "logged": true,
-    "km": 370
+    "km": 370,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0488",
@@ -5541,7 +6726,10 @@
     "output": "144 chuyến",
     "note": "",
     "logged": true,
-    "km": 218
+    "km": 218,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0518",
@@ -5555,7 +6743,10 @@
     "output": "173 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0528",
@@ -5569,7 +6760,10 @@
     "output": "263 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0544",
@@ -5583,7 +6777,10 @@
     "output": "285 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0013",
@@ -5597,7 +6794,10 @@
     "output": "231 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0031",
@@ -5611,7 +6811,10 @@
     "output": "270 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0045",
@@ -5625,7 +6828,10 @@
     "output": "120 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0062",
@@ -5639,7 +6845,10 @@
     "output": "124 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0080",
@@ -5653,7 +6862,10 @@
     "output": "158 m³ đất đào",
     "note": "Tiêu hao nhiên liệu cao hơn định mức – cần kiểm tra",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0095",
@@ -5667,7 +6879,10 @@
     "output": "98 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0143",
@@ -5681,7 +6896,10 @@
     "output": "280 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0158",
@@ -5695,7 +6913,10 @@
     "output": "234 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0176",
@@ -5709,7 +6930,10 @@
     "output": "255 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0192",
@@ -5723,7 +6947,10 @@
     "output": "78 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0209",
@@ -5737,7 +6964,10 @@
     "output": "120 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0224",
@@ -5751,7 +6981,10 @@
     "output": "186 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0237",
@@ -5765,7 +6998,10 @@
     "output": "158 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0252",
@@ -5779,7 +7015,10 @@
     "output": "240 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0268",
@@ -5793,7 +7032,10 @@
     "output": "78 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0284",
@@ -5807,7 +7049,10 @@
     "output": "220 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0302",
@@ -5821,7 +7066,10 @@
     "output": "222 chuyến",
     "note": "Tiêu hao nhiên liệu cao hơn định mức – cần kiểm tra",
     "logged": true,
-    "km": 153
+    "km": 153,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0316",
@@ -5835,7 +7083,10 @@
     "output": "156 chuyến",
     "note": "",
     "logged": true,
-    "km": 122
+    "km": 122,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0348",
@@ -5849,7 +7100,10 @@
     "output": "72 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0365",
@@ -5863,7 +7117,10 @@
     "output": "94 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0381",
@@ -5877,7 +7134,10 @@
     "output": "54 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0394",
@@ -5891,7 +7151,10 @@
     "output": "252 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0410",
@@ -5905,7 +7168,10 @@
     "output": "114 chuyến",
     "note": "",
     "logged": true,
-    "km": 221
+    "km": 221,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0426",
@@ -5919,7 +7185,10 @@
     "output": "114 chuyến",
     "note": "",
     "logged": true,
-    "km": 214
+    "km": 214,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0442",
@@ -5933,7 +7202,10 @@
     "output": "112 chuyến",
     "note": "",
     "logged": true,
-    "km": 294
+    "km": 294,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0455",
@@ -5947,7 +7219,10 @@
     "output": "266 chuyến",
     "note": "",
     "logged": true,
-    "km": 273
+    "km": 273,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0472",
@@ -5961,7 +7236,10 @@
     "output": "108 chuyến",
     "note": "",
     "logged": true,
-    "km": 348
+    "km": 348,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0489",
@@ -5975,7 +7253,10 @@
     "output": "198 chuyến",
     "note": "",
     "logged": true,
-    "km": 211
+    "km": 211,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0519",
@@ -5989,7 +7270,10 @@
     "output": "240 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0529",
@@ -6003,7 +7287,10 @@
     "output": "119 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0545",
@@ -6017,7 +7304,10 @@
     "output": "240 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0014",
@@ -6031,7 +7321,10 @@
     "output": "119 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0046",
@@ -6045,7 +7338,10 @@
     "output": "145 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0063",
@@ -6059,7 +7355,10 @@
     "output": "110 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0096",
@@ -6073,7 +7372,10 @@
     "output": "60 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0112",
@@ -6087,7 +7389,10 @@
     "output": "52 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0128",
@@ -6101,7 +7406,10 @@
     "output": "63 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0144",
@@ -6115,7 +7423,10 @@
     "output": "68 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0159",
@@ -6129,7 +7440,10 @@
     "output": "210 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0177",
@@ -6143,7 +7457,10 @@
     "output": "110 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0193",
@@ -6157,7 +7474,10 @@
     "output": "207 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0210",
@@ -6171,7 +7491,10 @@
     "output": "259 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0225",
@@ -6185,7 +7508,10 @@
     "output": "209 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0238",
@@ -6199,7 +7525,10 @@
     "output": "152 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0253",
@@ -6213,7 +7542,10 @@
     "output": "78 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0269",
@@ -6227,7 +7559,10 @@
     "output": "70 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0285",
@@ -6241,7 +7576,10 @@
     "output": "56 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0303",
@@ -6255,7 +7593,10 @@
     "output": "247 chuyến",
     "note": "",
     "logged": true,
-    "km": 118
+    "km": 118,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0317",
@@ -6269,7 +7610,10 @@
     "output": "137 chuyến",
     "note": "",
     "logged": true,
-    "km": 144
+    "km": 144,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0333",
@@ -6283,7 +7627,10 @@
     "output": "153 chuyến",
     "note": "",
     "logged": true,
-    "km": 179
+    "km": 179,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0349",
@@ -6297,7 +7644,10 @@
     "output": "195 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0366",
@@ -6311,7 +7661,10 @@
     "output": "94 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0382",
@@ -6325,7 +7678,10 @@
     "output": "204 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0395",
@@ -6339,7 +7695,10 @@
     "output": "176 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0427",
@@ -6353,7 +7712,10 @@
     "output": "99 chuyến",
     "note": "",
     "logged": true,
-    "km": 193
+    "km": 193,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0443",
@@ -6367,7 +7729,10 @@
     "output": "189 chuyến",
     "note": "",
     "logged": true,
-    "km": 289
+    "km": 289,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0456",
@@ -6381,7 +7746,10 @@
     "output": "234 chuyến",
     "note": "",
     "logged": true,
-    "km": 200
+    "km": 200,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0473",
@@ -6395,7 +7763,10 @@
     "output": "216 chuyến",
     "note": "",
     "logged": true,
-    "km": 236
+    "km": 236,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0490",
@@ -6409,7 +7780,10 @@
     "output": "63 chuyến",
     "note": "",
     "logged": true,
-    "km": 253
+    "km": 253,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0505",
@@ -6423,7 +7797,10 @@
     "output": "288 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0520",
@@ -6437,7 +7814,10 @@
     "output": "110 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0530",
@@ -6451,7 +7831,10 @@
     "output": "66 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0546",
@@ -6465,7 +7848,10 @@
     "output": "297 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0015",
@@ -6479,7 +7865,10 @@
     "output": "75 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0032",
@@ -6493,7 +7882,10 @@
     "output": "102 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0047",
@@ -6507,7 +7899,10 @@
     "output": "72 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0064",
@@ -6521,7 +7916,10 @@
     "output": "256 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0081",
@@ -6535,7 +7933,10 @@
     "output": "204 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0097",
@@ -6549,7 +7950,10 @@
     "output": "297 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0113",
@@ -6563,7 +7967,10 @@
     "output": "200 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0129",
@@ -6577,7 +7984,10 @@
     "output": "110 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0145",
@@ -6591,7 +8001,10 @@
     "output": "272 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0160",
@@ -6605,7 +8018,10 @@
     "output": "150 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0178",
@@ -6619,7 +8035,10 @@
     "output": "333 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0194",
@@ -6633,7 +8052,10 @@
     "output": "266 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0211",
@@ -6647,7 +8069,10 @@
     "output": "59 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0226",
@@ -6661,7 +8086,10 @@
     "output": "315 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0239",
@@ -6675,7 +8103,10 @@
     "output": "143 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0254",
@@ -6689,7 +8120,10 @@
     "output": "304 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0270",
@@ -6703,7 +8137,10 @@
     "output": "77 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0286",
@@ -6717,7 +8154,10 @@
     "output": "143 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0304",
@@ -6731,7 +8171,10 @@
     "output": "68 chuyến",
     "note": "",
     "logged": true,
-    "km": 143
+    "km": 143,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0318",
@@ -6745,7 +8188,10 @@
     "output": "162 chuyến",
     "note": "",
     "logged": true,
-    "km": 164
+    "km": 164,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0334",
@@ -6759,7 +8205,10 @@
     "output": "136 chuyến",
     "note": "",
     "logged": true,
-    "km": 159
+    "km": 159,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0350",
@@ -6773,7 +8222,10 @@
     "output": "170 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0396",
@@ -6787,7 +8239,10 @@
     "output": "162 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0411",
@@ -6801,7 +8256,10 @@
     "output": "171 chuyến",
     "note": "",
     "logged": true,
-    "km": 225
+    "km": 225,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0444",
@@ -6815,7 +8273,10 @@
     "output": "180 chuyến",
     "note": "",
     "logged": true,
-    "km": 298
+    "km": 298,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0457",
@@ -6829,7 +8290,10 @@
     "output": "152 chuyến",
     "note": "",
     "logged": true,
-    "km": 310
+    "km": 310,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0474",
@@ -6843,7 +8307,10 @@
     "output": "60 chuyến",
     "note": "",
     "logged": true,
-    "km": 243
+    "km": 243,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0506",
@@ -6857,7 +8324,10 @@
     "output": "84 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0521",
@@ -6871,7 +8341,10 @@
     "output": "77 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0531",
@@ -6885,7 +8358,10 @@
     "output": "289 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0547",
@@ -6899,7 +8375,10 @@
     "output": "162 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0016",
@@ -6913,7 +8392,10 @@
     "output": "218 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0048",
@@ -6927,7 +8409,10 @@
     "output": "168 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0065",
@@ -6941,7 +8426,10 @@
     "output": "138 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0082",
@@ -6955,7 +8443,10 @@
     "output": "261 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0098",
@@ -6969,7 +8460,10 @@
     "output": "66 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0114",
@@ -6983,7 +8477,10 @@
     "output": "128 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0130",
@@ -6997,7 +8494,10 @@
     "output": "174 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0161",
@@ -7011,7 +8511,10 @@
     "output": "120 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0195",
@@ -7025,7 +8528,10 @@
     "output": "189 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0212",
@@ -7039,7 +8545,10 @@
     "output": "83 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0240",
@@ -7053,7 +8562,10 @@
     "output": "112 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0255",
@@ -7067,7 +8579,10 @@
     "output": "99 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0271",
@@ -7081,7 +8596,10 @@
     "output": "59 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0287",
@@ -7095,7 +8613,10 @@
     "output": "280 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0305",
@@ -7109,7 +8630,10 @@
     "output": "216 chuyến",
     "note": "",
     "logged": true,
-    "km": 152
+    "km": 152,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0335",
@@ -7123,7 +8647,10 @@
     "output": "116 chuyến",
     "note": "",
     "logged": true,
-    "km": 100
+    "km": 100,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0351",
@@ -7137,7 +8664,10 @@
     "output": "190 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0383",
@@ -7151,7 +8681,10 @@
     "output": "147 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0397",
@@ -7165,7 +8698,10 @@
     "output": "247 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0412",
@@ -7179,7 +8715,10 @@
     "output": "83 chuyến",
     "note": "",
     "logged": true,
-    "km": 227
+    "km": 227,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0428",
@@ -7193,7 +8732,10 @@
     "output": "192 chuyến",
     "note": "",
     "logged": true,
-    "km": 274
+    "km": 274,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0445",
@@ -7207,7 +8749,10 @@
     "output": "333 chuyến",
     "note": "",
     "logged": true,
-    "km": 305
+    "km": 305,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0458",
@@ -7221,7 +8766,10 @@
     "output": "98 chuyến",
     "note": "",
     "logged": true,
-    "km": 244
+    "km": 244,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0475",
@@ -7235,7 +8783,10 @@
     "output": "170 chuyến",
     "note": "",
     "logged": true,
-    "km": 197
+    "km": 197,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0491",
@@ -7249,7 +8800,10 @@
     "output": "98 chuyến",
     "note": "",
     "logged": true,
-    "km": 279
+    "km": 279,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0507",
@@ -7263,7 +8817,10 @@
     "output": "112 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0017",
@@ -7277,7 +8834,9 @@
     "output": "70 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "cho_duyet",
+    "submittedById": "u06"
   },
   {
     "id": "sh-0033",
@@ -7291,7 +8850,10 @@
     "output": "88 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0049",
@@ -7305,7 +8867,10 @@
     "output": "56 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0066",
@@ -7319,7 +8884,10 @@
     "output": "195 m³ bê tông rải",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0099",
@@ -7333,7 +8901,9 @@
     "output": "238 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "cho_duyet",
+    "submittedById": "u06"
   },
   {
     "id": "sh-0115",
@@ -7347,7 +8917,10 @@
     "output": "272 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0131",
@@ -7361,7 +8934,10 @@
     "output": "182 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0146",
@@ -7375,7 +8951,10 @@
     "output": "96 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0162",
@@ -7389,7 +8968,10 @@
     "output": "315 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0179",
@@ -7403,7 +8985,10 @@
     "output": "160 m³ đất đào",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0196",
@@ -7417,7 +9002,10 @@
     "output": "198 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0213",
@@ -7431,7 +9019,10 @@
     "output": "332 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0227",
@@ -7445,7 +9036,10 @@
     "output": "200 m³ san gạt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0241",
@@ -7459,7 +9053,10 @@
     "output": "234 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0256",
@@ -7473,7 +9070,10 @@
     "output": "155 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0272",
@@ -7487,7 +9087,10 @@
     "output": "297 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0288",
@@ -7501,7 +9104,10 @@
     "output": "137 m² lu lèn",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0306",
@@ -7515,7 +9121,10 @@
     "output": "196 chuyến",
     "note": "",
     "logged": true,
-    "km": 127
+    "km": 127,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0319",
@@ -7529,7 +9138,10 @@
     "output": "108 chuyến",
     "note": "",
     "logged": true,
-    "km": 150
+    "km": 150,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0352",
@@ -7543,7 +9155,10 @@
     "output": "105 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0367",
@@ -7557,7 +9172,10 @@
     "output": "127 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0384",
@@ -7571,7 +9189,10 @@
     "output": "54 m khe cắt",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0413",
@@ -7585,7 +9206,10 @@
     "output": "323 chuyến",
     "note": "Tiêu hao nhiên liệu cao hơn định mức – cần kiểm tra",
     "logged": true,
-    "km": 397
+    "km": 397,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0429",
@@ -7599,7 +9223,10 @@
     "output": "144 chuyến",
     "note": "",
     "logged": true,
-    "km": 263
+    "km": 263,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0476",
@@ -7613,7 +9240,10 @@
     "output": "248 chuyến",
     "note": "",
     "logged": true,
-    "km": 311
+    "km": 311,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0492",
@@ -7627,7 +9257,10 @@
     "output": "121 chuyến",
     "note": "",
     "logged": true,
-    "km": 209
+    "km": 209,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0522",
@@ -7641,7 +9274,10 @@
     "output": "351 lượt cẩu",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0532",
@@ -7655,7 +9291,10 @@
     "output": "72 m³ bê tông",
     "note": "",
     "logged": true,
-    "km": 0
+    "km": 0,
+    "approval": "da_duyet",
+    "submittedById": "u06",
+    "approvedById": "u04"
   },
   {
     "id": "sh-0548",
@@ -8070,6 +9709,782 @@
     "date": "2026-11-20",
     "shift": "Ca 2",
     "operatorId": "op09",
+    "hours": 0,
+    "fuelLiters": 0,
+    "output": "",
+    "note": "",
+    "km": 0,
+    "logged": false
+  },
+  {
+    "id": "sh-v001",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-10-24",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 6,
+    "fuelLiters": 49.4,
+    "output": "12 chuyến",
+    "note": "",
+    "km": 110,
+    "kmStart": 28540,
+    "kmEnd": 28650,
+    "route": "Bãi tập kết → CHC zone R3 (tưới chống bụi)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-10-25"
+  },
+  {
+    "id": "sh-v002",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-10-26",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 7,
+    "fuelLiters": 42.9,
+    "output": "11 chuyến",
+    "note": "",
+    "km": 97,
+    "kmStart": 28650,
+    "kmEnd": 28747,
+    "route": "Giếng khoan số 2 → Đường lăn T3 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-10-27"
+  },
+  {
+    "id": "sh-v003",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-10-27",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 7,
+    "fuelLiters": 41.5,
+    "output": "10 chuyến",
+    "note": "",
+    "km": 89,
+    "kmStart": 28747,
+    "kmEnd": 28836,
+    "route": "Trạm trộn BTXM → Sân đỗ A2 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-10-28"
+  },
+  {
+    "id": "sh-v004",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-10-28",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 7.5,
+    "fuelLiters": 46,
+    "output": "12 chuyến",
+    "note": "",
+    "km": 106,
+    "kmStart": 28836,
+    "kmEnd": 28942,
+    "route": "Giếng khoan số 1 → Đường công vụ (tưới chống bụi)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-10-29"
+  },
+  {
+    "id": "sh-v005",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-10-29",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 7,
+    "fuelLiters": 49.9,
+    "output": "13 chuyến",
+    "note": "",
+    "km": 118,
+    "kmStart": 28942,
+    "kmEnd": 29060,
+    "route": "Trạm trộn BTXM → CHC zone R2 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-10-30"
+  },
+  {
+    "id": "sh-v006",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-10-30",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 6.5,
+    "fuelLiters": 44.1,
+    "output": "11 chuyến",
+    "note": "",
+    "km": 97,
+    "kmStart": 29060,
+    "kmEnd": 29157,
+    "route": "Bãi tập kết → CHC zone R3 (tưới chống bụi)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-10-31"
+  },
+  {
+    "id": "sh-v007",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-10-31",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 6.5,
+    "fuelLiters": 50.3,
+    "output": "13 chuyến",
+    "note": "",
+    "km": 113,
+    "kmStart": 29157,
+    "kmEnd": 29270,
+    "route": "Giếng khoan số 2 → Đường lăn T3 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-01"
+  },
+  {
+    "id": "sh-v008",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-11-02",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 8,
+    "fuelLiters": 41.3,
+    "output": "10 chuyến",
+    "note": "",
+    "km": 88,
+    "kmStart": 29270,
+    "kmEnd": 29358,
+    "route": "Trạm trộn BTXM → Sân đỗ A2 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-03"
+  },
+  {
+    "id": "sh-v009",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-11-03",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 8,
+    "fuelLiters": 40.3,
+    "output": "10 chuyến",
+    "note": "",
+    "km": 91,
+    "kmStart": 29358,
+    "kmEnd": 29449,
+    "route": "Giếng khoan số 1 → Đường công vụ (tưới chống bụi)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-04"
+  },
+  {
+    "id": "sh-v010",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-11-04",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 7,
+    "fuelLiters": 41.5,
+    "output": "10 chuyến",
+    "note": "",
+    "km": 94,
+    "kmStart": 29449,
+    "kmEnd": 29543,
+    "route": "Trạm trộn BTXM → CHC zone R2 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-05"
+  },
+  {
+    "id": "sh-v011",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-11-05",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 6.5,
+    "fuelLiters": 51.6,
+    "output": "13 chuyến",
+    "note": "",
+    "km": 119,
+    "kmStart": 29543,
+    "kmEnd": 29662,
+    "route": "Bãi tập kết → CHC zone R3 (tưới chống bụi)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-06"
+  },
+  {
+    "id": "sh-v012",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-11-06",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 6.5,
+    "fuelLiters": 59.3,
+    "output": "15 chuyến",
+    "note": "",
+    "km": 134,
+    "kmStart": 29662,
+    "kmEnd": 29796,
+    "route": "Giếng khoan số 2 → Đường lăn T3 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-07"
+  },
+  {
+    "id": "sh-v013",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-11-07",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 6.5,
+    "fuelLiters": 48.9,
+    "output": "12 chuyến",
+    "note": "",
+    "km": 112,
+    "kmStart": 29796,
+    "kmEnd": 29908,
+    "route": "Trạm trộn BTXM → Sân đỗ A2 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-08"
+  },
+  {
+    "id": "sh-v014",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-11-09",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 6.5,
+    "fuelLiters": 54.2,
+    "output": "14 chuyến",
+    "note": "",
+    "km": 124,
+    "kmStart": 29908,
+    "kmEnd": 30032,
+    "route": "Giếng khoan số 1 → Đường công vụ (tưới chống bụi)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-10"
+  },
+  {
+    "id": "sh-v015",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-11-10",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 6.5,
+    "fuelLiters": 41.7,
+    "output": "10 chuyến",
+    "note": "",
+    "km": 89,
+    "kmStart": 30032,
+    "kmEnd": 30121,
+    "route": "Trạm trộn BTXM → CHC zone R2 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-11"
+  },
+  {
+    "id": "sh-v016",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-11-11",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 6.5,
+    "fuelLiters": 57.3,
+    "output": "14 chuyến",
+    "note": "",
+    "km": 129,
+    "kmStart": 30121,
+    "kmEnd": 30250,
+    "route": "Bãi tập kết → CHC zone R3 (tưới chống bụi)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op21",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-12"
+  },
+  {
+    "id": "sh-v017",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-11-12",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 7.5,
+    "fuelLiters": 63.1,
+    "output": "13 chuyến",
+    "note": "Đường công vụ lầy, chạy vòng",
+    "km": 115,
+    "kmStart": 30250,
+    "kmEnd": 30365,
+    "route": "Giếng khoan số 2 → Đường lăn T3 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "cho_duyet",
+    "submittedById": "op21"
+  },
+  {
+    "id": "sh-v018",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-11-13",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 6.5,
+    "fuelLiters": 50.2,
+    "output": "13 chuyến",
+    "note": "",
+    "km": 118,
+    "kmStart": 30365,
+    "kmEnd": 30483,
+    "route": "Trạm trộn BTXM → Sân đỗ A2 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "cho_duyet",
+    "submittedById": "op21"
+  },
+  {
+    "id": "sh-v019",
+    "equipmentId": "eq-030",
+    "projectId": "p01",
+    "date": "2026-11-14",
+    "shift": "Ca 1",
+    "operatorId": "op21",
+    "hours": 0,
+    "fuelLiters": 0,
+    "output": "",
+    "note": "",
+    "km": 0,
+    "logged": false
+  },
+  {
+    "id": "sh-v020",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-10-24",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 6,
+    "fuelLiters": 45.7,
+    "output": "12 chuyến",
+    "note": "",
+    "km": 108,
+    "kmStart": 101240,
+    "kmEnd": 101348,
+    "route": "Bãi tập kết → CHC zone R3 (tưới chống bụi)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op17",
+    "approvedById": "u04",
+    "approvedAt": "2026-10-25"
+  },
+  {
+    "id": "sh-v021",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-10-26",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 7.5,
+    "fuelLiters": 48.3,
+    "output": "12 chuyến",
+    "note": "",
+    "km": 106,
+    "kmStart": 101348,
+    "kmEnd": 101454,
+    "route": "Giếng khoan số 2 → Đường lăn T3 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op17",
+    "approvedById": "u04",
+    "approvedAt": "2026-10-27"
+  },
+  {
+    "id": "sh-v022",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-10-27",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 7,
+    "fuelLiters": 58,
+    "output": "15 chuyến",
+    "note": "",
+    "km": 133,
+    "kmStart": 101454,
+    "kmEnd": 101587,
+    "route": "Trạm trộn BTXM → Sân đỗ A2 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op17",
+    "approvedById": "u04",
+    "approvedAt": "2026-10-28"
+  },
+  {
+    "id": "sh-v023",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-10-28",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 7.5,
+    "fuelLiters": 48.6,
+    "output": "12 chuyến",
+    "note": "",
+    "km": 110,
+    "kmStart": 101587,
+    "kmEnd": 101697,
+    "route": "Giếng khoan số 1 → Đường công vụ (tưới chống bụi)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op17",
+    "approvedById": "u04",
+    "approvedAt": "2026-10-29"
+  },
+  {
+    "id": "sh-v024",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-10-29",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 6.5,
+    "fuelLiters": 47.8,
+    "output": "12 chuyến",
+    "note": "",
+    "km": 108,
+    "kmStart": 101697,
+    "kmEnd": 101805,
+    "route": "Trạm trộn BTXM → CHC zone R2 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op17",
+    "approvedById": "u04",
+    "approvedAt": "2026-10-30"
+  },
+  {
+    "id": "sh-v025",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-10-30",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 6.5,
+    "fuelLiters": 44.5,
+    "output": "11 chuyến",
+    "note": "",
+    "km": 97,
+    "kmStart": 101805,
+    "kmEnd": 101902,
+    "route": "Bãi tập kết → CHC zone R3 (tưới chống bụi)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op17",
+    "approvedById": "u04",
+    "approvedAt": "2026-10-31"
+  },
+  {
+    "id": "sh-v026",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-10-31",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 7.5,
+    "fuelLiters": 45.5,
+    "output": "11 chuyến",
+    "note": "",
+    "km": 99,
+    "kmStart": 101902,
+    "kmEnd": 102001,
+    "route": "Giếng khoan số 2 → Đường lăn T3 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op17",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-01"
+  },
+  {
+    "id": "sh-v027",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-11-02",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 7.5,
+    "fuelLiters": 62.3,
+    "output": "15 chuyến",
+    "note": "",
+    "km": 133,
+    "kmStart": 102001,
+    "kmEnd": 102134,
+    "route": "Trạm trộn BTXM → Sân đỗ A2 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op17",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-03"
+  },
+  {
+    "id": "sh-v028",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-11-03",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 7,
+    "fuelLiters": 55.3,
+    "output": "14 chuyến",
+    "note": "",
+    "km": 122,
+    "kmStart": 102134,
+    "kmEnd": 102256,
+    "route": "Giếng khoan số 1 → Đường công vụ (tưới chống bụi)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op17",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-04"
+  },
+  {
+    "id": "sh-v029",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-11-04",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 6.5,
+    "fuelLiters": 37.5,
+    "output": "10 chuyến",
+    "note": "",
+    "km": 86,
+    "kmStart": 102256,
+    "kmEnd": 102342,
+    "route": "Trạm trộn BTXM → CHC zone R2 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op17",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-05"
+  },
+  {
+    "id": "sh-v030",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-11-05",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 7.5,
+    "fuelLiters": 42.2,
+    "output": "11 chuyến",
+    "note": "",
+    "km": 96,
+    "kmStart": 102342,
+    "kmEnd": 102438,
+    "route": "Bãi tập kết → CHC zone R3 (tưới chống bụi)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op17",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-06"
+  },
+  {
+    "id": "sh-v031",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-11-06",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 8,
+    "fuelLiters": 52.8,
+    "output": "14 chuyến",
+    "note": "",
+    "km": 122,
+    "kmStart": 102438,
+    "kmEnd": 102560,
+    "route": "Giếng khoan số 2 → Đường lăn T3 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op17",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-07"
+  },
+  {
+    "id": "sh-v032",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-11-07",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 7,
+    "fuelLiters": 37.2,
+    "output": "9 chuyến",
+    "note": "",
+    "km": 85,
+    "kmStart": 102560,
+    "kmEnd": 102645,
+    "route": "Trạm trộn BTXM → Sân đỗ A2 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op17",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-08"
+  },
+  {
+    "id": "sh-v033",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-11-09",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 8,
+    "fuelLiters": 45.3,
+    "output": "12 chuyến",
+    "note": "",
+    "km": 107,
+    "kmStart": 102645,
+    "kmEnd": 102752,
+    "route": "Giếng khoan số 1 → Đường công vụ (tưới chống bụi)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op17",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-10"
+  },
+  {
+    "id": "sh-v034",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-11-10",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 7,
+    "fuelLiters": 50.3,
+    "output": "12 chuyến",
+    "note": "",
+    "km": 108,
+    "kmStart": 102752,
+    "kmEnd": 102860,
+    "route": "Trạm trộn BTXM → CHC zone R2 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "da_duyet",
+    "submittedById": "op17",
+    "approvedById": "u04",
+    "approvedAt": "2026-11-11"
+  },
+  {
+    "id": "sh-v035",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-11-11",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 7.5,
+    "fuelLiters": 45.9,
+    "output": "12 chuyến",
+    "note": "",
+    "km": 108,
+    "kmStart": 102860,
+    "kmEnd": 102968,
+    "route": "Bãi tập kết → CHC zone R3 (tưới chống bụi)",
+    "logged": true,
+    "approval": "tra_lai",
+    "submittedById": "op17",
+    "rejectReason": "Số km cuối ca không khớp ảnh đồng hồ, đề nghị kiểm tra lại",
+    "rejectedById": "u04"
+  },
+  {
+    "id": "sh-v036",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-11-12",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 6,
+    "fuelLiters": 56.3,
+    "output": "14 chuyến",
+    "note": "",
+    "km": 130,
+    "kmStart": 102968,
+    "kmEnd": 103098,
+    "route": "Giếng khoan số 2 → Đường lăn T3 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "cho_duyet",
+    "submittedById": "op17"
+  },
+  {
+    "id": "sh-v037",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-11-13",
+    "shift": "Ca 1",
+    "operatorId": "op17",
+    "hours": 7.5,
+    "fuelLiters": 42.5,
+    "output": "10 chuyến",
+    "note": "",
+    "km": 93,
+    "kmStart": 103098,
+    "kmEnd": 103191,
+    "route": "Trạm trộn BTXM → Sân đỗ A2 (tưới bảo dưỡng)",
+    "logged": true,
+    "approval": "cho_duyet",
+    "submittedById": "op17"
+  },
+  {
+    "id": "sh-v038",
+    "equipmentId": "eq-032",
+    "projectId": "p01",
+    "date": "2026-11-14",
+    "shift": "Ca 1",
+    "operatorId": "op17",
     "hours": 0,
     "fuelLiters": 0,
     "output": "",
