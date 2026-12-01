@@ -18,14 +18,14 @@ const SCENARIOS: Scenario[] = [
   {
     no: 1, title: "Ban lãnh đạo giám sát dự án", role: "lanh_dao", userId: "u01", goal: "Nắm tình hình các dự án, dự án đúng / chậm tiến độ, lãi – lỗ theo hợp đồng, chi phí, nghiệm thu và máy móc thiết bị.",
     steps: [
-      { text: "Trang chủ: trạng thái dự án (Chưa bắt đầu / Đúng tiến độ / Chậm tiến độ), biểu đồ Hợp đồng – Sản lượng – Nghiệm thu – Chi phí đã giải ngân theo dự án (sản lượng = KL đã làm × đơn giá dự toán), số lượng XMTB theo loại", to: "/" },
+      { text: "Dashboard tổng quan: trạng thái dự án (Chưa bắt đầu / Đúng tiến độ / Chậm tiến độ), biểu đồ Hợp đồng – Sản lượng – Nghiệm thu – Chi phí đã giải ngân theo dự án (sản lượng = KL đã làm × đơn giá dự toán), số lượng XMTB theo loại", to: "/" },
       { text: "Danh sách dự án: bấm thanh tiến độ để xem % hoàn thành, % kế hoạch đến hôm nay và lý do trạng thái", to: "/projects" },
       { text: "Tiến độ Gantt SB Gia Bình kiểu Tracking Gantt: kế hoạch xám mờ, thực tế đè lên (đậm = đã làm, xanh = đúng / đỏ = chậm); di chuột xem kế hoạch đến hôm nay, chậm bao nhiêu, năng suất cần để kịp hạn", to: "/construction/plan/p01" },
       { text: "Công việc điều hành: mở CV-003 đang “Chờ review” → Đạt hoặc Yêu cầu làm lại", to: "/directives?id=cv03" },
     ],
   },
   {
-    no: 2, title: "Cập nhật tiến độ thi công", role: "to_truong", userId: "u08", goal: "Tổ trưởng cập nhật khối lượng thực hiện, ảnh hiện trường; tiến độ tự động tính lại trên Gantt và Trang chủ.",
+    no: 2, title: "Cập nhật tiến độ thi công", role: "to_truong", userId: "u08", goal: "Tổ trưởng cập nhật khối lượng thực hiện, ảnh hiện trường; tiến độ tự động tính lại trên Gantt và Dashboard tổng quan.",
     steps: [
       { text: "Mở công việc [10] Thi công BTXM M350/45 dày 40cm (đang 88%)", to: "/construction/plan/p01/task/t-p01-010" },
       { text: "Nhập khối lượng thực hiện trong ngày, nội dung, nhân công, ảnh → Lưu: Lịch sử hoạt động ghi lại lần cập nhật" },
@@ -81,7 +81,7 @@ const ASSUMPTIONS = [
   "Trạng thái dự án: Chưa bắt đầu (chưa khởi công); chưa qua 1/3 thời gian thi công = Đúng tiến độ; sau đó % hoàn thành ≥ % kế hoạch = Đúng tiến độ, thấp hơn = Chậm tiến độ (cách đo đang chờ ACC xác nhận).",
   "Kế hoạch tiến độ chỉ Chỉ huy trưởng được điều chỉnh. Trạng thái công việc so với mốc kế hoạch (KL hợp đồng ÷ số ngày × số ngày đã qua tính từ ngày bắt đầu kế hoạch), không phụ thuộc ngày bắt đầu thực tế; thiếu dù ít cũng là chậm.",
   "Phân hệ kế toán không thay phần mềm kế toán: số liệu được nhập tay hoặc import Excel theo file mẫu.",
-  "Lãi / lỗ trên Trang chủ = giá trị nghiệm thu − chi phí đã giải ngân (chi phí tập hợp), lũy kế từ khởi công đến nay.",
+  "Lãi / lỗ trên Dashboard tổng quan = giá trị nghiệm thu − chi phí đã giải ngân (chi phí tập hợp), lũy kế từ khởi công đến nay.",
   "Nhật trình xe máy: lái xe / tổ trưởng gửi → Chỉ huy trưởng dự án duyệt; chỉ nhật trình đã duyệt mới được cộng vào giờ máy, km, nhiên liệu và mốc bảo dưỡng.",
   "Đủ điều kiện vận hành: có GPLX (xe) hoặc chứng chỉ đúng loại máy còn hạn, khám sức khỏe còn hạn (12 tháng), có thẻ ATLĐ.",
   "File đính kèm (ảnh, PDF) được lưu ngay trên trình duyệt để xem trước; prototype không có máy chủ lưu file.",

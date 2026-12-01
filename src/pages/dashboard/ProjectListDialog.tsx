@@ -16,7 +16,7 @@ export const projectRow = (s: ProjectStats, value?: (s: ProjectStats) => number)
   id: s.project.id, name: s.project.name, link: `/projects/${s.project.id}`, cells: [s.project.investor, ...(value ? [value(s)] : [])],
 });
 
-/** Popup danh sách theo nhóm (tab) – dùng cho biểu đồ và các thẻ số liệu ở Trang chủ */
+/** Popup danh sách theo nhóm (tab) – dùng cho biểu đồ và các thẻ số liệu ở Dashboard tổng quan */
 export function ProjectListDialog({ spec, onClose }: { spec: ListSpec | null; onClose: () => void }) {
   const navigate = useNavigate();
   const [tab, setTab] = useState("");

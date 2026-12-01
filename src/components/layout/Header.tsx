@@ -21,7 +21,7 @@ function useBreadcrumb() {
   const { db } = useDb();
   return useMemo(() => {
     const segs = pathname.split("/").filter(Boolean);
-    const crumbs: { label: string; to: string }[] = [{ label: "Trang chủ", to: "/" }];
+    const crumbs: { label: string; to: string }[] = [{ label: "Dashboard tổng quan", to: "/" }];
     let acc = "";
     segs.forEach((s) => {
       acc += "/" + s;

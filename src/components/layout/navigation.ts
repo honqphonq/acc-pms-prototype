@@ -12,7 +12,7 @@ export interface NavItem {
 
 /** Menu theo “Danh mục tính năng phần mềm quản lý thi công xây dựng – ACC” (cập nhật 18/11) */
 export const NAV: NavItem[] = [
-  { label: "Trang chủ", to: "/", icon: LayoutDashboard },
+  { label: "Dashboard tổng quan", to: "/", icon: LayoutDashboard },
   { label: "Công việc điều hành", to: "/directives", icon: Send, badgeKey: "directives" },
   {
     label: "Quản lý công trình", to: "/projects", icon: Building2,
