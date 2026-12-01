@@ -73,10 +73,10 @@ export function ContractCostAcceptance({ stats }: { stats: ProjectStats[] }) {
         </div>
       </CardHeader>
       <div className="flex flex-wrap gap-4 px-5 pb-1 text-[12px] text-slate-600">
-        <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm" style={{ background: FIN_COLORS.contract }} />Giá trị hợp đồng (gồm phụ lục)</span>
-        <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm" style={{ background: FIN_COLORS.output }} />Sản lượng thi công (KL đã làm × đơn giá dự toán)</span>
+        <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm" style={{ background: FIN_COLORS.contract }} />Giá trị hợp đồng</span>
+        <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm" style={{ background: FIN_COLORS.output }} />Sản lượng thi công</span>
         <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm" style={{ background: FIN_COLORS.accepted }} />Giá trị nghiệm thu</span>
-        <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm" style={{ background: FIN_COLORS.cost }} />Chi phí đã giải ngân (chi phí tập hợp)</span>
+        <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm" style={{ background: FIN_COLORS.cost }} />Chi phí đã giải ngân</span>
       </div>
       <div className="scrollbar-visible overflow-x-auto px-2 pb-2">
         <BarChart width={width} height={340} data={data} margin={{ left: 8, right: 8, top: 12, bottom: 70 }} barGap={2} barCategoryGap="22%">
