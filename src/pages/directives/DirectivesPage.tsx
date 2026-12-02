@@ -1,8 +1,9 @@
 import { useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { AlignLeft, ArrowRight, CalendarCheck, Check, CheckCircle2, CirclePlus, Clock, Download, Eye, FilePenLine, FolderKanban, MessageSquare, Paperclip, Plus, RotateCcw, Search, Send, ThumbsUp, User as UserIcon, UserPlus, X } from "lucide-react";
+import { AlignLeft, ArrowRight, CalendarCheck, Check, CheckCircle2, CirclePlus, Clock, Download, Eye, FilePenLine, FolderKanban, MessageSquare, Paperclip, Plus, RotateCcw, Search, Send, ThumbsUp, Trash2, User as UserIcon, UserPlus, X } from "lucide-react";
 import { toast } from "sonner";
 import { Tip } from "@/components/ui/tooltip";
+import { useConfirm } from "@/components/common/ConfirmProvider";
 import { useDb } from "@/hooks/useDb";
 import { useAuth } from "@/hooks/useAuth";
 import { Card } from "@/components/ui/card";
@@ -19,7 +20,7 @@ import { EmptyState } from "@/components/common/EmptyState";
 import { FilterSelect } from "@/components/common/DataTable";
 import { Avatar, AvatarGroup, UserCell } from "@/components/common/UserAvatar";
 import { AttachmentList, FileUploader, readFiles } from "@/components/common/Attachments";
-import { addDirectiveComment, addDirectiveFollowers, completeDirective, createDirective, reviewDirective, updateDirectiveResult } from "@/services/actions";
+import { addDirectiveComment, addDirectiveFollowers, completeDirective, deleteDirective, createDirective, reviewDirective, updateDirectiveResult } from "@/services/actions";
 import { ActivityLog, rich, type ActivityItem } from "@/components/common/ActivityLog";
 import { activeProjects } from "@/utils/labels";
 import { DEMO_TODAY, addDays, diffDays } from "@/utils/date";
@@ -183,6 +184,7 @@ export function CreateTaskDialog({ open, onClose, projectId }: { open: boolean; 
 // ---------------------------------------------------------------- chi tiết công việc (2 cột, kiểu Base Wework)
 function TaskDetail({ id, onClose }: { id: ID | null; onClose: () => void }) {
   const { db, run } = useDb();
+  const confirm = useConfirm();
   const { user } = useAuth();
   const [text, setText] = useState("");
   const [editRes, setEditRes] = useState(false);
@@ -220,7 +222,10 @@ function TaskDetail({ id, onClose }: { id: ID | null; onClose: () => void }) {
             {/* cột trái */}
             <div className="space-y-3 p-4">
               <div className="rounded-xl border bg-white p-5">
-                <div className="text-[12px] text-slate-500">{d.code}{d.needsReview && <Badge tone="purple" className="ml-2">Cần review</Badge>}</div>
+                <div className="flex items-center gap-2">
+                  <div className="text-[12px] text-slate-500">{d.code}{d.needsReview && <Badge tone="purple" className="ml-2">Cần review</Badge>}</div>
+                  {isAssigner && <Button size="sm" variant="ghost" className="ml-auto h-7 text-slate-400 hover:text-rose-600" onClick={async () => { if (await confirm({ title: `Xóa công việc ${d.code}?`, description: `“${d.title}” cùng kết quả, bình luận và lịch sử hoạt động sẽ bị xóa.`, destructive: true, confirmText: "Xóa" })) { run(deleteDirective, d.id); toast.success("Đã xóa công việc", { description: d.title }); onClose(); } }}><Trash2 /> Xóa</Button>}
+                </div>
                 <h2 className="mt-1 text-[22px] font-bold leading-snug text-slate-900">{d.title}</h2>
                 <div className="mt-3">
                   <div className={meta}><span className={lbl}><FolderKanban className="h-4 w-4" />Dự án</span>{project ? <Link to={`/projects/${project.id}`} className="font-medium text-primary hover:underline">{project.name}</Link> : <span className="text-slate-700">Việc chung (không thuộc dự án)</span>}</div>

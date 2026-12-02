@@ -644,6 +644,11 @@ export function createDirective(db: Database, input: DirectiveInput, byId: ID): 
   const next = insert(db, "directives", { ...input, id, code, assignedBy: byId, createdAt: DEMO_TODAY, updatedAt: at, status: "dang_thuc_hien", comments: [], files: [], activity: [{ id: genId("ac"), at, userId: byId, text: `giao công việc **${input.title}** cho **${who}**${input.needsReview ? " (cần review)" : ""}` }] }, true);
   return pushNotification(next, { type: "task", severity: "info", title: `Công việc mới: ${input.title}`, message: `${code} · giao cho ${who} · hạn ${dueVi(input.dueDate)}`, projectId: input.projectId, link: `/directives?id=${id}`, to: [input.assigneeId, ...(input.followerIds ?? [])], from: byId });
 }
+/** Xóa công việc điều hành (kèm các thông báo trỏ tới công việc này) */
+export function deleteDirective(db: Database, id: ID): Database {
+  db = remove(db, "directives", (d) => d.id === id);
+  return remove(db, "notifications", (n) => n.link === `/directives?id=${id}`);
+}
 export function addDirectiveComment(db: Database, id: ID, userId: ID, text: string): Database {
   const d = db.directives.find((x) => x.id === id);
   if (!d) return db;
