@@ -18,8 +18,8 @@ import { ContractCostAcceptance } from "./FinanceCharts";
 import { getProjectStatsMap, type ProjectStats } from "@/services/selectors";
 import { CATEGORY_COLORS, CATEGORY_LABELS, CHART_COLORS, EQUIPMENT_STATUS, HEALTH, PROJECT_HEALTH } from "@/utils/constants";
 import { fmtNumber, fmtPct } from "@/utils/format";
-import type { ProjectCategory } from "@/types";
-import { activeProjects, isUnit } from "@/utils/labels";
+import type { Project, ProjectCategory } from "@/types";
+import { isUnit } from "@/utils/labels";
 
 const H_COLOR: Record<string, string> = { chua_bat_dau: "#94A3B8", dung_tien_do: CHART_COLORS.success, cham_tien_do: CHART_COLORS.danger };
 const H3 = ["chua_bat_dau", "dung_tien_do", "cham_tien_do"] as const;
@@ -35,14 +35,22 @@ export default function DashboardPage() {
   const [projectId, setProjectId] = useState("");
   const filtering = !!(unit || category || status || projectId);
 
-  // Dự án đang thi công có thời gian thi công trong năm được chọn + dự án chưa khởi công (trạng thái "Chưa bắt đầu")
-  const inYear = (s: ProjectStats) => (s.project.status === "chuan_bi" || s.project.startDate.slice(0, 4) <= year) && s.project.endDate.slice(0, 4) >= year;
+  // Năm của dự án = các năm có công việc trong kế hoạch; dự án chưa lập kế hoạch thì lấy theo ngày khởi công – hoàn thành. Dự án đã đóng (hoàn thành) không hiện.
+  const yearsOf = (p: Project) => {
+    const ts = db.constructionPlans.filter((t) => t.projectId === p.id && !t.isGroup);
+    const ranges = ts.length ? ts.map((t) => [t.actualStart || t.plannedStart, t.actualEnd || t.plannedEnd]) : [[p.startDate, p.endDate]];
+    const ys = new Set<string>();
+    for (const [a, b] of ranges) for (let y = +a.slice(0, 4); y <= +b.slice(0, 4); y++) ys.add(String(y));
+    return ys;
+  };
+  const openProjects = db.projects.filter((p) => p.status === "dang_thi_cong" || p.status === "chuan_bi");
+  const inYear = (s: ProjectStats) => yearsOf(s.project).has(year);
   const all = [...getProjectStatsMap(db).values()].filter((s) => (s.project.status === "dang_thi_cong" || s.project.status === "chuan_bi") && inYear(s));
   const stats = all.filter(
     (s) => (!unit || s.project.unitId === unit) && (!category || s.project.category === category) && (!status || s.health === status) && (!projectId || s.project.id === projectId),
   );
   const running = stats;
-  const years = [...new Set(activeProjects(db).flatMap((p) => { const a = +p.startDate.slice(0, 4), b = +p.endDate.slice(0, 4); return Array.from({ length: b - a + 1 }, (_, i) => String(a + i)); }))].sort();
+  const years = [...new Set(openProjects.flatMap((p) => [...yearsOf(p)]))].sort();
   const sum = (f: (s: ProjectStats) => number) => stats.reduce((x, s) => x + f(s), 0);
   const contract = sum((s) => s.project.contractValue);
   const accepted = sum((s) => s.acceptedValue);

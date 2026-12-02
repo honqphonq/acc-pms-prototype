@@ -1,10 +1,12 @@
 import { useMemo, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
-import { BarChart3, CalendarRange, CheckCircle2, ClipboardList, Download, FileBarChart, Pencil, TrendingUp, Users, Wallet, ChevronRight } from "lucide-react";
+import { BarChart3, CalendarRange, CheckCircle2, ClipboardList, Download, FileBarChart, Lock, LockOpen, Pencil, TrendingUp, Users, Wallet, ChevronRight } from "lucide-react";
 import { CartesianGrid, Cell, Legend, Line, LineChart, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis, ReferenceLine } from "recharts";
 import { toast } from "sonner";
 import { useDb } from "@/hooks/useDb";
 import { useAuth } from "@/hooks/useAuth";
+import { useConfirm } from "@/components/common/ConfirmProvider";
+import { updateProject } from "@/services/actions";
 import { useSimulatedLoading } from "@/hooks/useSimulatedLoading";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -35,7 +37,8 @@ import { DEMO_TODAY, monthLabel } from "@/utils/date";
 
 export default function ProjectDetailPage() {
   const { id = "" } = useParams();
-  const { db } = useDb();
+  const { db, run } = useDb();
+  const confirm = useConfirm();
   const [tab, setTab] = useQueryParam("tab", "overview");
   const { can } = useAuth();
   const navigate = useNavigate();
@@ -112,6 +115,9 @@ export default function ProjectDetailPage() {
             <Button variant="outline" onClick={() => navigate(`/finance/value?project=${project.id}`)}><FileBarChart /> Giá trị thực hiện</Button>
             <Button variant="outline" onClick={() => toast.info("Chức năng “Xuất hồ sơ dự án” đang phát triển")}><Download /> Xuất hồ sơ dự án</Button>
             {can("project.edit") && <Button variant="outline" size="icon" onClick={() => setEditOpen(true)} title="Chỉnh sửa"><Pencil /></Button>}
+            {can("project.edit") && (project.status === "hoan_thanh"
+              ? <Button variant="outline" onClick={async () => { if (await confirm({ title: `Mở lại dự án ${project.shortName}?`, description: "Dự án sẽ trở lại trạng thái Đang thi công và hiện lại trên Dashboard tổng quan, các màn hình cập nhật tiến độ, phân ca, điều động.", confirmText: "Mở lại" })) { run(updateProject, project.id, { status: "dang_thi_cong" }); toast.success("Đã mở lại dự án"); } }}><LockOpen /> Mở lại dự án</Button>
+              : <Button variant="outline" onClick={async () => { if (await confirm({ title: `Đóng dự án ${project.shortName}?`, description: `Đã hoàn thành ${fmtPct(s.actual)} khối lượng. Sau khi đóng, dự án chuyển sang trạng thái Hoàn thành, không còn hiện trên Dashboard tổng quan và các màn hình cập nhật tiến độ, phân ca, điều động. Hồ sơ vẫn xem được trong Danh sách dự án.`, confirmText: "Đóng dự án", destructive: true })) { run(updateProject, project.id, { status: "hoan_thanh" }); toast.success("Đã đóng dự án"); } }}><Lock /> Đóng dự án</Button>)}
           </div>
         </div>
         {teams.length > 0 && (
