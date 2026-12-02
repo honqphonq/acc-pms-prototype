@@ -1,7 +1,8 @@
 import { useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { AlignLeft, ArrowRight, CalendarCheck, CheckCircle2, CirclePlus, Clock, Download, Eye, FilePenLine, FolderKanban, MessageSquare, Paperclip, Plus, RotateCcw, Search, Send, ThumbsUp, User as UserIcon, UserPlus, X } from "lucide-react";
+import { AlignLeft, ArrowRight, CalendarCheck, Check, CheckCircle2, CirclePlus, Clock, Download, Eye, FilePenLine, FolderKanban, MessageSquare, Paperclip, Plus, RotateCcw, Search, Send, ThumbsUp, User as UserIcon, UserPlus, X } from "lucide-react";
 import { toast } from "sonner";
+import { Tip } from "@/components/ui/tooltip";
 import { useDb } from "@/hooks/useDb";
 import { useAuth } from "@/hooks/useAuth";
 import { Card } from "@/components/ui/card";
@@ -179,37 +180,8 @@ export function CreateTaskDialog({ open, onClose, projectId }: { open: boolean; 
   );
 }
 
-// ---------------------------------------------------------------- báo cáo hoàn thành
-export function CompleteDialog({ d, onClose }: { d: Directive | null; onClose: () => void }) {
-  const { run } = useDb();
-  const { user } = useAuth();
-  const [result, setResult] = useState("");
-  const [files, setFiles] = useState<Attachment[]>([]);
-  const [last, setLast] = useState<Directive | null>(null);
-  if (d && d !== last) { setLast(d); setResult(d.result ?? ""); setFiles(d.files ?? []); }
-  if (!d) return null;
-  const save = () => {
-    if (!result.trim()) return toast.error("Nhập kết quả thực hiện");
-    run(completeDirective, d.id, user!.id, result.trim(), files);
-    toast.success(d.needsReview ? "Đã báo hoàn thành – chờ người giao review" : "Đã báo cáo hoàn thành", { description: d.title });
-    onClose();
-  };
-  return (
-    <Dialog open onOpenChange={(o) => !o && onClose()}>
-      <DialogContent className="max-w-xl">
-        <DialogHeader><DialogTitle>Báo hoàn thành</DialogTitle><DialogDescription>{d.code} · {d.title}{d.needsReview ? " · việc cần review: sau khi báo hoàn thành, người giao sẽ review kết quả" : ""}</DialogDescription></DialogHeader>
-        <DialogBody className="space-y-3">
-          <FormField label="Kết quả thực hiện" required><Textarea rows={4} autoFocus value={result} onChange={(e) => setResult(e.target.value)} placeholder="Đã làm gì, kết quả ra sao…" /></FormField>
-          <FormField label="Đính kèm (biên bản, hình ảnh…)"><FileUploader value={files} onChange={setFiles} /></FormField>
-        </DialogBody>
-        <DialogFooter><Button variant="outline" onClick={onClose}>Hủy</Button><Button onClick={save}><CheckCircle2 /> {d.needsReview ? "Báo hoàn thành, gửi review" : "Hoàn thành"}</Button></DialogFooter>
-      </DialogContent>
-    </Dialog>
-  );
-}
-
 // ---------------------------------------------------------------- chi tiết công việc (2 cột, kiểu Base Wework)
-function TaskDetail({ id, onClose, onComplete }: { id: ID | null; onClose: () => void; onComplete: (d: Directive) => void }) {
+function TaskDetail({ id, onClose }: { id: ID | null; onClose: () => void }) {
   const { db, run } = useDb();
   const { user } = useAuth();
   const [text, setText] = useState("");
@@ -225,6 +197,14 @@ function TaskDetail({ id, onClose, onComplete }: { id: ID | null; onClose: () =>
   const st = d ? dirState(d) : "dang_thuc_hien";
   const isAssignee = !!d && (d.assigneeId === user?.id || !!user?.isDemoAccount);
   const isAssigner = !!d && (d.assignedBy === user?.id || !!user?.isDemoAccount);
+  const canTick = !!d && d.status === "dang_thuc_hien" && isAssignee;
+  const tick = () => {
+    if (!d) return;
+    if (editRes) return toast.error("Bấm Lưu kết quả công việc trước khi đánh dấu hoàn thành");
+    if (!d.result?.trim()) return toast.error("Điền kết quả công việc và bấm Lưu trước khi đánh dấu hoàn thành");
+    run(completeDirective, d.id, user!.id, d.result, d.files ?? []);
+    toast.success(d.needsReview ? "Đã chuyển sang Chờ review – đã báo người giao" : "Công việc đã hoàn thành", { description: d.title });
+  };
   const send = () => { if (!d || !text.trim()) return; run(addDirectiveComment, d.id, user!.id, text.trim()); setText(""); };
   const meta = "grid grid-cols-[150px_1fr] items-center gap-2 py-1.5 text-[13.5px]";
   const lbl = "flex items-center gap-2.5 text-slate-500";
@@ -248,13 +228,21 @@ function TaskDetail({ id, onClose, onComplete }: { id: ID | null; onClose: () =>
                   <div className={meta}><span className={lbl}><Clock className="h-4 w-4" />Thời gian hoàn thành</span><span className="text-slate-700">{d.completedAt ? <>{fmtDate(d.completedAt)}{st === "hoan_thanh_muon" && <span className="text-amber-600"> (muộn {lateDone(d)} ngày)</span>}{d.reviewedAt && <span className="text-slate-400"> · review đạt {fmtDate(d.reviewedAt)}</span>}</> : "—"}</span></div>
                 </div>
                 <div className="mt-4 flex flex-wrap items-stretch overflow-hidden rounded-lg border">
+                  {canTick ? (
+                    <Tip content={d.needsReview ? "Đánh dấu hoàn thành → chuyển sang Chờ review" : "Đánh dấu hoàn thành"}>
+                      <button onClick={tick} className={cn("group flex min-w-[200px] items-center gap-2.5 px-4 py-3 text-[15px] font-semibold text-white", doneColor)}>
+                        <span className="flex h-5 w-5 items-center justify-center rounded-full border-2 border-white/90 group-hover:bg-white/25"><Check className="h-3.5 w-3.5 opacity-0 group-hover:opacity-100" strokeWidth={3} /></span>{DIR_STATE[st].label}
+                      </button>
+                    </Tip>
+                  ) : (
                   <div className={cn("flex min-w-[200px] items-center gap-2.5 px-4 py-3 text-[15px] font-semibold text-white", doneColor)}>
                     {st === "hoan_thanh" || st === "hoan_thanh_muon" ? <CheckCircle2 className="h-5 w-5" /> : st === "cho_review" ? <Eye className="h-5 w-5" /> : <Clock className="h-5 w-5" />}{DIR_STATE[st].label}
                   </div>
+                  )}
                   <div className="flex flex-1 items-center gap-3 bg-white px-4 py-2">
                     <UserCell userId={d.assigneeId} sub="" />
                     <div className="ml-auto flex flex-wrap gap-2">
-                      {d.status === "dang_thuc_hien" && isAssignee && <Button size="sm" onClick={() => onComplete(d)}><CheckCircle2 /> Báo hoàn thành</Button>}
+                      {canTick && <span className="text-[12.5px] text-slate-500">{d.result?.trim() ? "Bấm ô tròn để hoàn thành" : "Điền kết quả → Lưu → bấm ô tròn để hoàn thành"}</span>}
                       {d.status === "cho_review" && isAssigner && !redo && <>
                         <Button size="sm" variant="success" onClick={() => { run(reviewDirective, d.id, user!.id, true); toast.success("Review đạt – công việc hoàn thành"); }}><ThumbsUp /> Đạt</Button>
                         <Button size="sm" variant="outline" className="text-rose-600" onClick={() => setRedo(true)}><RotateCcw /> Yêu cầu làm lại</Button>
@@ -286,7 +274,7 @@ function TaskDetail({ id, onClose, onComplete }: { id: ID | null; onClose: () =>
                   <div className="mt-3 space-y-2">
                     <Textarea rows={4} autoFocus value={res} onChange={(e) => setRes(e.target.value)} placeholder="Kết quả thực hiện đến thời điểm hiện tại…" />
                     <FileUploader value={resFiles} onChange={setResFiles} />
-                    <div className="flex justify-end gap-2"><Button size="sm" variant="outline" onClick={() => setEditRes(false)}>Hủy</Button><Button size="sm" onClick={() => { run(updateDirectiveResult, d.id, user!.id, res.trim(), resFiles); setEditRes(false); toast.success("Đã cập nhật kết quả công việc"); }}>Lưu kết quả</Button></div>
+                    <div className="flex justify-end gap-2"><Button size="sm" variant="outline" onClick={() => setEditRes(false)}>Hủy</Button><Button size="sm" onClick={() => { run(updateDirectiveResult, d.id, user!.id, res.trim(), resFiles); setEditRes(false); toast.success("Đã lưu kết quả công việc", { description: d.status === "dang_thuc_hien" ? "Bấm ô tròn trạng thái để hoàn thành" : undefined }); }}>Lưu</Button></div>
                   </div>
                 ) : (
                   <>
@@ -357,7 +345,6 @@ export function DirectiveWorkspace({ projectId, openId, onOpenId }: { projectId?
   const [proj, setProj] = useState("");
   const [assignee, setAssignee] = useState("");
   const [creating, setCreating] = useState(false);
-  const [done, setDone] = useState<Directive | null>(null);
   const [localOpen, setLocalOpen] = useState<ID | null>(null);
   const sel = onOpenId ? openId ?? null : localOpen;
   const setSel = onOpenId ?? setLocalOpen;
@@ -382,8 +369,7 @@ export function DirectiveWorkspace({ projectId, openId, onOpenId }: { projectId?
   return (
     <Card className="overflow-hidden">
       <CreateTaskDialog open={creating} onClose={() => setCreating(false)} projectId={projectId} />
-      <CompleteDialog d={done} onClose={() => setDone(null)} />
-      <TaskDetail id={sel} onClose={() => setSel(null)} onComplete={(d) => setDone(d)} />
+      <TaskDetail id={sel} onClose={() => setSel(null)} />
 
       {/* phạm vi */}
       <div className="flex flex-wrap items-center gap-2 border-b px-4">

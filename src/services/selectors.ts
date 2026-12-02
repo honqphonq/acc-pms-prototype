@@ -3,6 +3,7 @@
  * nên Dashboard, trang dự án, báo cáo luôn nhất quán với nhau.
  */
 import type {
+  Notification,
   EquipmentShift,
   AcceptanceRecord,
   Database,
@@ -637,3 +638,23 @@ export function valueRows(db: Database, projectId: ID, month: string) {
     return { task: t, qtyPeriod, qtyCum, valuePeriod: qtyPeriod * t.unitPrice, valueCum: qtyCum * t.unitPrice, contractValue: taskValue(t), acceptedValue: acc * t.unitPrice, over: qtyCum > t.contractQty + 1e-6 };
   });
 }
+
+// ---------------------------------------------------------------- thông báo theo từng tài khoản
+const NOTI_ROLES: Partial<Record<Notification["type"], string[]>> = {
+  material: ["bp_vat_tu"],
+  equipment: ["phong_thiet_bi"],
+  acceptance: ["phong_ktkt", "ke_toan"],
+  payment: ["ke_toan"],
+};
+/** Người nhận thông báo: danh sách chỉ định, hoặc CHT + thành viên dự án + bộ phận phụ trách theo loại; việc không thuộc dự án → Ban lãnh đạo */
+export function notificationRecipients(db: Database, n: Notification): string[] {
+  if (n.to) return n.to;
+  const p = n.projectId ? db.projects.find((x) => x.id === n.projectId) : null;
+  const ids = new Set<string>(p ? [p.commanderId, ...p.memberIds] : []);
+  const roles = [...(NOTI_ROLES[n.type] ?? []), ...(!p || n.type === "approval" ? ["lanh_dao"] : [])];
+  if (n.type === "approval" && n.title.includes("vật tư")) roles.push("bp_vat_tu");
+  db.users.filter((u) => roles.includes(u.role)).forEach((u) => ids.add(u.id));
+  return [...ids];
+}
+export const notificationsFor = (db: Database, userId: string) => db.notifications.filter((n) => notificationRecipients(db, n).includes(userId));
+export const isNotificationRead = (n: Notification, userId: string) => (n.readBy ? n.readBy.includes(userId) : n.read);

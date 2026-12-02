@@ -29,7 +29,7 @@ import type {
 import { DEMO_TODAY, nowStamp } from "@/utils/date";
 import { genId, nextCode } from "@/utils/id";
 import type { ImportRow } from "./planExcel";
-import { requestValue, shiftMeter } from "./selectors";
+import { notificationRecipients, requestValue, shiftMeter } from "./selectors";
 
 type Key = keyof Database;
 function setCol<K extends Key>(db: Database, key: K, value: Database[K]): Database {
@@ -49,11 +49,17 @@ function remove<K extends Key>(db: Database, key: K, pred: (x: Database[K][numbe
 }
 const ev = (byId: ID, action: string, note?: string): WorkflowEvent => ({ at: nowStamp(), byId, action, note });
 
-export function pushNotification(db: Database, n: Omit<Notification, "id" | "createdAt" | "read">): Database {
-  return insert(db, "notifications", { ...n, id: genId("nt"), createdAt: nowStamp(), read: false }, true);
+/** `to`: người nhận (bỏ qua người thực hiện `from`); không truyền thì tính theo dự án / loại thông báo */
+export function pushNotification(db: Database, n: Omit<Notification, "id" | "createdAt" | "read" | "readBy" | "to"> & { to?: ID[]; from?: ID }): Database {
+  const { from, to, ...rest } = n;
+  const item: Notification = { ...rest, id: genId("nt"), createdAt: nowStamp(), read: false, readBy: [] };
+  const recipients = [...new Set(to ?? notificationRecipients(db, item))].filter((x) => x && x !== from);
+  return insert(db, "notifications", { ...item, to: recipients }, true);
 }
-export const markNotificationRead = (db: Database, id: ID) => patch(db, "notifications", id, { read: true });
-export const markAllNotificationsRead = (db: Database) => setCol(db, "notifications", db.notifications.map((n) => ({ ...n, read: true })));
+/** Đánh dấu đã đọc cho riêng 1 người (thông báo mẫu cũ đã đọc chung thì giữ nguyên) */
+const withRead = (n: Notification, userId: ID): Notification => (!n.readBy && n.read) || n.readBy?.includes(userId) ? n : { ...n, readBy: [...(n.readBy ?? []), userId] };
+export const markNotificationRead = (db: Database, id: ID, userId: ID) => setCol(db, "notifications", db.notifications.map((n) => (n.id === id ? withRead(n, userId) : n)));
+export const markAllNotificationsRead = (db: Database, userId: ID) => setCol(db, "notifications", db.notifications.map((n) => (notificationRecipients(db, n).includes(userId) ? withRead(n, userId) : n)));
 
 // ======================= DỰ ÁN =======================
 export type ProjectInput = Omit<Project, "id" | "memberIds" | "approvalStatus" | "settlementStatus"> & { memberIds?: ID[] };
@@ -154,7 +160,7 @@ export function createTask(db: Database, input: TaskInput): Database {
   };
   db = insert(db, "constructionPlans", task);
   const assignee = db.users.find((u) => u.id === input.assigneeId);
-  return pushNotification(db, { type: "task", severity: "info", title: "Giao việc mới", message: `${task.code} ${task.name} được giao cho ${assignee?.name ?? ""}.`, projectId: input.projectId, link: `/construction/plan/${input.projectId}/task/${task.id}` });
+  return pushNotification(db, { type: "task", severity: "info", title: "Giao việc mới", message: `${task.code} ${task.name} được giao cho ${assignee?.name ?? ""}.`, projectId: input.projectId, link: `/construction/plan/${input.projectId}/task/${task.id}`, to: [input.assigneeId] });
 }
 export const updateTask = (db: Database, id: ID, changes: Partial<PlanTask>) => patch(db, "constructionPlans", id, changes);
 export function deleteTask(db: Database, id: ID): Database {
@@ -636,7 +642,7 @@ export function createDirective(db: Database, input: DirectiveInput, byId: ID): 
   const who = uName(db, input.assigneeId);
   const at = nowAt();
   const next = insert(db, "directives", { ...input, id, code, assignedBy: byId, createdAt: DEMO_TODAY, updatedAt: at, status: "dang_thuc_hien", comments: [], files: [], activity: [{ id: genId("ac"), at, userId: byId, text: `giao công việc **${input.title}** cho **${who}**${input.needsReview ? " (cần review)" : ""}` }] }, true);
-  return pushNotification(next, { type: "task", severity: "info", title: `Công việc mới: ${input.title}`, message: `${code} · giao cho ${who} · hạn ${dueVi(input.dueDate)}`, projectId: input.projectId, link: `/directives?id=${id}` });
+  return pushNotification(next, { type: "task", severity: "info", title: `Công việc mới: ${input.title}`, message: `${code} · giao cho ${who} · hạn ${dueVi(input.dueDate)}`, projectId: input.projectId, link: `/directives?id=${id}`, to: [input.assigneeId, ...(input.followerIds ?? [])], from: byId });
 }
 export function addDirectiveComment(db: Database, id: ID, userId: ID, text: string): Database {
   const d = db.directives.find((x) => x.id === id);
@@ -662,8 +668,8 @@ export function completeDirective(db: Database, id: ID, userId: ID, result: stri
   const review = !!d.needsReview;
   let next = logDirective(db, id, userId, review ? "báo hoàn thành công việc, chờ review" : "đánh dấu hoàn thành công việc", { status: review ? "cho_review" : "hoan_thanh", completedAt: DEMO_TODAY, result, files });
   next = pushNotification(next, review
-    ? { type: "task", severity: "warning", title: `Chờ review: ${d.title}`, message: `${d.code} · ${uName(db, d.assigneeId)} đã báo hoàn thành – cần ${uName(db, d.assignedBy)} review`, projectId: d.projectId, link: `/directives?id=${id}` }
-    : { type: "task", severity: "success", title: `Đã hoàn thành: ${d.title}`, message: `${d.code} · ${uName(db, d.assigneeId)} đã báo cáo hoàn thành`, projectId: d.projectId, link: `/directives?id=${id}` });
+    ? { type: "task", severity: "warning", title: `Chờ review: ${d.title}`, message: `${d.code} · ${uName(db, d.assigneeId)} đã báo hoàn thành – cần ${uName(db, d.assignedBy)} review`, projectId: d.projectId, link: `/directives?id=${id}`, to: [d.assignedBy], from: userId }
+    : { type: "task", severity: "success", title: `Đã hoàn thành: ${d.title}`, message: `${d.code} · ${uName(db, d.assigneeId)} đã báo cáo hoàn thành`, projectId: d.projectId, link: `/directives?id=${id}`, to: [d.assignedBy, ...d.followerIds], from: userId });
   return next;
 }
 /** Người giao review: Đạt → Hoàn thành (xét đúng hạn theo ngày báo hoàn thành); Không đạt → làm lại */
@@ -672,11 +678,11 @@ export function reviewDirective(db: Database, id: ID, userId: ID, ok: boolean, r
   if (!d) return db;
   if (ok) {
     const next = logDirective(db, id, userId, "review **Đạt** – công việc hoàn thành", { status: "hoan_thanh", reviewedAt: DEMO_TODAY });
-    return pushNotification(next, { type: "task", severity: "success", title: `Review đạt: ${d.title}`, message: `${d.code} · ${uName(db, userId)} đã duyệt kết quả`, projectId: d.projectId, link: `/directives?id=${id}` });
+    return pushNotification(next, { type: "task", severity: "success", title: `Review đạt: ${d.title}`, message: `${d.code} · ${uName(db, userId)} đã duyệt kết quả`, projectId: d.projectId, link: `/directives?id=${id}`, to: [d.assigneeId, ...d.followerIds], from: userId });
   }
   let next = logDirective(db, id, userId, `yêu cầu làm lại: ${reason}`, { status: "dang_thuc_hien", completedAt: undefined, reviewedAt: undefined });
   next = addDirectiveComment(next, id, userId, `Yêu cầu làm lại: ${reason}`);
-  return pushNotification(next, { type: "task", severity: "warning", title: `Yêu cầu làm lại: ${d.title}`, message: `${d.code} · ${reason}`, projectId: d.projectId, link: `/directives?id=${id}` });
+  return pushNotification(next, { type: "task", severity: "warning", title: `Yêu cầu làm lại: ${d.title}`, message: `${d.code} · ${reason}`, projectId: d.projectId, link: `/directives?id=${id}`, to: [d.assigneeId], from: userId });
 }
 
 /** Đơn giá công việc lấy từ dự toán: Σ thành tiền các dòng dự toán gắn với việc ÷ khối lượng kế hoạch */

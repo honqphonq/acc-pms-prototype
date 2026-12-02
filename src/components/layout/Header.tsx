@@ -14,6 +14,7 @@ import { DATA_UPDATED_AT } from "@/utils/date";
 import { ROLE_LABELS } from "@/utils/constants";
 import { fmtDateTime } from "@/utils/format";
 import { markAllNotificationsRead, markNotificationRead } from "@/services/actions";
+import { isNotificationRead, notificationsFor } from "@/services/selectors";
 import { cn } from "@/utils/cn";
 
 function useBreadcrumb() {
@@ -50,7 +51,8 @@ export function Header({ onOpenMobile }: { onOpenMobile: () => void }) {
   const confirm = useConfirm();
   const [q, setQ] = useState("");
   const [searchOpen, setSearchOpen] = useState(false);
-  const unread = db.notifications.filter((n) => !n.read).length;
+  const myNoti = user ? notificationsFor(db, user.id) : [];
+  const unread = myNoti.filter((n) => !isNotificationRead(n, user!.id)).length;
 
   const results = useMemo(() => {
     const s = q.trim().toLowerCase();
@@ -121,20 +123,21 @@ export function Header({ onOpenMobile }: { onOpenMobile: () => void }) {
           <PopoverContent className="w-[380px] p-0">
             <div className="flex items-center justify-between border-b px-4 py-3">
               <div className="text-sm font-semibold">Thông báo</div>
-              <button className="flex items-center gap-1 text-xs text-primary hover:underline" onClick={() => run(markAllNotificationsRead)}>
+              <button className="flex items-center gap-1 text-xs text-primary hover:underline" onClick={() => run(markAllNotificationsRead, user!.id)}>
                 <CheckCheck className="h-3.5 w-3.5" /> Đánh dấu đã đọc
               </button>
             </div>
             <div className="max-h-[420px] overflow-y-auto">
-              {db.notifications.slice(0, 15).map((n) => (
+              {!myNoti.length && <div className="px-4 py-8 text-center text-xs text-slate-400">Chưa có thông báo</div>}
+              {myNoti.slice(0, 15).map((n) => (
                 <button
                   key={n.id}
-                  onClick={() => { run(markNotificationRead, n.id); navigate(n.link); }}
-                  className={cn("flex w-full gap-3 border-b border-slate-50 px-4 py-3 text-left hover:bg-slate-50", !n.read && "bg-rose-50/40")}
+                  onClick={() => { run(markNotificationRead, n.id, user!.id); navigate(n.link); }}
+                  className={cn("flex w-full gap-3 border-b border-slate-50 px-4 py-3 text-left hover:bg-slate-50", !isNotificationRead(n, user!.id) && "bg-rose-50/40")}
                 >
                   <span className={cn("mt-1.5 h-2 w-2 shrink-0 rounded-full", { danger: "bg-rose-500", warning: "bg-amber-500", success: "bg-green-500", info: "bg-blue-500" }[n.severity])} />
                   <div className="min-w-0">
-                    <div className={cn("text-[13px] text-slate-800", !n.read && "font-semibold")}>{n.title}</div>
+                    <div className={cn("text-[13px] text-slate-800", !isNotificationRead(n, user!.id) && "font-semibold")}>{n.title}</div>
                     <div className="mt-0.5 line-clamp-2 text-xs text-slate-500">{n.message}</div>
                     <div className="mt-1 text-[10.5px] text-slate-400">{fmtDateTime(n.createdAt)}</div>
                   </div>

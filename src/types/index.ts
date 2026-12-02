@@ -457,6 +457,10 @@ export interface Notification {
   link: string;
   createdAt: string;
   read: boolean;
+  /** Người nhận; không có thì tính theo dự án / loại thông báo (notificationRecipients) */
+  to?: ID[];
+  /** Những người đã đọc (trạng thái đọc riêng từng tài khoản) */
+  readBy?: ID[];
 }
 
 export interface Issue {
