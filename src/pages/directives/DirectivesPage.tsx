@@ -247,7 +247,6 @@ function TaskDetail({ id, onClose }: { id: ID | null; onClose: () => void }) {
                   <div className="flex flex-1 items-center gap-3 bg-white px-4 py-2">
                     <UserCell userId={d.assigneeId} sub="" />
                     <div className="ml-auto flex flex-wrap gap-2">
-                      {canTick && <span className="text-[12.5px] text-slate-500">{d.result?.trim() ? "Bấm ô tròn để hoàn thành" : "Điền kết quả → Lưu → bấm ô tròn để hoàn thành"}</span>}
                       {d.status === "cho_review" && isAssigner && !redo && <>
                         <Button size="sm" variant="success" onClick={() => { run(reviewDirective, d.id, user!.id, true); toast.success("Review đạt – công việc hoàn thành"); }}><ThumbsUp /> Đạt</Button>
                         <Button size="sm" variant="outline" className="text-rose-600" onClick={() => setRedo(true)}><RotateCcw /> Yêu cầu làm lại</Button>
