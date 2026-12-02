@@ -33,7 +33,6 @@ const VALIDITY: Record<Validity, { label: string; color: string }> = {
   het_han: { label: "Hết hạn", color: "bg-rose-600" },
 };
 const validity = (c: Contract): Validity => { const d = diffDays(DEMO_TODAY, c.endDate); return d < 0 ? "het_han" : d <= 30 ? "sap_het" : "con_han"; };
-const TABS = [{ k: "", l: "Tất cả" }, { k: "hop_dong", l: "Hợp đồng" }, { k: "phu_luc", l: "Phụ lục hợp đồng" }];
 
 /** Quản lý hợp đồng: hợp đồng và phụ lục hợp đồng của các dự án */
 export default function ContractsPage() {
@@ -42,7 +41,6 @@ export default function ContractsPage() {
   const navigate = useNavigate();
   const confirm = useConfirm();
   const loading = useSimulatedLoading();
-  const [tab, setTab] = useState("");
   const [projectId, setProjectId] = useState(() => new URLSearchParams(window.location.search).get("project") ?? "");
   const [quick, setQuick] = useState<"" | "sap_het">("");
   const [view, setView] = useState<string | null>(null);
@@ -53,8 +51,8 @@ export default function ContractsPage() {
   const children = (id: string) => db.contracts.filter((c) => c.parentId === id);
   const totalValue = (c: Contract) => (c.kind === "hop_dong" ? c.value + children(c.id).reduce((s, x) => s + x.value, 0) : c.value);
   const rows = useMemo(() => db.contracts
-    .filter((c) => (!tab || c.kind === tab) && (!projectId || c.projectId === projectId) && (!quick || (c.kind === "hop_dong" && validity(c) === "sap_het")))
-    .sort((a, b) => a.projectId.localeCompare(b.projectId) || (a.parentId ?? a.id).localeCompare(b.parentId ?? b.id) || Number(a.kind === "phu_luc") - Number(b.kind === "phu_luc") || a.signDate.localeCompare(b.signDate)), [db.contracts, tab, projectId, quick]);
+    .filter((c) => c.kind === "hop_dong" && (!projectId || c.projectId === projectId) && (!quick || (c.kind === "hop_dong" && validity(c) === "sap_het")))
+    .sort((a, b) => a.projectId.localeCompare(b.projectId) || (a.parentId ?? a.id).localeCompare(b.parentId ?? b.id) || Number(a.kind === "phu_luc") - Number(b.kind === "phu_luc") || a.signDate.localeCompare(b.signDate)), [db.contracts, projectId, quick]);
   const mains = db.contracts.filter((c) => c.kind === "hop_dong");
   const stats = { count: mains.length, pl: db.contracts.length - mains.length, value: db.contracts.reduce((s, c) => s + c.value, 0), soon: mains.filter((c) => validity(c) === "sap_het").length };
   const cur = db.contracts.find((c) => c.id === view);
@@ -79,17 +77,16 @@ export default function ContractsPage() {
   };
   const exportXlsx = async () => {
     const XLSX = await import("xlsx");
-    const ws = XLSX.utils.json_to_sheet(rows.map((c) => ({ "Số": c.code, "Loại": c.kind === "hop_dong" ? "Hợp đồng" : "Phụ lục", "Dự án": pName(c.projectId), "Nội dung": c.title, "Ngày ký": c.signDate, "Giá trị (đ)": totalValue(c), "Từ ngày": c.startDate, "Đến ngày": c.endDate })));
+    const ws = XLSX.utils.json_to_sheet(rows.map((c) => ({ "Số hợp đồng": c.code, "Số phụ lục": children(c.id).length, "Dự án": pName(c.projectId), "Nội dung": c.title, "Ngày ký": c.signDate, "Giá trị (đ)": totalValue(c), "Từ ngày": c.startDate, "Đến ngày": c.endDate })));
     const wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, ws, "Hop dong"); XLSX.writeFile(wb, "Quan-ly-hop-dong.xlsx");
     toast.success(`Đã xuất ${rows.length} dòng`);
   };
 
   const cols: Column<Contract>[] = [
-    { key: "code", header: "Số hợp đồng / phụ lục", sortValue: (c) => c.code, cell: (c) => <div><div className="whitespace-nowrap font-semibold">{c.code}</div><div className="text-[12px] text-slate-500">Ký {fmtDate(c.signDate)}</div></div> },
-    { key: "kind", header: "Loại", filterValue: (c) => (c.kind === "hop_dong" ? "Hợp đồng" : "Phụ lục"), cell: (c) => <span className={cn("whitespace-nowrap rounded px-2 py-0.5 text-[12px] font-medium", c.kind === "hop_dong" ? "bg-primary-soft text-primary" : "bg-slate-100 text-slate-700")}>{c.kind === "hop_dong" ? "Hợp đồng" : "Phụ lục"}</span> },
+    { key: "code", header: "Số hợp đồng", sortValue: (c) => c.code, cell: (c) => <div><div className="whitespace-nowrap font-semibold">{c.code}</div><div className="whitespace-nowrap text-[12px] text-slate-500">Ký {fmtDate(c.signDate)}{children(c.id).length ? <span className="ml-1.5 rounded bg-slate-100 px-1.5 py-px text-[11px] text-slate-600">{children(c.id).length} phụ lục</span> : null}</div></div> },
     { key: "proj", header: "Dự án", sortValue: (c) => pName(c.projectId), cell: (c) => <span className="whitespace-nowrap">{pName(c.projectId)}</span> },
     { key: "title", header: "Nội dung", cell: (c) => <div className="max-w-[340px] truncate" title={c.title}>{c.title}</div>, filter: "text", filterValue: (c) => c.title },
-    { key: "val", header: "Giá trị (tỷ)", align: "right", sortValue: totalValue, filter: false, cell: (c) => <span className={cn("font-semibold", c.kind === "phu_luc" && c.value > 0 && "text-success-fg")}>{c.kind === "phu_luc" && c.value > 0 ? "+" : ""}{fmtNumber(totalValue(c) / 1e9, 2)}</span> },
+    { key: "val", header: "Giá trị gồm phụ lục (tỷ)", align: "right", sortValue: totalValue, filter: false, cell: (c) => <span className={cn("font-semibold", c.kind === "phu_luc" && c.value > 0 && "text-success-fg")}>{c.kind === "phu_luc" && c.value > 0 ? "+" : ""}{fmtNumber(totalValue(c) / 1e9, 2)}</span> },
     { key: "time", header: "Thời gian thực hiện", sortValue: (c) => c.endDate, filterValue: (c) => c.endDate, cell: (c) => <span className="whitespace-nowrap">{fmtDate(c.startDate)} – {fmtDate(c.endDate)}</span> },
     { key: "st", header: "Hiệu lực", sortValue: (c) => validity(c), filterValue: (c) => VALIDITY[validity(c)].label, cell: (c) => <span className="flex items-center gap-2 whitespace-nowrap"><span className={cn("h-3 w-1.5 rounded-sm", VALIDITY[validity(c)].color)} />{VALIDITY[validity(c)].label}</span> },
     { key: "f", header: "File", align: "center", filter: false, cell: (c) => (c.files.length ? <span className="inline-flex items-center gap-0.5 text-slate-600"><Paperclip className="h-3.5 w-3.5" />{c.files.length}</span> : <span className="text-slate-300">—</span>) },
@@ -97,8 +94,8 @@ export default function ContractsPage() {
 
   return (
     <div>
-      <div className="mb-1 flex flex-wrap items-start justify-between gap-3">
-        <h1 className="text-[26px] font-bold tracking-tight text-slate-900">Quản lý hợp đồng</h1>
+      <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
+        <div><h1 className="text-[26px] font-bold tracking-tight text-slate-900">Quản lý hợp đồng</h1><p className="mt-0.5 text-[13px] text-slate-500">Danh sách hợp đồng gốc. Phụ lục xem và tạo trong chi tiết từng hợp đồng.</p></div>
         <div className="flex items-center gap-2">
           {editable && <Button size="lg" onClick={() => setEdit(blank())}><Plus /> Thêm hợp đồng</Button>}
           <DropdownMenu>
@@ -110,13 +107,8 @@ export default function ContractsPage() {
           </DropdownMenu>
         </div>
       </div>
-      <div className="mb-4 flex gap-6 border-b">
-        {TABS.map((t) => (
-          <button key={t.k} onClick={() => setTab(t.k)} className={cn("-mb-px border-b-2 px-1 py-2.5 text-[13.5px] font-semibold uppercase tracking-wide", tab === t.k ? "border-primary text-primary" : "border-transparent text-slate-500 hover:text-slate-800")}>{t.l}</button>
-        ))}
-      </div>
       <Card>
-        <DataTable columns={cols} rows={rows} rowKey={(c) => c.id} loading={loading} pageSize={30} onRowClick={(c) => setView(c.id)} resetKey={tab + projectId + quick}
+        <DataTable columns={cols} rows={rows} rowKey={(c) => c.id} loading={loading} pageSize={30} onRowClick={(c) => setView(c.id)} resetKey={projectId + quick}
           searchText={(c) => `${c.code} ${c.title} ${pName(c.projectId)}`} searchPlaceholder="Tìm số hợp đồng, nội dung, dự án..."
           toolbar={<>
             <FilterSelect value={projectId} onChange={setProjectId} allLabel="Tất cả dự án" options={activeProjects(db).map((p) => ({ value: p.id, label: p.shortName }))} />
@@ -131,9 +123,9 @@ export default function ContractsPage() {
           <SheetHeader><SheetTitle className="text-lg">Tổng quan</SheetTitle></SheetHeader>
           <SheetBody className="space-y-3 bg-slate-50">
             {[
-              { l: "Tổng số hợp đồng", v: `${stats.count} hợp đồng`, s: `${stats.pl} phụ lục`, on: () => { setTab("hop_dong"); setQuick(""); } },
-              { l: "Tổng giá trị hợp đồng", v: `${fmtNumber(stats.value / 1e9, 1)} tỷ đồng`, s: "Đã cộng dồn giá trị các phụ lục", on: () => { setTab(""); setQuick(""); } },
-              { l: "Hợp đồng sắp đến hạn", v: `${stats.soon} hợp đồng`, s: "Còn ≤ 30 ngày thực hiện", red: stats.soon > 0, on: () => { setTab(""); setQuick("sap_het"); } },
+              { l: "Tổng số hợp đồng", v: `${stats.count} hợp đồng`, s: `${stats.pl} phụ lục`, on: () => { setQuick(""); } },
+              { l: "Tổng giá trị hợp đồng", v: `${fmtNumber(stats.value / 1e9, 1)} tỷ đồng`, s: "Đã cộng dồn giá trị các phụ lục", on: () => { setQuick(""); } },
+              { l: "Hợp đồng sắp đến hạn", v: `${stats.soon} hợp đồng`, s: "Còn ≤ 30 ngày thực hiện", red: stats.soon > 0, on: () => { setQuick("sap_het"); } },
             ].map((x) => (
               <button key={x.l} onClick={() => { x.on(); setOverview(false); }} className="flex w-full items-center justify-between rounded-xl border border-primary/30 bg-white px-5 py-4 text-left hover:border-primary hover:shadow-sm">
                 <div><div className="text-[14px] text-slate-600">{x.l}</div><div className={cn("mt-1 text-[22px] font-bold", x.red ? "text-rose-600" : "text-slate-900")}>{x.v}</div><div className="text-xs text-slate-500">{x.s}</div></div>
@@ -159,7 +151,7 @@ export default function ContractsPage() {
                 const family = [root, ...children(root.id).sort((x, y) => x.signDate.localeCompare(y.signDate))];
                 return (
                   <section>
-                    <div className="mb-2 flex items-center justify-between"><h4 className="text-[12px] font-semibold uppercase tracking-wide text-slate-600">Hợp đồng & phụ lục liên quan ({family.length})</h4>{editable && <Button size="xs" variant="soft" onClick={() => { setEdit({ ...blank(), kind: "phu_luc", projectId: root.projectId, parentId: root.id, endDate: root.endDate }); setView(null); }}><Plus /> Thêm phụ lục</Button>}</div>
+                    <div className="mb-2 flex items-center justify-between"><h4 className="text-[12px] font-semibold uppercase tracking-wide text-slate-600">Hợp đồng & phụ lục liên quan ({family.length})</h4>{editable && <Button size="xs" variant="soft" onClick={() => { setEdit({ ...blank(), kind: "phu_luc", projectId: root.projectId, parentId: root.id, endDate: root.endDate }); setView(null); }}><Plus /> Tạo phụ lục</Button>}</div>
                     <div className="divide-y rounded-lg border">
                       {family.map((a) => (
                         <button key={a.id} onClick={() => setView(a.id)} className={cn("flex w-full items-start gap-3 px-3 py-2.5 text-left text-[13px] hover:bg-slate-50", a.id === cur.id && "bg-primary-soft/60")}>
@@ -181,7 +173,7 @@ export default function ContractsPage() {
             </SheetBody>
             <SheetFooter>
               <Button variant="outline" className="mr-auto" onClick={() => navigate(`/projects/${cur.projectId}`)}>Mở dự án</Button>
-              {editable && <><Button variant="outline" className="text-rose-600" onClick={() => del(cur)}><Trash2 /> Xóa</Button><Button onClick={() => { setEdit({ ...cur }); setView(null); }}><Pencil /> Cập nhật</Button></>}
+              {editable && <><Button variant="outline" className="text-rose-600" onClick={() => del(cur)}><Trash2 /> Xóa</Button><Button variant="outline" onClick={() => { setEdit({ ...cur }); setView(null); }}><Pencil /> Cập nhật</Button>{cur.kind === "hop_dong" && <Button onClick={() => { setEdit({ ...blank(), kind: "phu_luc", projectId: cur.projectId, parentId: cur.id, endDate: cur.endDate }); setView(null); }}><Plus /> Tạo phụ lục</Button>}</>}
             </SheetFooter>
           </>}
         </SheetContent>
@@ -193,15 +185,10 @@ export default function ContractsPage() {
           <DialogHeader><DialogTitle>{edit?.id ? "Cập nhật" : "Thêm"} {edit?.kind === "phu_luc" ? "phụ lục hợp đồng" : "hợp đồng"}</DialogTitle></DialogHeader>
           {edit && (
             <DialogBody className="grid max-h-[70vh] gap-3 overflow-y-auto sm:grid-cols-2">
-              <FormField label="Dự án" required className="sm:col-span-2"><Select value={edit.projectId} onChange={(e) => setEdit({ ...edit, projectId: e.target.value, parentId: null })} options={activeProjects(db).map((p) => ({ value: p.id, label: `${p.code} – ${p.name}` }))} /></FormField>
-              <FormField label="Hợp đồng / Phụ lục" required>
-                <div className="flex rounded-md border p-0.5">
-                  {(["hop_dong", "phu_luc"] as const).map((k) => <button key={k} type="button" onClick={() => setEdit({ ...edit, kind: k, parentId: k === "hop_dong" ? null : edit.parentId })} className={cn("flex-1 rounded px-3 py-1.5 text-[13px] font-medium", edit.kind === k ? "bg-primary text-white" : "text-slate-600 hover:bg-slate-50")}>{k === "hop_dong" ? "Hợp đồng" : "Phụ lục hợp đồng"}</button>)}
-                </div>
-              </FormField>
+              <FormField label="Dự án" required className="sm:col-span-2"><Select disabled={edit.kind === "phu_luc"} value={edit.projectId} onChange={(e) => setEdit({ ...edit, projectId: e.target.value, parentId: null })} options={activeProjects(db).map((p) => ({ value: p.id, label: `${p.code} – ${p.name}` }))} /></FormField>
               {edit.kind === "phu_luc" ? (
-                <FormField label="Thuộc hợp đồng" required><Select value={edit.parentId ?? ""} placeholder="— Chọn hợp đồng —" onChange={(e) => setEdit({ ...edit, parentId: e.target.value || null })} options={db.contracts.filter((c) => c.projectId === edit.projectId && c.kind === "hop_dong").map((c) => ({ value: c.id, label: `${c.code} – ${c.title}` }))} /></FormField>
-              ) : <div />}
+                <FormField label="Thuộc hợp đồng" required className="sm:col-span-2"><Select disabled value={edit.parentId ?? ""} placeholder="— Chọn hợp đồng —" onChange={(e) => setEdit({ ...edit, parentId: e.target.value || null })} options={db.contracts.filter((c) => c.projectId === edit.projectId && c.kind === "hop_dong").map((c) => ({ value: c.id, label: `${c.code} – ${c.title}` }))} /></FormField>
+              ) : null}
               <FormField label={edit.kind === "phu_luc" ? "Số phụ lục" : "Số hợp đồng"} required><Input value={edit.code} onChange={(e) => setEdit({ ...edit, code: e.target.value })} /></FormField>
               <FormField label="Ngày ký"><Input type="date" value={edit.signDate} onChange={(e) => setEdit({ ...edit, signDate: e.target.value })} /></FormField>
               <FormField label="Nội dung" required className="sm:col-span-2"><Input value={edit.title} onChange={(e) => setEdit({ ...edit, title: e.target.value })} placeholder={edit.kind === "phu_luc" ? "VD: Bổ sung khối lượng BTXM M350 sân đỗ zone A2" : "VD: Hợp đồng thi công kết cấu khu bay"} /></FormField>
