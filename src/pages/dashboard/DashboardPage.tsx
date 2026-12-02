@@ -139,7 +139,6 @@ export default function DashboardPage() {
               </button>
             ); })}
           </div>
-          <p className="mt-3 border-t pt-2 text-[11px] leading-snug text-slate-400">Chưa qua 1/3 thời gian thi công: đúng tiến độ. Sau đó: % hoàn thành ≥ % kế hoạch đến hôm nay là đúng tiến độ, thấp hơn là chậm tiến độ.</p>
         </ChartCard>
 
         <ProjectMap stats={stats} className="xl:col-span-8" />
