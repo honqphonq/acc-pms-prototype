@@ -17,7 +17,7 @@ import { StatusBadge } from "@/components/common/StatusBadge";
 import { useConfirm } from "@/components/common/ConfirmProvider";
 import { DispatchDialog, EquipmentFormDialog, EQUIPMENT_GROUPS } from "./EquipmentDialogs";
 import { deleteEquipment } from "@/services/actions";
-import { equipmentWork, utilizationOf } from "@/services/selectors";
+import { equipmentWork, fuelUnit, isVehicle, shiftCounted, utilizationOf } from "@/services/selectors";
 import { fileUrl } from "@/components/common/Attachments";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { EQUIPMENT_KIND, activeProjects, isUnit } from "@/utils/labels";
@@ -60,6 +60,18 @@ export default function EquipmentListPage() {
     { key: "own", header: "Nguồn gốc", sortValue: (e) => e.ownership, filterValue: (e) => (e.ownership === "so_huu" ? "Sở hữu" : "Thuê ngoài"), cell: (e) => <Badge tone={e.ownership === "so_huu" ? "info" : "purple"}>{e.ownership === "so_huu" ? "Sở hữu" : "Thuê ngoài"}</Badge> },
     { key: "proj", header: "Dự án", sortValue: (e) => db.projects.find((p) => p.id === e.currentProjectId)?.shortName ?? "zzz", filterValue: (e) => db.projects.find((p) => p.id === e.currentProjectId)?.shortName ?? "Chưa phân bổ", cell: (e) => { const p = db.projects.find((x) => x.id === e.currentProjectId); return p ? <Tip content={p.name}><span className="block max-w-[150px] truncate">{p.shortName}</span></Tip> : <span className="text-slate-400">Chưa phân bổ</span>; } },
     { key: "hours", header: "Giờ máy tại dự án", align: "right", sortValue: (e) => equipmentWork(db, e.id, e.currentProjectId).hours, cell: (e) => { if (!e.currentProjectId) return <span className="text-slate-300">—</span>; const w = equipmentWork(db, e.id, e.currentProjectId); return <Tip content={`Từ khi về công trình: ${fmtNumber(w.hours, 0)} giờ · hiệu suất ${fmtPct(utilizationOf(w), 0)} · nhiên liệu ${fmtNumber(w.fuel, 0)} lít`}><span>{fmtNumber(w.hours, 0)}</span></Tip>; } },
+    { key: "fuel", header: "Nhiên liệu / Định mức", align: "right", sortValue: (e) => (e.currentProjectId ? equipmentWork(db, e.id, e.currentProjectId).fuel : -1), cell: (e) => {
+      if (!e.currentProjectId) return <span className="text-slate-300">—</span>;
+      const w = equipmentWork(db, e.id, e.currentProjectId);
+      // tiêu hao thực tế quy đổi cùng đơn vị định mức: máy = lít/giờ; xe = lít/100 km (từ nhật trình đã duyệt có km)
+      let rate: number | null = null;
+      if (!isVehicle(e)) rate = w.hours ? w.fuel / w.hours : null;
+      else { const ss = db.equipmentShifts.filter((s) => s.equipmentId === e.id && s.projectId === e.currentProjectId && shiftCounted(s) && (s.km ?? 0) > 0); const km = ss.reduce((x, s) => x + (s.km ?? 0), 0); rate = km ? (ss.reduce((x, s) => x + s.fuelLiters, 0) / km) * 100 : null; }
+      const over = rate != null && rate > e.fuelNorm * 1.08;
+      return <Tip content={`Nhiên liệu từ khi về công trình: ${fmtNumber(w.fuel, 0)} lít · định mức ${e.fuelNorm} ${fuelUnit(e)}${rate != null ? ` · thực tế ${fmtNumber(rate, 1)} ${fuelUnit(e)}` : ""}`}>
+        <div className="whitespace-nowrap"><div className="text-[13px] text-slate-800">{fmtNumber(w.fuel, 0)} lít</div><div className={cn("text-[11.5px]", over ? "font-semibold text-rose-600" : "text-slate-400")}>{rate != null ? `${fmtNumber(rate, 1)} / ` : "ĐM "}{e.fuelNorm} {fuelUnit(e)}</div></div>
+      </Tip>;
+    } },
     { key: "user", header: "Người sử dụng", sortValue: (e) => opName(e)?.name ?? "zzz", filterValue: (e) => opName(e)?.name ?? "", cell: (e) => { const o = opName(e); return o ? <div className="whitespace-nowrap"><div className="text-[13px] text-slate-800">{o.name}</div><div className="text-[11.5px] text-slate-400">{o.phone}</div></div> : <span className="text-slate-300">—</span>; } },
     { key: "price", header: "Giá mua / Đơn giá thuê", align: "right", sortValue: (e) => e.purchasePrice ?? e.rentalRate ?? 0, cell: (e) => (e.ownership === "so_huu" ? (e.purchasePrice ? <span className="whitespace-nowrap">{fmtNumber(e.purchasePrice / 1e9, 2)} tỷ</span> : <span className="text-slate-300">—</span>) : e.rentalRate ? <span className="whitespace-nowrap text-purple-700">{fmtNumber(e.rentalRate / 1e6, 1)} tr/ca</span> : <span className="text-slate-300">—</span>) },
     { key: "st", header: "Trạng thái", sortValue: (e) => e.status, cell: (e) => <StatusBadge map={EQUIPMENT_STATUS} value={e.status} /> },
