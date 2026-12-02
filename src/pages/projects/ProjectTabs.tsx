@@ -10,6 +10,7 @@ import { EmptyState } from "@/components/common/EmptyState";
 import { DEMO_TODAY, diffDays } from "@/utils/date";
 import { fmtDate, fmtNumber, fmtVnd } from "@/utils/format";
 import { STAFF_TYPE } from "@/utils/labels";
+import { IN_KIND, ProjectBalance } from "./InContractsPanel";
 import { cn } from "@/utils/cn";
 import type { SiteStaff } from "@/types";
 
@@ -20,7 +21,10 @@ export function ContractsTab({ projectId }: { projectId: string }) {
   const project = db.projects.find((p) => p.id === projectId)!;
   const list = db.contracts.filter((c) => c.projectId === projectId).sort((a, b) => (a.parentId ?? a.id).localeCompare(b.parentId ?? b.id) || Number(a.kind === "phu_luc") - Number(b.kind === "phu_luc") || a.signDate.localeCompare(b.signDate));
   const go = () => navigate(`/projects/contracts?project=${projectId}`);
+  const ins = db.inContracts.filter((c) => c.projectId === projectId || (!c.projectId && db.debts.some((d) => d.contractId === c.id && d.projectId === projectId)));
+  const sName = (id: string) => db.suppliers.find((s) => s.id === id)?.name ?? "";
   return (
+    <div className="space-y-4">
     <Card>
       <CardHeader><CardTitle>Hợp đồng & phụ lục ({list.length})</CardTitle><div className="flex items-center gap-3"><span className="text-[13px] text-slate-600">Giá trị hợp đồng (đã cộng phụ lục): <b className="text-slate-900">{fmtVnd(project.contractValue)} đ</b></span><Button size="sm" variant="outline" onClick={go}>Quản lý hợp đồng <ChevronRight /></Button></div></CardHeader>
       {list.length === 0 ? <EmptyState title="Dự án chưa có hợp đồng" action={<Button onClick={go}><Plus /> Thêm hợp đồng</Button>} /> : (
@@ -41,6 +45,27 @@ export function ContractsTab({ projectId }: { projectId: string }) {
         </Table>
       )}
     </Card>
+      <Card>
+        <CardHeader><CardTitle>Hợp đồng đầu vào ({ins.length})</CardTitle><Button size="sm" variant="outline" onClick={() => navigate(`/projects/contracts?tab=dau-vao&project=${projectId}`)}>Quản lý hợp đồng đầu vào <ChevronRight /></Button></CardHeader>
+        <div className="px-4 pb-4"><ProjectBalance projectId={projectId} compact /></div>
+        {ins.length > 0 && (
+          <Table>
+            <TableHeader><TableRow><TableHead>Số hợp đồng</TableHead><TableHead>Loại</TableHead><TableHead>Nhà cung cấp / Thầu phụ</TableHead><TableHead>Nội dung</TableHead><TableHead className="text-right">Giá trị (đ)</TableHead></TableRow></TableHeader>
+            <TableBody>
+              {ins.map((c) => (
+                <TableRow key={c.id} className="cursor-pointer" onClick={() => navigate(`/projects/contracts?tab=dau-vao&project=${projectId}`)}>
+                  <TableCell><div className="font-semibold">{c.code}</div><div className="text-[12px] text-slate-500">{c.signNo}</div></TableCell>
+                  <TableCell><Badge tone={IN_KIND[c.kind].tone} className="whitespace-nowrap">{IN_KIND[c.kind].label}</Badge>{!c.projectId && <Badge tone="neutral" className="ml-1">HĐ nguyên tắc</Badge>}</TableCell>
+                  <TableCell className="max-w-[220px]"><div className="truncate">{sName(c.supplierId)}</div></TableCell>
+                  <TableCell className="max-w-[300px]"><div className="truncate">{c.title}</div></TableCell>
+                  <TableCell className="tabular whitespace-nowrap text-right font-semibold">{fmtVnd(c.projectId ? c.value : db.debts.filter((d) => d.contractId === c.id && d.projectId === projectId).reduce((x, d) => x + d.contractValue, 0))}</TableCell>
+                </TableRow>
+              ))}
+            </TableBody>
+          </Table>
+        )}
+      </Card>
+    </div>
   );
 }
 

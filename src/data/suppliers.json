@@ -274,5 +274,41 @@
     "email": "lienhe15@thauphu15.vn",
     "bankAccount": "742428765391 – MB Bank",
     "active": false
+  },
+  {
+    "id": "s16",
+    "code": "NCC011",
+    "name": "Công ty TNHH Cho thuê máy xây dựng Đông Á",
+    "taxCode": "0109887766",
+    "address": "Gia Lâm, Hà Nội",
+    "contact": "Lê Văn Thuận",
+    "phone": "0243876612",
+    "materialGroups": [
+      "Cho thuê máy thi công"
+    ],
+    "rating": 4.5,
+    "debt": 0,
+    "type": "ncc",
+    "email": "lienhe@donga-rental.vn",
+    "bankAccount": "190366778899 – Techcombank",
+    "active": true
+  },
+  {
+    "id": "s17",
+    "code": "TP006",
+    "name": "Tổ hợp nhân công Hùng Cường",
+    "taxCode": "2301122334",
+    "address": "Thuận Thành, Bắc Ninh",
+    "contact": "Trần Văn Cường",
+    "phone": "0912556781",
+    "materialGroups": [
+      "Nhân công khoán"
+    ],
+    "rating": 4.3,
+    "debt": 0,
+    "type": "thau_phu",
+    "email": "hungcuong.nc@gmail.com",
+    "bankAccount": "108877665544 – VietinBank",
+    "active": true
   }
 ]

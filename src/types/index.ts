@@ -95,6 +95,25 @@ export interface Contract {
   note: string;
 }
 
+/** Loại hợp đồng đầu vào */
+export type InContractKind = "vat_tu" | "thau_phu" | "nhan_cong" | "thue_may";
+/** Hợp đồng đầu vào: TCT ký với nhà cung cấp / thầu phụ / tổ nhân công / đơn vị cho thuê máy */
+export interface InContract {
+  id: ID;
+  code: string; // mã quản lý: ĐV-{dự án}-{loại}-{STT}, HĐ nguyên tắc: ĐV-TCT-{loại}-{STT}
+  signNo: string; // số hợp đồng đã ký
+  kind: InContractKind;
+  projectId: ID | null; // null = hợp đồng nguyên tắc cấp Tổng công ty, dùng chung nhiều dự án
+  supplierId: ID;
+  title: string;
+  signDate: string;
+  value: number;
+  startDate: string;
+  endDate: string;
+  files: Attachment[];
+  note: string;
+}
+
 export interface ConstructionItem {
   id: ID;
   projectId: ID;
@@ -809,6 +828,7 @@ export interface Debt {
   projectId: ID;
   supplierId: ID;
   contractNo: string;
+  contractId?: ID; // hợp đồng đầu vào (với HĐ nguyên tắc: phần giao cho dự án này)
   contractValue: number; // giá trị HĐ
   doneValue: number; // giá trị thực hiện: thầu phụ đã làm / hàng NCC đã cung cấp
   paidValue: number; // đã thanh toán
@@ -857,6 +877,7 @@ export interface Database {
   incidents: Incident[];
   stocktakes: Stocktake[];
   contracts: Contract[];
+  inContracts: InContract[];
   loginHistory: LoginEntry[];
   directives: Directive[];
   costDocs: CostDoc[];

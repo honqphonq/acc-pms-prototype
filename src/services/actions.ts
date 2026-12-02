@@ -14,6 +14,7 @@ import type {
   EquipmentAssignment,
   EquipmentShift,
   ID,
+  InContract,
   Issue,
   Material,
   MaterialRequest,
@@ -708,4 +709,12 @@ export function saveEstimate(db: Database, est: Database["estimates"][number]): 
     return { ...t, estimateLineIds: ids, unitPrice: p ?? 0 };
   });
   return setCol(db, "constructionPlans", tasks);
+}
+
+// ======================= HỢP ĐỒNG ĐẦU VÀO =======================
+export const saveInContract = (db: Database, c: InContract) => saveRow(db, "inContracts", c);
+/** Xóa hợp đồng đầu vào: bỏ liên kết ở các dòng công nợ (công nợ vẫn giữ để đối chiếu) */
+export function deleteInContract(db: Database, id: ID): Database {
+  db = remove(db, "inContracts", (c) => c.id === id);
+  return setCol(db, "debts", db.debts.map((d) => (d.contractId === id ? { ...d, contractId: undefined } : d)));
 }

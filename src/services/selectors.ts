@@ -658,3 +658,19 @@ export function notificationRecipients(db: Database, n: Notification): string[] 
 }
 export const notificationsFor = (db: Database, userId: string) => db.notifications.filter((n) => notificationRecipients(db, n).includes(userId));
 export const isNotificationRead = (n: Notification, userId: string) => (n.readBy ? n.readBy.includes(userId) : n.read);
+
+// ---------------------------------------------------------------- hợp đồng đầu vào
+/** Thực hiện / thanh toán của 1 hợp đồng đầu vào, lấy từ công nợ gắn với hợp đồng (HĐ nguyên tắc: cộng các dự án) */
+export function inContractProgress(db: Database, contractId: string, projectId?: string) {
+  const ds = db.debts.filter((d) => d.contractId === contractId && (!projectId || d.projectId === projectId));
+  return { allocated: ds.reduce((x, d) => x + d.contractValue, 0), done: ds.reduce((x, d) => x + d.doneValue, 0), paid: ds.reduce((x, d) => x + d.paidValue, 0), debts: ds };
+}
+/** Giá trị đầu vào đã ký của 1 dự án = HĐ của dự án + phần HĐ nguyên tắc đã giao cho dự án */
+export function projectInValue(db: Database, projectId: string) {
+  const own = db.inContracts.filter((c) => c.projectId === projectId);
+  const fw = db.inContracts.filter((c) => !c.projectId).map((c) => ({ c, v: inContractProgress(db, c.id, projectId).allocated })).filter((x) => x.v > 0);
+  const byKind: Record<string, number> = {};
+  own.forEach((c) => (byKind[c.kind] = (byKind[c.kind] ?? 0) + c.value));
+  fw.forEach((x) => (byKind[x.c.kind] = (byKind[x.c.kind] ?? 0) + x.v));
+  return { total: own.reduce((x, c) => x + c.value, 0) + fw.reduce((x, f) => x + f.v, 0), own, framework: fw, byKind };
+}

@@ -1,0 +1,1842 @@
+[
+  {
+    "id": "dv-001",
+    "code": "ĐV-GB-VT-001",
+    "signNo": "65/2026/HĐMB-P01",
+    "kind": "vat_tu",
+    "projectId": "p01",
+    "supplierId": "s01",
+    "title": "Hợp đồng mua bán vật tư – Bê tông – Sân bay Gia Bình",
+    "signDate": "2026-04-28",
+    "value": 15783000000.0,
+    "startDate": "2026-04-28",
+    "endDate": "2027-04-25",
+    "files": [
+      {
+        "id": "att-dv-001",
+        "name": "HD 65-2026-HĐMB-P01 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1076224,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-002",
+    "code": "ĐV-GB-VT-002",
+    "signNo": "47/2026/HĐMB-P01",
+    "kind": "vat_tu",
+    "projectId": "p01",
+    "supplierId": "s04",
+    "title": "Hợp đồng mua bán vật tư – Cát, đá – Sân bay Gia Bình",
+    "signDate": "2026-04-28",
+    "value": 16928000000.0,
+    "startDate": "2026-04-28",
+    "endDate": "2027-04-25",
+    "files": [
+      {
+        "id": "att-dv-002",
+        "name": "HD 47-2026-HĐMB-P01 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1555456,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-003",
+    "code": "ĐV-GB-VT-003",
+    "signNo": "71/2026/HĐMB-P01",
+    "kind": "vat_tu",
+    "projectId": "p01",
+    "supplierId": "s02",
+    "title": "Hợp đồng mua bán vật tư – Thép CB400-V, lưới thép hàn – Sân bay Gia Bình",
+    "signDate": "2026-05-06",
+    "value": 12450000000,
+    "startDate": "2026-05-06",
+    "endDate": "2027-04-25",
+    "files": [
+      {
+        "id": "att-dv-003",
+        "name": "HD 71-2026-HĐMB-P01 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1849344,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-004",
+    "code": "ĐV-GB-VT-004",
+    "signNo": "88/2026/HĐMB-P01",
+    "kind": "vat_tu",
+    "projectId": "p01",
+    "supplierId": "s09",
+    "title": "Hợp đồng mua bán vật tư – Bê tông nhựa C19, C12.5 khu bay – Sân bay Gia Bình",
+    "signDate": "2026-07-20",
+    "value": 21760000000,
+    "startDate": "2026-07-20",
+    "endDate": "2027-04-25",
+    "files": [
+      {
+        "id": "att-dv-004",
+        "name": "HD 88-2026-HĐMB-P01 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1197056,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-005",
+    "code": "ĐV-GB-TP-001",
+    "signNo": "12/2026/HĐTP-P01",
+    "kind": "thau_phu",
+    "projectId": "p01",
+    "supplierId": "s11",
+    "title": "Hợp đồng thầu phụ – Thi công móng CPĐD, nền đường lăn – Sân bay Gia Bình",
+    "signDate": "2026-05-15",
+    "value": 34280000000,
+    "startDate": "2026-05-15",
+    "endDate": "2027-04-25",
+    "files": [
+      {
+        "id": "att-dv-005",
+        "name": "HD 12-2026-HĐTP-P01 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2311168,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-006",
+    "code": "ĐV-GB-TP-002",
+    "signNo": "19/2026/HĐTP-P01",
+    "kind": "thau_phu",
+    "projectId": "p01",
+    "supplierId": "s12",
+    "title": "Hợp đồng thầu phụ – Hệ thống đèn tín hiệu, điện sân đỗ – Sân bay Gia Bình",
+    "signDate": "2026-08-02",
+    "value": 18900000000,
+    "startDate": "2026-08-02",
+    "endDate": "2027-04-25",
+    "files": [
+      {
+        "id": "att-dv-006",
+        "name": "HD 19-2026-HĐTP-P01 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2437120,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-007",
+    "code": "ĐV-GB-TP-003",
+    "signNo": "23/2026/HĐTP-P01",
+    "kind": "thau_phu",
+    "projectId": "p01",
+    "supplierId": "s14",
+    "title": "Hợp đồng thầu phụ – Sơn kẻ vạch tín hiệu đường CHC, đường lăn – Sân bay Gia Bình",
+    "signDate": "2026-10-10",
+    "value": 3150000000,
+    "startDate": "2026-10-10",
+    "endDate": "2027-04-25",
+    "files": [
+      {
+        "id": "att-dv-007",
+        "name": "HD 23-2026-HĐTP-P01 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 627712,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-008",
+    "code": "ĐV-GB-TP-004",
+    "signNo": "08/2026/HĐDV-P01",
+    "kind": "thau_phu",
+    "projectId": "p01",
+    "supplierId": "s15",
+    "title": "Hợp đồng thầu phụ – Thí nghiệm vật liệu, kiểm định chất lượng – Sân bay Gia Bình",
+    "signDate": "2026-05-02",
+    "value": 1420000000,
+    "startDate": "2026-05-02",
+    "endDate": "2027-04-25",
+    "files": [
+      {
+        "id": "att-dv-008",
+        "name": "HD 08-2026-HĐDV-P01 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2205696,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-009",
+    "code": "ĐV-GB-TM-001",
+    "signNo": "31/2026/HĐTM-P01",
+    "kind": "thue_may",
+    "projectId": "p01",
+    "supplierId": "s16",
+    "title": "Hợp đồng thuê máy thi công – Thuê 02 máy lu rung, 01 máy san – Sân bay Gia Bình",
+    "signDate": "2026-05-20",
+    "value": 6840000000,
+    "startDate": "2026-05-20",
+    "endDate": "2027-04-25",
+    "files": [
+      {
+        "id": "att-dv-009",
+        "name": "HD 31-2026-HĐTM-P01 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2304000,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-010",
+    "code": "ĐV-GB-NC-001",
+    "signNo": "05/2026/HĐNC-P01",
+    "kind": "nhan_cong",
+    "projectId": "p01",
+    "supplierId": "s17",
+    "title": "Hợp đồng khoán nhân công – Khoán nhân công BTXM mặt đường, chèn khe – Sân bay Gia Bình",
+    "signDate": "2026-05-25",
+    "value": 4980000000,
+    "startDate": "2026-05-25",
+    "endDate": "2027-04-25",
+    "files": [
+      {
+        "id": "att-dv-010",
+        "name": "HD 05-2026-HĐNC-P01 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 948224,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-011",
+    "code": "ĐV-TCT-VT-001",
+    "signNo": "02/2026/HĐNT-TCT",
+    "kind": "vat_tu",
+    "projectId": null,
+    "supplierId": "s03",
+    "title": "Hợp đồng nguyên tắc cung cấp xi măng PCB40 năm 2026 cho các công trình",
+    "signDate": "2026-01-05",
+    "value": 48000000000,
+    "startDate": "2026-01-05",
+    "endDate": "2026-12-31",
+    "files": [
+      {
+        "id": "att-dv-011",
+        "name": "HD 02-2026-HĐNT-TCT (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2077696,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-012",
+    "code": "ĐV-TCT-VT-002",
+    "signNo": "01/2026/HĐNT-TCT",
+    "kind": "vat_tu",
+    "projectId": null,
+    "supplierId": "s10",
+    "title": "Hợp đồng nguyên tắc cung cấp nhiên liệu (dầu DO) năm 2026",
+    "signDate": "2026-01-05",
+    "value": 36000000000,
+    "startDate": "2026-01-05",
+    "endDate": "2026-12-31",
+    "files": [
+      {
+        "id": "att-dv-012",
+        "name": "HD 01-2026-HĐNT-TCT (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1500160,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-013",
+    "code": "ĐV-DAD-TP-001",
+    "signNo": "90/2026/HĐTP-P02",
+    "kind": "thau_phu",
+    "projectId": "p02",
+    "supplierId": "s12",
+    "title": "Hợp đồng thầu phụ – Hệ thống đèn tín hiệu, điện sân bay – Sân đỗ máy bay Đà Nẵng",
+    "signDate": "2025-09-15",
+    "value": 39832000000.0,
+    "startDate": "2025-09-15",
+    "endDate": "2027-02-28",
+    "files": [
+      {
+        "id": "att-dv-013",
+        "name": "HD 90-2026-HĐTP-P02 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1327104,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-014",
+    "code": "ĐV-DAD-VT-001",
+    "signNo": "45/2026/HĐMB-P02",
+    "kind": "vat_tu",
+    "projectId": "p02",
+    "supplierId": "s05",
+    "title": "Hợp đồng mua bán vật tư – Ván khuôn, cốp pha, Phụ kiện – Sân đỗ máy bay Đà Nẵng",
+    "signDate": "2025-09-15",
+    "value": 12505000000.0,
+    "startDate": "2025-09-15",
+    "endDate": "2027-02-28",
+    "files": [
+      {
+        "id": "att-dv-014",
+        "name": "HD 45-2026-HĐMB-P02 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1197056,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-015",
+    "code": "ĐV-DAD-VT-002",
+    "signNo": "47/2026/HĐMB-P02",
+    "kind": "vat_tu",
+    "projectId": "p02",
+    "supplierId": "s07",
+    "title": "Hợp đồng mua bán vật tư – Điện, Ống, phụ kiện – Sân đỗ máy bay Đà Nẵng",
+    "signDate": "2025-09-15",
+    "value": 7170000000.0,
+    "startDate": "2025-09-15",
+    "endDate": "2027-02-28",
+    "files": [
+      {
+        "id": "att-dv-015",
+        "name": "HD 47-2026-HĐMB-P02 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 940032,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-016",
+    "code": "ĐV-CBI-TP-001",
+    "signNo": "36/2026/HĐTP-P03",
+    "kind": "thau_phu",
+    "projectId": "p03",
+    "supplierId": "s12",
+    "title": "Hợp đồng thầu phụ – Hệ thống đèn tín hiệu, điện sân bay – Cảng HKQT Cát Bi",
+    "signDate": "2025-07-01",
+    "value": 6761000000.0,
+    "startDate": "2025-07-01",
+    "endDate": "2027-09-30",
+    "files": [
+      {
+        "id": "att-dv-016",
+        "name": "HD 36-2026-HĐTP-P03 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1064960,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-017",
+    "code": "ĐV-CBI-TP-002",
+    "signNo": "10/2026/HĐTP-P03",
+    "kind": "thau_phu",
+    "projectId": "p03",
+    "supplierId": "s15",
+    "title": "Hợp đồng thầu phụ – Thí nghiệm vật liệu, kiểm định – Cảng HKQT Cát Bi",
+    "signDate": "2025-07-01",
+    "value": 37964000000.0,
+    "startDate": "2025-07-01",
+    "endDate": "2027-09-30",
+    "files": [
+      {
+        "id": "att-dv-017",
+        "name": "HD 10-2026-HĐTP-P03 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2214912,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-018",
+    "code": "ĐV-CBI-VT-001",
+    "signNo": "30/2026/HĐMB-P03",
+    "kind": "vat_tu",
+    "projectId": "p03",
+    "supplierId": "s05",
+    "title": "Hợp đồng mua bán vật tư – Ván khuôn, cốp pha, Phụ kiện – Cảng HKQT Cát Bi",
+    "signDate": "2025-07-01",
+    "value": 15089000000.0,
+    "startDate": "2025-07-01",
+    "endDate": "2027-09-30",
+    "files": [
+      {
+        "id": "att-dv-018",
+        "name": "HD 30-2026-HĐMB-P03 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1319936,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-019",
+    "code": "ĐV-VDO-VT-001",
+    "signNo": "57/2026/HĐMB-P04",
+    "kind": "vat_tu",
+    "projectId": "p04",
+    "supplierId": "s03",
+    "title": "Hợp đồng mua bán vật tư – Xi măng, Gạch, vữa, Cát, đá – Cảng HK Quảng Ninh",
+    "signDate": "2025-11-01",
+    "value": 8604000000.0,
+    "startDate": "2025-11-01",
+    "endDate": "2027-05-31",
+    "files": [
+      {
+        "id": "att-dv-019",
+        "name": "HD 57-2026-HĐMB-P04 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 828416,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-020",
+    "code": "ĐV-VDO-VT-002",
+    "signNo": "10/2026/HĐMB-P04",
+    "kind": "vat_tu",
+    "projectId": "p04",
+    "supplierId": "s04",
+    "title": "Hợp đồng mua bán vật tư – Cát, đá – Cảng HK Quảng Ninh",
+    "signDate": "2025-11-01",
+    "value": 13950000000.0,
+    "startDate": "2025-11-01",
+    "endDate": "2027-05-31",
+    "files": [
+      {
+        "id": "att-dv-020",
+        "name": "HD 10-2026-HĐMB-P04 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 807936,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-021",
+    "code": "ĐV-VDO-VT-003",
+    "signNo": "28/2026/HĐMB-P04",
+    "kind": "vat_tu",
+    "projectId": "p04",
+    "supplierId": "s07",
+    "title": "Hợp đồng mua bán vật tư – Điện, Ống, phụ kiện – Cảng HK Quảng Ninh",
+    "signDate": "2025-11-01",
+    "value": 5692000000.0,
+    "startDate": "2025-11-01",
+    "endDate": "2027-05-31",
+    "files": [
+      {
+        "id": "att-dv-021",
+        "name": "HD 28-2026-HĐMB-P04 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1411072,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-022",
+    "code": "ĐV-VDO-TP-001",
+    "signNo": "62/2026/HĐTP-P04",
+    "kind": "thau_phu",
+    "projectId": "p04",
+    "supplierId": "s11",
+    "title": "Hợp đồng thầu phụ – Thi công móng CPĐD, nền đường – Cảng HK Quảng Ninh",
+    "signDate": "2025-11-01",
+    "value": 3630000000.0,
+    "startDate": "2025-11-01",
+    "endDate": "2027-05-31",
+    "files": [
+      {
+        "id": "att-dv-022",
+        "name": "HD 62-2026-HĐTP-P04 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 817152,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-023",
+    "code": "ĐV-VCA-TP-001",
+    "signNo": "88/2026/HĐTP-P05",
+    "kind": "thau_phu",
+    "projectId": "p05",
+    "supplierId": "s15",
+    "title": "Hợp đồng thầu phụ – Thí nghiệm vật liệu, kiểm định – Sân bay Cần Thơ",
+    "signDate": "2026-03-01",
+    "value": 38402000000.0,
+    "startDate": "2026-03-01",
+    "endDate": "2028-03-31",
+    "files": [
+      {
+        "id": "att-dv-023",
+        "name": "HD 88-2026-HĐTP-P05 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1367040,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-024",
+    "code": "ĐV-VCA-TP-002",
+    "signNo": "52/2026/HĐTP-P05",
+    "kind": "thau_phu",
+    "projectId": "p05",
+    "supplierId": "s13",
+    "title": "Hợp đồng thầu phụ – Cọc khoan nhồi, xử lý nền – Sân bay Cần Thơ",
+    "signDate": "2026-03-01",
+    "value": 23956000000.0,
+    "startDate": "2026-03-01",
+    "endDate": "2028-03-31",
+    "files": [
+      {
+        "id": "att-dv-024",
+        "name": "HD 52-2026-HĐTP-P05 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2391040,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-025",
+    "code": "ĐV-QK2-VT-001",
+    "signNo": "34/2026/HĐMB-P06",
+    "kind": "vat_tu",
+    "projectId": "p06",
+    "supplierId": "s06",
+    "title": "Hợp đồng mua bán vật tư – Nhựa đường, Sơn, Vật liệu chèn khe – Kho kỹ thuật QK2",
+    "signDate": "2025-08-01",
+    "value": 10430000000.0,
+    "startDate": "2025-08-01",
+    "endDate": "2027-03-31",
+    "files": [
+      {
+        "id": "att-dv-025",
+        "name": "HD 34-2026-HĐMB-P06 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1335296,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-026",
+    "code": "ĐV-QK2-TP-001",
+    "signNo": "68/2026/HĐTP-P06",
+    "kind": "thau_phu",
+    "projectId": "p06",
+    "supplierId": "s12",
+    "title": "Hợp đồng thầu phụ – Hệ thống đèn tín hiệu, điện sân bay – Kho kỹ thuật QK2",
+    "signDate": "2025-08-01",
+    "value": 19707000000.0,
+    "startDate": "2025-08-01",
+    "endDate": "2027-03-31",
+    "files": [
+      {
+        "id": "att-dv-026",
+        "name": "HD 68-2026-HĐTP-P06 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1880064,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-027",
+    "code": "ĐV-QK2-VT-002",
+    "signNo": "82/2026/HĐMB-P06",
+    "kind": "vat_tu",
+    "projectId": "p06",
+    "supplierId": "s03",
+    "title": "Hợp đồng mua bán vật tư – Xi măng, Gạch, vữa, Cát, đá – Kho kỹ thuật QK2",
+    "signDate": "2025-08-01",
+    "value": 3354000000.0,
+    "startDate": "2025-08-01",
+    "endDate": "2027-03-31",
+    "files": [
+      {
+        "id": "att-dv-027",
+        "name": "HD 82-2026-HĐMB-P06 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1168384,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-028",
+    "code": "ĐV-QK2-TP-002",
+    "signNo": "98/2026/HĐTP-P06",
+    "kind": "thau_phu",
+    "projectId": "p06",
+    "supplierId": "s15",
+    "title": "Hợp đồng thầu phụ – Thí nghiệm vật liệu, kiểm định – Kho kỹ thuật QK2",
+    "signDate": "2025-08-01",
+    "value": 23618000000.0,
+    "startDate": "2025-08-01",
+    "endDate": "2027-03-31",
+    "files": [
+      {
+        "id": "att-dv-028",
+        "name": "HD 98-2026-HĐTP-P06 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2306048,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-029",
+    "code": "ĐV-K18-TP-001",
+    "signNo": "95/2026/HĐTP-P07",
+    "kind": "thau_phu",
+    "projectId": "p07",
+    "supplierId": "s15",
+    "title": "Hợp đồng thầu phụ – Thí nghiệm vật liệu, kiểm định – TT huấn luyện K18",
+    "signDate": "2025-12-01",
+    "value": 34855000000.0,
+    "startDate": "2025-12-01",
+    "endDate": "2027-06-30",
+    "files": [
+      {
+        "id": "att-dv-029",
+        "name": "HD 95-2026-HĐTP-P07 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 704512,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-030",
+    "code": "ĐV-K18-VT-001",
+    "signNo": "19/2026/HĐMB-P07",
+    "kind": "vat_tu",
+    "projectId": "p07",
+    "supplierId": "s08",
+    "title": "Hợp đồng mua bán vật tư – Cọc – TT huấn luyện K18",
+    "signDate": "2025-12-01",
+    "value": 2418000000.0,
+    "startDate": "2025-12-01",
+    "endDate": "2027-06-30",
+    "files": [
+      {
+        "id": "att-dv-030",
+        "name": "HD 19-2026-HĐMB-P07 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2144256,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-031",
+    "code": "ĐV-CAST-TP-001",
+    "signNo": "19/2026/HĐTP-P08",
+    "kind": "thau_phu",
+    "projectId": "p08",
+    "supplierId": "s12",
+    "title": "Hợp đồng thầu phụ – Hệ thống đèn tín hiệu, điện sân bay – Trụ sở CA Sóc Trăng",
+    "signDate": "2025-03-01",
+    "value": 37793000000.0,
+    "startDate": "2025-03-01",
+    "endDate": "2026-12-31",
+    "files": [
+      {
+        "id": "att-dv-031",
+        "name": "HD 19-2026-HĐTP-P08 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1576960,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-032",
+    "code": "ĐV-CAST-VT-001",
+    "signNo": "21/2026/HĐMB-P08",
+    "kind": "vat_tu",
+    "projectId": "p08",
+    "supplierId": "s01",
+    "title": "Hợp đồng mua bán vật tư – Bê tông – Trụ sở CA Sóc Trăng",
+    "signDate": "2025-03-01",
+    "value": 1879000000.0,
+    "startDate": "2025-03-01",
+    "endDate": "2026-12-31",
+    "files": [
+      {
+        "id": "att-dv-032",
+        "name": "HD 21-2026-HĐMB-P08 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1738752,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-033",
+    "code": "ĐV-BCHVP-VT-001",
+    "signNo": "66/2026/HĐMB-P09",
+    "kind": "vat_tu",
+    "projectId": "p09",
+    "supplierId": "s10",
+    "title": "Hợp đồng mua bán vật tư – Nhiên liệu – BCH QS Vĩnh Phúc",
+    "signDate": "2025-10-01",
+    "value": 2768000000.0,
+    "startDate": "2025-10-01",
+    "endDate": "2027-04-30",
+    "files": [
+      {
+        "id": "att-dv-033",
+        "name": "HD 66-2026-HĐMB-P09 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 875520,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-034",
+    "code": "ĐV-BCHVP-TP-001",
+    "signNo": "82/2026/HĐTP-P09",
+    "kind": "thau_phu",
+    "projectId": "p09",
+    "supplierId": "s11",
+    "title": "Hợp đồng thầu phụ – Thi công móng CPĐD, nền đường – BCH QS Vĩnh Phúc",
+    "signDate": "2025-10-01",
+    "value": 26906000000.0,
+    "startDate": "2025-10-01",
+    "endDate": "2027-04-30",
+    "files": [
+      {
+        "id": "att-dv-034",
+        "name": "HD 82-2026-HĐTP-P09 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1408000,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-035",
+    "code": "ĐV-KEP-VT-001",
+    "signNo": "94/2026/HĐMB-P12",
+    "kind": "vat_tu",
+    "projectId": "p12",
+    "supplierId": "s06",
+    "title": "Hợp đồng mua bán vật tư – Nhựa đường, Sơn, Vật liệu chèn khe – Sân bay Kép",
+    "signDate": "2025-12-01",
+    "value": 7930000000.0,
+    "startDate": "2025-12-01",
+    "endDate": "2027-08-31",
+    "files": [
+      {
+        "id": "att-dv-035",
+        "name": "HD 94-2026-HĐMB-P12 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 779264,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-036",
+    "code": "ĐV-KEP-VT-002",
+    "signNo": "92/2026/HĐMB-P12",
+    "kind": "vat_tu",
+    "projectId": "p12",
+    "supplierId": "s04",
+    "title": "Hợp đồng mua bán vật tư – Cát, đá – Sân bay Kép",
+    "signDate": "2025-12-01",
+    "value": 15711000000.0,
+    "startDate": "2025-12-01",
+    "endDate": "2027-08-31",
+    "files": [
+      {
+        "id": "att-dv-036",
+        "name": "HD 92-2026-HĐMB-P12 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1771520,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-037",
+    "code": "ĐV-KEP-VT-003",
+    "signNo": "99/2026/HĐMB-P12",
+    "kind": "vat_tu",
+    "projectId": "p12",
+    "supplierId": "s09",
+    "title": "Hợp đồng mua bán vật tư – Bê tông nhựa – Sân bay Kép",
+    "signDate": "2025-12-01",
+    "value": 9629000000.0,
+    "startDate": "2025-12-01",
+    "endDate": "2027-08-31",
+    "files": [
+      {
+        "id": "att-dv-037",
+        "name": "HD 99-2026-HĐMB-P12 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1228800,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-038",
+    "code": "ĐV-KEP-TP-001",
+    "signNo": "48/2026/HĐTP-P12",
+    "kind": "thau_phu",
+    "projectId": "p12",
+    "supplierId": "s15",
+    "title": "Hợp đồng thầu phụ – Thí nghiệm vật liệu, kiểm định – Sân bay Kép",
+    "signDate": "2025-12-01",
+    "value": 32794000000.0,
+    "startDate": "2025-12-01",
+    "endDate": "2027-08-31",
+    "files": [
+      {
+        "id": "att-dv-038",
+        "name": "HD 48-2026-HĐTP-P12 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2353152,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-039",
+    "code": "ĐV-HL921-VT-001",
+    "signNo": "76/2026/HĐMB-P13",
+    "kind": "vat_tu",
+    "projectId": "p13",
+    "supplierId": "s05",
+    "title": "Hợp đồng mua bán vật tư – Ván khuôn, cốp pha, Phụ kiện – Doanh trại E921",
+    "signDate": "2026-01-15",
+    "value": 10942000000.0,
+    "startDate": "2026-01-15",
+    "endDate": "2027-07-31",
+    "files": [
+      {
+        "id": "att-dv-039",
+        "name": "HD 76-2026-HĐMB-P13 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1932288,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-040",
+    "code": "ĐV-HL921-VT-002",
+    "signNo": "45/2026/HĐMB-P13",
+    "kind": "vat_tu",
+    "projectId": "p13",
+    "supplierId": "s02",
+    "title": "Hợp đồng mua bán vật tư – Thép – Doanh trại E921",
+    "signDate": "2026-01-15",
+    "value": 4390000000.0,
+    "startDate": "2026-01-15",
+    "endDate": "2027-07-31",
+    "files": [
+      {
+        "id": "att-dv-040",
+        "name": "HD 45-2026-HĐMB-P13 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1910784,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-041",
+    "code": "ĐV-HL921-VT-003",
+    "signNo": "60/2026/HĐMB-P13",
+    "kind": "vat_tu",
+    "projectId": "p13",
+    "supplierId": "s01",
+    "title": "Hợp đồng mua bán vật tư – Bê tông – Doanh trại E921",
+    "signDate": "2026-01-15",
+    "value": 1533000000.0,
+    "startDate": "2026-01-15",
+    "endDate": "2027-07-31",
+    "files": [
+      {
+        "id": "att-dv-041",
+        "name": "HD 60-2026-HĐMB-P13 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2420736,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-042",
+    "code": "ĐV-HL921-VT-004",
+    "signNo": "58/2026/HĐMB-P13",
+    "kind": "vat_tu",
+    "projectId": "p13",
+    "supplierId": "s03",
+    "title": "Hợp đồng mua bán vật tư – Xi măng, Gạch, vữa, Cát, đá – Doanh trại E921",
+    "signDate": "2026-01-15",
+    "value": 4205000000.0,
+    "startDate": "2026-01-15",
+    "endDate": "2027-07-31",
+    "files": [
+      {
+        "id": "att-dv-042",
+        "name": "HD 58-2026-HĐMB-P13 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1372160,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-043",
+    "code": "ĐV-LD918-VT-001",
+    "signNo": "87/2026/HĐMB-P14",
+    "kind": "vat_tu",
+    "projectId": "p14",
+    "supplierId": "s03",
+    "title": "Hợp đồng mua bán vật tư – Xi măng, Gạch, vữa, Cát, đá – Kho kỹ thuật Lữ đoàn 918",
+    "signDate": "2026-03-01",
+    "value": 9435000000.0,
+    "startDate": "2026-03-01",
+    "endDate": "2027-06-30",
+    "files": [
+      {
+        "id": "att-dv-043",
+        "name": "HD 87-2026-HĐMB-P14 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1824768,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-044",
+    "code": "ĐV-LD918-TP-001",
+    "signNo": "87/2026/HĐTP-P14",
+    "kind": "thau_phu",
+    "projectId": "p14",
+    "supplierId": "s11",
+    "title": "Hợp đồng thầu phụ – Thi công móng CPĐD, nền đường – Kho kỹ thuật Lữ đoàn 918",
+    "signDate": "2026-03-01",
+    "value": 17167000000.0,
+    "startDate": "2026-03-01",
+    "endDate": "2027-06-30",
+    "files": [
+      {
+        "id": "att-dv-044",
+        "name": "HD 87-2026-HĐTP-P14 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1016832,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-045",
+    "code": "ĐV-LD918-VT-002",
+    "signNo": "10/2026/HĐMB-P14",
+    "kind": "vat_tu",
+    "projectId": "p14",
+    "supplierId": "s08",
+    "title": "Hợp đồng mua bán vật tư – Cọc – Kho kỹ thuật Lữ đoàn 918",
+    "signDate": "2026-03-01",
+    "value": 9232000000.0,
+    "startDate": "2026-03-01",
+    "endDate": "2027-06-30",
+    "files": [
+      {
+        "id": "att-dv-045",
+        "name": "HD 10-2026-HĐMB-P14 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2091008,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-046",
+    "code": "ĐV-CR-VT-001",
+    "signNo": "30/2026/HĐMB-P15",
+    "kind": "vat_tu",
+    "projectId": "p15",
+    "supplierId": "s07",
+    "title": "Hợp đồng mua bán vật tư – Điện, Ống, phụ kiện – Sân đỗ trực thăng Cam Ranh",
+    "signDate": "2025-10-15",
+    "value": 6730000000.0,
+    "startDate": "2025-10-15",
+    "endDate": "2027-03-31",
+    "files": [
+      {
+        "id": "att-dv-046",
+        "name": "HD 30-2026-HĐMB-P15 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 759808,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-047",
+    "code": "ĐV-CR-TP-001",
+    "signNo": "94/2026/HĐTP-P15",
+    "kind": "thau_phu",
+    "projectId": "p15",
+    "supplierId": "s13",
+    "title": "Hợp đồng thầu phụ – Cọc khoan nhồi, xử lý nền – Sân đỗ trực thăng Cam Ranh",
+    "signDate": "2025-10-15",
+    "value": 4898000000.0,
+    "startDate": "2025-10-15",
+    "endDate": "2027-03-31",
+    "files": [
+      {
+        "id": "att-dv-047",
+        "name": "HD 94-2026-HĐTP-P15 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 709632,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-048",
+    "code": "ĐV-CR-TP-002",
+    "signNo": "53/2026/HĐTP-P15",
+    "kind": "thau_phu",
+    "projectId": "p15",
+    "supplierId": "s14",
+    "title": "Hợp đồng thầu phụ – Sơn kẻ vạch tín hiệu – Sân đỗ trực thăng Cam Ranh",
+    "signDate": "2025-10-15",
+    "value": 17121000000.0,
+    "startDate": "2025-10-15",
+    "endDate": "2027-03-31",
+    "files": [
+      {
+        "id": "att-dv-048",
+        "name": "HD 53-2026-HĐTP-P15 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2000896,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-049",
+    "code": "ĐV-SQKQ-TP-001",
+    "signNo": "36/2026/HĐTP-P16",
+    "kind": "thau_phu",
+    "projectId": "p16",
+    "supplierId": "s14",
+    "title": "Hợp đồng thầu phụ – Sơn kẻ vạch tín hiệu – KTX Trường SQ Không quân",
+    "signDate": "2026-02-01",
+    "value": 31905000000.0,
+    "startDate": "2026-02-01",
+    "endDate": "2027-09-30",
+    "files": [
+      {
+        "id": "att-dv-049",
+        "name": "HD 36-2026-HĐTP-P16 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1091584,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-050",
+    "code": "ĐV-SQKQ-TP-002",
+    "signNo": "65/2026/HĐTP-P16",
+    "kind": "thau_phu",
+    "projectId": "p16",
+    "supplierId": "s13",
+    "title": "Hợp đồng thầu phụ – Cọc khoan nhồi, xử lý nền – KTX Trường SQ Không quân",
+    "signDate": "2026-02-01",
+    "value": 7231000000.0,
+    "startDate": "2026-02-01",
+    "endDate": "2027-09-30",
+    "files": [
+      {
+        "id": "att-dv-050",
+        "name": "HD 65-2026-HĐTP-P16 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2235392,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-051",
+    "code": "ĐV-SQKQ-VT-001",
+    "signNo": "48/2026/HĐMB-P16",
+    "kind": "vat_tu",
+    "projectId": "p16",
+    "supplierId": "s04",
+    "title": "Hợp đồng mua bán vật tư – Cát, đá – KTX Trường SQ Không quân",
+    "signDate": "2026-02-01",
+    "value": 15806000000.0,
+    "startDate": "2026-02-01",
+    "endDate": "2027-09-30",
+    "files": [
+      {
+        "id": "att-dv-051",
+        "name": "HD 48-2026-HĐMB-P16 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1220608,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-052",
+    "code": "ĐV-SQKQ-VT-002",
+    "signNo": "76/2026/HĐMB-P16",
+    "kind": "vat_tu",
+    "projectId": "p16",
+    "supplierId": "s08",
+    "title": "Hợp đồng mua bán vật tư – Cọc – KTX Trường SQ Không quân",
+    "signDate": "2026-02-01",
+    "value": 8538000000.0,
+    "startDate": "2026-02-01",
+    "endDate": "2027-09-30",
+    "files": [
+      {
+        "id": "att-dv-052",
+        "name": "HD 76-2026-HĐMB-P16 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 781312,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-053",
+    "code": "ĐV-HUI-TP-001",
+    "signNo": "77/2026/HĐTP-P17",
+    "kind": "thau_phu",
+    "projectId": "p17",
+    "supplierId": "s15",
+    "title": "Hợp đồng thầu phụ – Thí nghiệm vật liệu, kiểm định – Sân đỗ Cảng HKQT Phú Bài",
+    "signDate": "2025-08-01",
+    "value": 11308000000.0,
+    "startDate": "2025-08-01",
+    "endDate": "2027-04-30",
+    "files": [
+      {
+        "id": "att-dv-053",
+        "name": "HD 77-2026-HĐTP-P17 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2407424,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-054",
+    "code": "ĐV-HUI-VT-001",
+    "signNo": "46/2026/HĐMB-P17",
+    "kind": "vat_tu",
+    "projectId": "p17",
+    "supplierId": "s10",
+    "title": "Hợp đồng mua bán vật tư – Nhiên liệu – Sân đỗ Cảng HKQT Phú Bài",
+    "signDate": "2025-08-01",
+    "value": 14693000000.0,
+    "startDate": "2025-08-01",
+    "endDate": "2027-04-30",
+    "files": [
+      {
+        "id": "att-dv-054",
+        "name": "HD 46-2026-HĐMB-P17 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1101824,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-055",
+    "code": "ĐV-UIH-VT-001",
+    "signNo": "64/2026/HĐMB-P18",
+    "kind": "vat_tu",
+    "projectId": "p18",
+    "supplierId": "s04",
+    "title": "Hợp đồng mua bán vật tư – Cát, đá – Đường CHC số 2 Phù Cát",
+    "signDate": "2025-11-01",
+    "value": 14152000000.0,
+    "startDate": "2025-11-01",
+    "endDate": "2028-02-29",
+    "files": [
+      {
+        "id": "att-dv-055",
+        "name": "HD 64-2026-HĐMB-P18 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2430976,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-056",
+    "code": "ĐV-UIH-VT-002",
+    "signNo": "35/2026/HĐMB-P18",
+    "kind": "vat_tu",
+    "projectId": "p18",
+    "supplierId": "s01",
+    "title": "Hợp đồng mua bán vật tư – Bê tông – Đường CHC số 2 Phù Cát",
+    "signDate": "2025-11-01",
+    "value": 5024000000.0,
+    "startDate": "2025-11-01",
+    "endDate": "2028-02-29",
+    "files": [
+      {
+        "id": "att-dv-056",
+        "name": "HD 35-2026-HĐMB-P18 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 825344,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-057",
+    "code": "ĐV-DLI-TP-001",
+    "signNo": "75/2026/HĐTP-P19",
+    "kind": "thau_phu",
+    "projectId": "p19",
+    "supplierId": "s14",
+    "title": "Hợp đồng thầu phụ – Sơn kẻ vạch tín hiệu – Sân đỗ Liên Khương",
+    "signDate": "2026-01-05",
+    "value": 7479000000.0,
+    "startDate": "2026-01-05",
+    "endDate": "2027-10-31",
+    "files": [
+      {
+        "id": "att-dv-057",
+        "name": "HD 75-2026-HĐTP-P19 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1411072,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-058",
+    "code": "ĐV-DLI-VT-001",
+    "signNo": "89/2026/HĐMB-P19",
+    "kind": "vat_tu",
+    "projectId": "p19",
+    "supplierId": "s10",
+    "title": "Hợp đồng mua bán vật tư – Nhiên liệu – Sân đỗ Liên Khương",
+    "signDate": "2026-01-05",
+    "value": 2184000000.0,
+    "startDate": "2026-01-05",
+    "endDate": "2027-10-31",
+    "files": [
+      {
+        "id": "att-dv-058",
+        "name": "HD 89-2026-HĐMB-P19 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1197056,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-059",
+    "code": "ĐV-DLI-VT-002",
+    "signNo": "64/2026/HĐMB-P19",
+    "kind": "vat_tu",
+    "projectId": "p19",
+    "supplierId": "s01",
+    "title": "Hợp đồng mua bán vật tư – Bê tông – Sân đỗ Liên Khương",
+    "signDate": "2026-01-05",
+    "value": 9552000000.0,
+    "startDate": "2026-01-05",
+    "endDate": "2027-10-31",
+    "files": [
+      {
+        "id": "att-dv-059",
+        "name": "HD 64-2026-HĐMB-P19 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1564672,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-060",
+    "code": "ĐV-DLI-VT-003",
+    "signNo": "16/2026/HĐMB-P19",
+    "kind": "vat_tu",
+    "projectId": "p19",
+    "supplierId": "s03",
+    "title": "Hợp đồng mua bán vật tư – Xi măng, Gạch, vữa, Cát, đá – Sân đỗ Liên Khương",
+    "signDate": "2026-01-05",
+    "value": 10727000000.0,
+    "startDate": "2026-01-05",
+    "endDate": "2027-10-31",
+    "files": [
+      {
+        "id": "att-dv-060",
+        "name": "HD 16-2026-HĐMB-P19 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1946624,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-061",
+    "code": "ĐV-SGN-VT-001",
+    "signNo": "29/2026/HĐMB-P20",
+    "kind": "vat_tu",
+    "projectId": "p20",
+    "supplierId": "s08",
+    "title": "Hợp đồng mua bán vật tư – Cọc – Đường lăn Tân Sơn Nhất",
+    "signDate": "2025-09-15",
+    "value": 14875000000.0,
+    "startDate": "2025-09-15",
+    "endDate": "2027-12-31",
+    "files": [
+      {
+        "id": "att-dv-061",
+        "name": "HD 29-2026-HĐMB-P20 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2363392,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-062",
+    "code": "ĐV-SGN-TP-001",
+    "signNo": "28/2026/HĐTP-P20",
+    "kind": "thau_phu",
+    "projectId": "p20",
+    "supplierId": "s12",
+    "title": "Hợp đồng thầu phụ – Hệ thống đèn tín hiệu, điện sân bay – Đường lăn Tân Sơn Nhất",
+    "signDate": "2025-09-15",
+    "value": 17685000000.0,
+    "startDate": "2025-09-15",
+    "endDate": "2027-12-31",
+    "files": [
+      {
+        "id": "att-dv-062",
+        "name": "HD 28-2026-HĐTP-P20 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1379328,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-063",
+    "code": "ĐV-SGN-VT-002",
+    "signNo": "34/2026/HĐMB-P20",
+    "kind": "vat_tu",
+    "projectId": "p20",
+    "supplierId": "s06",
+    "title": "Hợp đồng mua bán vật tư – Nhựa đường, Sơn, Vật liệu chèn khe – Đường lăn Tân Sơn Nhất",
+    "signDate": "2025-09-15",
+    "value": 16474000000.0,
+    "startDate": "2025-09-15",
+    "endDate": "2027-12-31",
+    "files": [
+      {
+        "id": "att-dv-063",
+        "name": "HD 34-2026-HĐMB-P20 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 955392,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-064",
+    "code": "ĐV-PXU-VT-001",
+    "signNo": "52/2026/HĐMB-P21",
+    "kind": "vat_tu",
+    "projectId": "p21",
+    "supplierId": "s09",
+    "title": "Hợp đồng mua bán vật tư – Bê tông nhựa – Đường CHC Pleiku",
+    "signDate": "2026-02-15",
+    "value": 5058000000.0,
+    "startDate": "2026-02-15",
+    "endDate": "2027-11-30",
+    "files": [
+      {
+        "id": "att-dv-064",
+        "name": "HD 52-2026-HĐMB-P21 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1390592,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-065",
+    "code": "ĐV-PXU-VT-002",
+    "signNo": "32/2026/HĐMB-P21",
+    "kind": "vat_tu",
+    "projectId": "p21",
+    "supplierId": "s08",
+    "title": "Hợp đồng mua bán vật tư – Cọc – Đường CHC Pleiku",
+    "signDate": "2026-02-15",
+    "value": 11154000000.0,
+    "startDate": "2026-02-15",
+    "endDate": "2027-11-30",
+    "files": [
+      {
+        "id": "att-dv-065",
+        "name": "HD 32-2026-HĐMB-P21 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1358848,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-066",
+    "code": "ĐV-VCS-VT-001",
+    "signNo": "14/2026/HĐMB-P22",
+    "kind": "vat_tu",
+    "projectId": "p22",
+    "supplierId": "s06",
+    "title": "Hợp đồng mua bán vật tư – Nhựa đường, Sơn, Vật liệu chèn khe – Đèn tín hiệu Côn Đảo",
+    "signDate": "2026-03-01",
+    "value": 10254000000.0,
+    "startDate": "2026-03-01",
+    "endDate": "2027-05-31",
+    "files": [
+      {
+        "id": "att-dv-066",
+        "name": "HD 14-2026-HĐMB-P22 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1053696,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-067",
+    "code": "ĐV-VCS-VT-002",
+    "signNo": "69/2026/HĐMB-P22",
+    "kind": "vat_tu",
+    "projectId": "p22",
+    "supplierId": "s10",
+    "title": "Hợp đồng mua bán vật tư – Nhiên liệu – Đèn tín hiệu Côn Đảo",
+    "signDate": "2026-03-01",
+    "value": 15924000000.0,
+    "startDate": "2026-03-01",
+    "endDate": "2027-05-31",
+    "files": [
+      {
+        "id": "att-dv-067",
+        "name": "HD 69-2026-HĐMB-P22 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2019328,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-068",
+    "code": "ĐV-VCS-VT-003",
+    "signNo": "49/2026/HĐMB-P22",
+    "kind": "vat_tu",
+    "projectId": "p22",
+    "supplierId": "s04",
+    "title": "Hợp đồng mua bán vật tư – Cát, đá – Đèn tín hiệu Côn Đảo",
+    "signDate": "2026-03-01",
+    "value": 12741000000.0,
+    "startDate": "2026-03-01",
+    "endDate": "2027-05-31",
+    "files": [
+      {
+        "id": "att-dv-068",
+        "name": "HD 49-2026-HĐMB-P22 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1173504,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-069",
+    "code": "ĐV-CAAV-VT-001",
+    "signNo": "19/2026/HĐMB-P23",
+    "kind": "vat_tu",
+    "projectId": "p23",
+    "supplierId": "s02",
+    "title": "Hợp đồng mua bán vật tư – Thép – Trụ sở Cục Hàng không",
+    "signDate": "2025-10-01",
+    "value": 13563000000.0,
+    "startDate": "2025-10-01",
+    "endDate": "2027-09-30",
+    "files": [
+      {
+        "id": "att-dv-069",
+        "name": "HD 19-2026-HĐMB-P23 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2085888,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-070",
+    "code": "ĐV-CAAV-VT-002",
+    "signNo": "68/2026/HĐMB-P23",
+    "kind": "vat_tu",
+    "projectId": "p23",
+    "supplierId": "s09",
+    "title": "Hợp đồng mua bán vật tư – Bê tông nhựa – Trụ sở Cục Hàng không",
+    "signDate": "2025-10-01",
+    "value": 6428000000.0,
+    "startDate": "2025-10-01",
+    "endDate": "2027-09-30",
+    "files": [
+      {
+        "id": "att-dv-070",
+        "name": "HD 68-2026-HĐMB-P23 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2046976,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-071",
+    "code": "ĐV-CAAV-VT-003",
+    "signNo": "87/2026/HĐMB-P23",
+    "kind": "vat_tu",
+    "projectId": "p23",
+    "supplierId": "s05",
+    "title": "Hợp đồng mua bán vật tư – Ván khuôn, cốp pha, Phụ kiện – Trụ sở Cục Hàng không",
+    "signDate": "2025-10-01",
+    "value": 6622000000.0,
+    "startDate": "2025-10-01",
+    "endDate": "2027-09-30",
+    "files": [
+      {
+        "id": "att-dv-071",
+        "name": "HD 87-2026-HĐMB-P23 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1973248,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-072",
+    "code": "ĐV-HNM-VT-001",
+    "signNo": "64/2026/HĐMB-P24",
+    "kind": "vat_tu",
+    "projectId": "p24",
+    "supplierId": "s01",
+    "title": "Hợp đồng mua bán vật tư – Bê tông – BV đa khoa Hà Nam",
+    "signDate": "2025-12-15",
+    "value": 16516000000.0,
+    "startDate": "2025-12-15",
+    "endDate": "2027-12-31",
+    "files": [
+      {
+        "id": "att-dv-072",
+        "name": "HD 64-2026-HĐMB-P24 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 763904,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-073",
+    "code": "ĐV-HNM-VT-002",
+    "signNo": "72/2026/HĐMB-P24",
+    "kind": "vat_tu",
+    "projectId": "p24",
+    "supplierId": "s08",
+    "title": "Hợp đồng mua bán vật tư – Cọc – BV đa khoa Hà Nam",
+    "signDate": "2025-12-15",
+    "value": 8968000000.0,
+    "startDate": "2025-12-15",
+    "endDate": "2027-12-31",
+    "files": [
+      {
+        "id": "att-dv-073",
+        "name": "HD 72-2026-HĐMB-P24 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1891328,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-074",
+    "code": "ĐV-HNM-VT-003",
+    "signNo": "33/2026/HĐMB-P24",
+    "kind": "vat_tu",
+    "projectId": "p24",
+    "supplierId": "s05",
+    "title": "Hợp đồng mua bán vật tư – Ván khuôn, cốp pha, Phụ kiện – BV đa khoa Hà Nam",
+    "signDate": "2025-12-15",
+    "value": 4591000000.0,
+    "startDate": "2025-12-15",
+    "endDate": "2027-12-31",
+    "files": [
+      {
+        "id": "att-dv-074",
+        "name": "HD 33-2026-HĐMB-P24 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1945600,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-075",
+    "code": "ĐV-VII-TP-001",
+    "signNo": "76/2026/HĐTP-P25",
+    "kind": "thau_phu",
+    "projectId": "p25",
+    "supplierId": "s11",
+    "title": "Hợp đồng thầu phụ – Thi công móng CPĐD, nền đường – Nhà điều hành Cảng HK Vinh",
+    "signDate": "2026-01-10",
+    "value": 27347000000.0,
+    "startDate": "2026-01-10",
+    "endDate": "2027-08-31",
+    "files": [
+      {
+        "id": "att-dv-075",
+        "name": "HD 76-2026-HĐTP-P25 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 972800,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-076",
+    "code": "ĐV-VII-VT-001",
+    "signNo": "37/2026/HĐMB-P25",
+    "kind": "vat_tu",
+    "projectId": "p25",
+    "supplierId": "s06",
+    "title": "Hợp đồng mua bán vật tư – Nhựa đường, Sơn, Vật liệu chèn khe – Nhà điều hành Cảng HK Vinh",
+    "signDate": "2026-01-10",
+    "value": 5297000000.0,
+    "startDate": "2026-01-10",
+    "endDate": "2027-08-31",
+    "files": [
+      {
+        "id": "att-dv-076",
+        "name": "HD 37-2026-HĐMB-P25 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1733632,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-077",
+    "code": "ĐV-VII-VT-002",
+    "signNo": "84/2026/HĐMB-P25",
+    "kind": "vat_tu",
+    "projectId": "p25",
+    "supplierId": "s03",
+    "title": "Hợp đồng mua bán vật tư – Xi măng, Gạch, vữa, Cát, đá – Nhà điều hành Cảng HK Vinh",
+    "signDate": "2026-01-10",
+    "value": 1608000000.0,
+    "startDate": "2026-01-10",
+    "endDate": "2027-08-31",
+    "files": [
+      {
+        "id": "att-dv-077",
+        "name": "HD 84-2026-HĐMB-P25 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 2143232,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-078",
+    "code": "ĐV-VII-TP-002",
+    "signNo": "25/2026/HĐTP-P25",
+    "kind": "thau_phu",
+    "projectId": "p25",
+    "supplierId": "s12",
+    "title": "Hợp đồng thầu phụ – Hệ thống đèn tín hiệu, điện sân bay – Nhà điều hành Cảng HK Vinh",
+    "signDate": "2026-01-10",
+    "value": 23843000000.0,
+    "startDate": "2026-01-10",
+    "endDate": "2027-08-31",
+    "files": [
+      {
+        "id": "att-dv-078",
+        "name": "HD 25-2026-HĐTP-P25 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1127424,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-079",
+    "code": "ĐV-ATC-TP-001",
+    "signNo": "89/2026/HĐTP-P26",
+    "kind": "thau_phu",
+    "projectId": "p26",
+    "supplierId": "s13",
+    "title": "Hợp đồng thầu phụ – Cọc khoan nhồi, xử lý nền – Trung tâm Kiểm soát đường dài",
+    "signDate": "2026-04-01",
+    "value": 37983000000.0,
+    "startDate": "2026-04-01",
+    "endDate": "2028-03-31",
+    "files": [
+      {
+        "id": "att-dv-079",
+        "name": "HD 89-2026-HĐTP-P26 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 956416,
+        "url": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "dv-080",
+    "code": "ĐV-ATC-TP-002",
+    "signNo": "87/2026/HĐTP-P26",
+    "kind": "thau_phu",
+    "projectId": "p26",
+    "supplierId": "s11",
+    "title": "Hợp đồng thầu phụ – Thi công móng CPĐD, nền đường – Trung tâm Kiểm soát đường dài",
+    "signDate": "2026-04-01",
+    "value": 16411000000.0,
+    "startDate": "2026-04-01",
+    "endDate": "2028-03-31",
+    "files": [
+      {
+        "id": "att-dv-080",
+        "name": "HD 87-2026-HĐTP-P26 (ban ky).pdf",
+        "type": "application/pdf",
+        "size": 1583104,
+        "url": null
+      }
+    ],
+    "note": ""
+  }
+]

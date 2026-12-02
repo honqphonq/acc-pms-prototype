@@ -34,6 +34,7 @@ import directives from "@/data/directives.json";
 import costDocs from "@/data/cost-docs.json";
 import estimates from "@/data/estimates.json";
 import debts from "@/data/debts.json";
+import inContracts from "@/data/in-contracts.json";
 import safetyPrep from "@/data/safety-prep.json";
 import safetyInspections from "@/data/safety-inspections.json";
 import type { Database } from "@/types";
@@ -82,6 +83,7 @@ export function getSeedData(): Database {
     costDocs,
     estimates,
     debts,
+    inContracts: inContracts as Database["inContracts"],
     valuePeriods: [],
     safetyPrep,
     safetyInspections,

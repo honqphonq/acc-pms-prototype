@@ -58,6 +58,7 @@ function DebtTable() {
   const editable = can("payment.edit");
   const sup = (id: string) => db.suppliers.find((s) => s.id === id);
   const pj = (id: string) => db.projects.find((p) => p.id === id);
+  const inC = (d: Partial<Debt>) => (d.contractId ? db.inContracts.find((c) => c.id === d.contractId) : undefined);
   const rows = db.debts.filter((d) => (!pid || d.projectId === pid) && (!type || (sup(d.supplierId)?.type ?? "ncc") === type));
   const sum = (f: (d: Debt) => number) => rows.reduce((s, d) => s + f(d), 0);
   const money = (v: number, cls = "") => <span className={`tabular whitespace-nowrap ${cls}`}>{fmtVnd(v)}</span>;
@@ -66,7 +67,7 @@ function DebtTable() {
     { key: "s", header: "Nhà thầu phụ / NCC", sortValue: (d) => sup(d.supplierId)?.name ?? "", cell: (d) => (
       <div className="min-w-[260px]">
         <div className="flex items-center gap-1.5"><span className="font-semibold text-slate-800">{sup(d.supplierId)?.name}</span><Badge tone={sup(d.supplierId)?.type === "thau_phu" ? "purple" : "info"}>{sup(d.supplierId)?.type === "thau_phu" ? "Thầu phụ" : "NCC"}</Badge></div>
-        <div className="text-[11.5px] text-slate-400">{pj(d.projectId)?.shortName} · HĐ {d.contractNo}</div>
+        <div className="text-[11.5px] text-slate-400">{pj(d.projectId)?.shortName} · HĐ {inC(d)?.code ? <span className="font-medium text-slate-500">{inC(d)?.code}</span> : null} {d.contractNo}</div>
       </div>
     ) },
     { key: "v", header: "Giá trị HĐ", align: "right", sortValue: (d) => d.contractValue, cell: (d) => money(d.contractValue) },
@@ -83,7 +84,7 @@ function DebtTable() {
   ], [5, 42, 10, 22, 22, 17, 17, 17, 17]);
   const save = () => {
     if (!edit?.supplierId || !edit.projectId) return toast.error("Chọn nhà thầu phụ / NCC và dự án");
-    const d: Debt = { id: edit.id ?? genId("cn"), code: edit.code ?? nextCode("CN-", db.debts.map((x) => x.code)), projectId: edit.projectId, supplierId: edit.supplierId, contractNo: edit.contractNo ?? "", contractValue: Number(edit.contractValue) || 0, doneValue: Number(edit.doneValue) || 0, paidValue: Number(edit.paidValue) || 0, note: edit.note ?? "", updatedAt: DEMO_TODAY };
+    const d: Debt = { id: edit.id ?? genId("cn"), code: edit.code ?? nextCode("CN-", db.debts.map((x) => x.code)), projectId: edit.projectId, supplierId: edit.supplierId, contractNo: edit.contractNo ?? "", contractId: edit.contractId, contractValue: Number(edit.contractValue) || 0, doneValue: Number(edit.doneValue) || 0, paidValue: Number(edit.paidValue) || 0, note: edit.note ?? "", updatedAt: DEMO_TODAY };
     if (d.doneValue > d.contractValue && d.contractValue > 0) toast.warning("Giá trị thực hiện đang lớn hơn giá trị hợp đồng");
     run(saveRow, "debts", d);
     toast.success(edit.id ? "Đã cập nhật công nợ" : "Đã thêm công nợ");
@@ -121,7 +122,8 @@ function DebtTable() {
             <DialogBody className="grid gap-3 sm:grid-cols-2">
               <FormField label="Nhà thầu phụ / NCC" required className="sm:col-span-2" hint="Chọn từ tab Danh mục NCC và thầu phụ"><Select value={edit.supplierId ?? ""} onChange={(e) => setEdit({ ...edit, supplierId: e.target.value })} placeholder="— Chọn —" options={db.suppliers.filter((s) => s.active !== false || s.id === edit.supplierId).map((s) => ({ value: s.id, label: `${s.name} (${s.type === "thau_phu" ? "Thầu phụ" : "NCC"})` }))} /></FormField>
               <FormField label="Dự án" required><Select value={edit.projectId ?? ""} onChange={(e) => setEdit({ ...edit, projectId: e.target.value })} options={projectOptions(db)} /></FormField>
-              <FormField label="Số hợp đồng"><Input value={edit.contractNo ?? ""} onChange={(e) => setEdit({ ...edit, contractNo: e.target.value })} placeholder="65/2026/HĐMB-P01" /></FormField>
+              <FormField label="Hợp đồng đầu vào" hint="Chọn từ Quản lý hợp đồng → Hợp đồng đầu vào"><Select value={edit.contractId ?? ""} placeholder="— Chọn hợp đồng —" onChange={(e) => { const c = db.inContracts.find((x) => x.id === e.target.value); setEdit({ ...edit, contractId: c?.id, contractNo: c?.signNo ?? "", ...(c?.projectId ? { contractValue: c.value } : {}) }); }}
+                options={db.inContracts.filter((c) => c.supplierId === edit.supplierId && (!c.projectId || c.projectId === edit.projectId)).map((c) => ({ value: c.id, label: `${c.code} · ${c.signNo}${c.projectId ? "" : " (HĐ nguyên tắc)"}` }))} /></FormField>
               <FormField label="Giá trị HĐ (đ)"><Input type="number" value={edit.contractValue ?? ""} onChange={(e) => setEdit({ ...edit, contractValue: Number(e.target.value) })} /></FormField>
               <FormField label="Giá trị thực hiện (đ)" hint="Thầu phụ đã làm / hàng NCC đã cung cấp"><Input type="number" value={edit.doneValue ?? ""} onChange={(e) => setEdit({ ...edit, doneValue: Number(e.target.value) })} /></FormField>
               <FormField label="Đã thanh toán (đ)"><Input type="number" value={edit.paidValue ?? ""} onChange={(e) => setEdit({ ...edit, paidValue: Number(e.target.value) })} /></FormField>
