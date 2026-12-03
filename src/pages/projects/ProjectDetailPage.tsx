@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
-import { BarChart3, CalendarRange, CheckCircle2, ClipboardList, Download, FileBarChart, Lock, LockOpen, Pencil, TrendingUp, Users, Wallet, ChevronRight } from "lucide-react";
+import { BarChart3, CalendarRange, CheckCircle2, ClipboardList, FileBarChart, Lock, LockOpen, Pencil, TrendingUp, Users, Wallet, ChevronRight } from "lucide-react";
 import { CartesianGrid, Cell, Legend, Line, LineChart, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis, ReferenceLine } from "recharts";
 import { toast } from "sonner";
 import { useDb } from "@/hooks/useDb";
@@ -104,17 +104,17 @@ export default function ProjectDetailPage() {
               <dt className="text-slate-500">Chủ đầu tư</dt><dd className="font-medium text-slate-800">{project.investor}</dd>
               <dt className="text-slate-500">Nhà thầu</dt><dd className="text-slate-800">{project.contractor || "Tổng công ty ACC"}</dd>
               <dt className="text-slate-500">Đơn vị thực hiện</dt><dd className="text-slate-800">{unit?.name ?? "—"}</dd>
-              <dt className="text-slate-500">Hợp đồng</dt><dd className="text-slate-800">HĐ số {project.contractNo} ngày {fmtDate(project.contractDate)}{db.contracts.filter((c) => c.projectId === project.id && c.kind === "phu_luc").length ? ` · ${db.contracts.filter((c) => c.projectId === project.id && c.kind === "phu_luc").length} phụ lục` : ""}</dd>
+              <dt className="text-slate-500">Hợp đồng</dt><dd className="text-slate-800">{db.contracts.find((c) => c.projectId === project.id && c.kind === "hop_dong")?.code ?? project.contractNo ?? "—"}</dd>
               <dt className="text-slate-500">Thời gian thực hiện</dt><dd className="font-medium text-slate-800">{fmtDate(project.startDate)} – {fmtDate(project.endDate)} · {project.status === "hoan_thanh" ? "đã hoàn thành" : `còn lại ${s.daysLeft} ngày`}</dd>
               <dt className="text-slate-500">Loại công trình</dt><dd className="text-slate-800">{CATEGORY_LABELS[project.category]}</dd>
               <dt className="text-slate-500">Địa điểm</dt><dd className="text-slate-800">{project.location}</dd>
-              <dt className="self-center text-slate-500">Người thực hiện</dt><dd><AvatarGroup userIds={project.memberIds} max={8} /></dd>
+              <dt className="self-center text-slate-500">Chỉ huy trưởng</dt><dd>{project.commanderId ? <UserCell userId={project.commanderId} /> : "—"}</dd>
+              <dt className="self-center text-slate-500">Thành viên</dt><dd><AvatarGroup userIds={project.memberIds.filter((u) => u !== project.commanderId)} max={8} /></dd>
             </dl>
           </div>
           <div className="flex flex-wrap gap-2">
             <Button variant="navy" onClick={() => navigate(`/construction/plan/${project.id}`)}><CalendarRange /> Tiến độ thi công</Button>
             <Button variant="outline" onClick={() => navigate(`/finance/value?project=${project.id}`)}><FileBarChart /> Giá trị thực hiện</Button>
-            <Button variant="outline" onClick={() => toast.info("Chức năng “Xuất hồ sơ dự án” đang phát triển")}><Download /> Xuất hồ sơ dự án</Button>
             {can("project.edit") && <Button variant="outline" size="icon" onClick={() => setEditOpen(true)} title="Chỉnh sửa"><Pencil /></Button>}
             {can("project.edit") && (project.status === "hoan_thanh"
               ? <Button variant="outline" onClick={async () => { if (await confirm({ title: `Mở lại dự án ${project.shortName}?`, description: "Dự án sẽ trở lại trạng thái Đang thi công và hiện lại trên Dashboard tổng quan, các màn hình cập nhật tiến độ, phân ca, điều động.", confirmText: "Mở lại" })) { run(updateProject, project.id, { status: "dang_thi_cong" }); toast.success("Đã mở lại dự án"); } }}><LockOpen /> Mở lại dự án</Button>
