@@ -27,6 +27,7 @@ export const n1 = (v: number) => v.toLocaleString("vi-VN", { minimumFractionDigi
  * Cập nhật kết quả hằng ngày: mỗi lần lưu là một bản ghi (ngày, khối lượng, nội dung, nhân công, ảnh).
  * Khối lượng được cộng dồn; trạng thái, ngày bắt đầu / kết thúc thực tế tự tính theo lịch sử.
  */
+/** ảnh hiện trường demo */
 const SAMPLE_PHOTOS = [1, 2, 3, 4, 5, 6].map((i) => `assets/site/ct-0${i}.jpg`);
 const LABOR_TYPES: { role: string; grade: string }[] = [
   { role: "Thợ chính", grade: "3,5/7" }, { role: "Phụ hồ", grade: "2/7" }, { role: "Thợ bê tông", grade: "3,5/7" }, { role: "Thợ cốt thép", grade: "3/7" }, { role: "Thợ vận hành", grade: "3/7" },
@@ -58,7 +59,9 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
       setMaterials(editing.materials ?? []); setMachines(editing.machines ?? []);
       setAm(editing.weatherAm ?? { cond: editing.weather || "", temp: "" }); setPm(editing.weatherPm ?? { cond: editing.weather || "", temp: "" });
     } else {
-      setDate(DEMO_TODAY); setQty(0); setContent(""); setPhotos([]);
+      setDate(DEMO_TODAY); setQty(0); setContent("");
+      // dữ liệu demo: ảnh hiện trường đã tải lên sẵn (2–3 ảnh ngẫu nhiên)
+      setPhotos([...SAMPLE_PHOTOS].sort(() => Math.random() - 0.5).slice(0, 2 + Math.floor(Math.random() * 2)));
       setAm({ cond: "", temp: "" }); setPm({ cond: "", temp: "" });
       // lấy nhân công, máy, danh mục vật liệu từ nhật ký gần nhất để đỡ nhập lại
       const last = db.constructionLogs.filter((l) => l.taskId === taskId).sort((a, b) => b.date.localeCompare(a.date))[0];
@@ -270,14 +273,6 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
               <span className="text-[11px] text-slate-500">JPG, PNG · lưu trên trình duyệt (prototype)</span>
               <input type="file" accept="image/*" capture="environment" multiple className="hidden" onChange={async (e) => { const a = await readFiles(e.target.files); e.target.value = ""; setPhotos([...photos, ...a.map((x) => x.url ?? "site")]); }} />
             </label>
-            <div className="mt-3 text-[11px] font-medium text-slate-500">Hoặc chọn ảnh hiện trường mẫu:</div>
-            <div className="mt-1.5 grid grid-cols-3 gap-1.5">
-              {SAMPLE_PHOTOS.map((k) => (
-                <button key={k} onClick={() => setPhotos([...photos, k])} className="overflow-hidden rounded-md ring-primary hover:ring-2" aria-label="Chọn ảnh mẫu">
-                  <SitePhoto kind={k} caption={false} />
-                </button>
-              ))}
-            </div>
           </FormSection>
         </div>
       </div>
