@@ -138,7 +138,6 @@ export function LogView({ task, logs, cum, actions, history, historyRight }: { t
     <Card className="overflow-hidden">
       <div className="flex items-center justify-between gap-3 border-b px-5 py-3">
         <div className="flex items-center gap-1.5 text-[13px] font-semibold uppercase tracking-wide text-slate-700"><MessageSquare className="h-4 w-4" /> Bình luận ({l.comments?.length ?? 0})</div>
-        <span className="text-[12px] text-slate-500">Nhật ký ngày {dmy(l.date)}</span>
       </div>
       <div className="px-5 py-4">
         <div className="space-y-3">

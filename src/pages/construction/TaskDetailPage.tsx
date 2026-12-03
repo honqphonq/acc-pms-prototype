@@ -63,7 +63,7 @@ export default function TaskDetailPage() {
           <h1 className="mt-0.5 flex flex-wrap items-center gap-2 text-xl font-bold text-slate-900">
             <span className="text-slate-400">{task.code}</span> {task.name}
             <StatusBadge map={TASK_STATUS} value={task.status} />
-            {!task.isGroup && <Badge tone={TASK_HEALTH_LABEL[h].tone}>{TASK_HEALTH_LABEL[h].label}</Badge>}
+            {!task.isGroup && (h === "cham" || h === "hoan_thanh_muon") && <Badge tone={TASK_HEALTH_LABEL[h].tone}>{TASK_HEALTH_LABEL[h].label}</Badge>}
           </h1>
         </div>
         {(isManager || isAssignee) && (
