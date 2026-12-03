@@ -26,7 +26,7 @@ import { cn } from "@/utils/cn";
 import type { Contract } from "@/types";
 import { activeProjects } from "@/utils/labels";
 import { useQueryParam } from "@/hooks/useQueryParam";
-import { InContractsPanel } from "./InContractsPanel";
+import { InContractsPanel, SIDE_KINDS, canEditInKind, type InSide } from "./InContractsPanel";
 
 type Validity = "con_han" | "sap_het" | "het_han";
 const VALIDITY: Record<Validity, { label: string; color: string }> = {
@@ -45,7 +45,11 @@ export default function ContractsPage() {
   const loading = useSimulatedLoading();
   const [projectId, setProjectId] = useState(() => new URLSearchParams(window.location.search).get("project") ?? "");
   const [quick, setQuick] = useState<"" | "sap_het">("");
-  const [side, setSide] = useQueryParam("tab", "dau-ra");
+  const [sideRaw, setSide] = useQueryParam("tab", "dau-ra");
+  const side = sideRaw === "dau-vao" ? "ncc" : sideRaw; // link cũ
+  const [newIn, setNewIn] = useState(0);
+  const { user } = useAuth();
+  const canAddIn = side !== "dau-ra" && SIDE_KINDS[side as InSide]?.some((k) => canEditInKind(user?.role, k));
   const [view, setView] = useState<string | null>(null);
   const [edit, setEdit] = useState<Contract | null>(null);
   const [overview, setOverview] = useState(false);
@@ -98,7 +102,8 @@ export default function ContractsPage() {
   return (
     <div>
       <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
-        <div><h1 className="text-[26px] font-bold tracking-tight text-slate-900">Quản lý hợp đồng</h1><p className="mt-0.5 text-[13px] text-slate-500">{side === "dau-vao" ? "Hợp đồng TCT ký với nhà cung cấp, thầu phụ, tổ nhân công, đơn vị cho thuê máy – theo từng dự án." : "Hợp đồng gốc ký với Chủ đầu tư. Phụ lục xem và tạo trong chi tiết từng hợp đồng."}</p></div>
+        <div><h1 className="text-[26px] font-bold tracking-tight text-slate-900">Quản lý hợp đồng</h1><p className="mt-0.5 text-[13px] text-slate-500">{side === "ncc" ? "Hợp đồng TCT ký với nhà cung cấp: mua vật tư, thuê máy thi công." : side === "thau-phu" ? "Hợp đồng TCT ký với nhà thầu phụ: thi công thầu phụ, khoán nhân công." : "Hợp đồng gốc ký với Chủ đầu tư. Phụ lục xem và tạo trong chi tiết từng hợp đồng."}</p></div>
+        {side !== "dau-ra" && canAddIn && <Button size="lg" onClick={() => setNewIn((n) => n + 1)}><Plus /> Thêm hợp đồng</Button>}
         {side === "dau-ra" && <div className="flex items-center gap-2">
           {editable && <Button size="lg" onClick={() => setEdit(blank())}><Plus /> Thêm hợp đồng</Button>}
           <DropdownMenu>
@@ -111,13 +116,13 @@ export default function ContractsPage() {
         </div>}
       </div>
       <div className="mb-4 flex gap-6 border-b">
-        {([["dau-ra", "Hợp đồng với CĐT (đầu ra)", "bg-primary", db.contracts.filter((c) => c.kind === "hop_dong").length], ["dau-vao", "Hợp đồng đầu vào", "bg-orange-500", db.inContracts.length]] as const).map(([k, l, dot, n]) => (
-          <button key={k} onClick={() => setSide(k)} className={cn("-mb-px flex items-center gap-2 border-b-2 px-1 py-2.5 text-[13.5px] font-semibold uppercase tracking-wide", side === k ? (k === "dau-vao" ? "border-orange-500 text-orange-600" : "border-primary text-primary") : "border-transparent text-slate-500 hover:text-slate-800")}>
-            <span className={cn("h-2 w-2 rounded-full", dot)} />{l}<span className="rounded-full bg-slate-100 px-1.5 text-[11px] font-medium normal-case text-slate-500">{n}</span>
+        {([["dau-ra", "Hợp đồng gốc", db.contracts.filter((c) => c.kind === "hop_dong").length], ["ncc", "Hợp đồng với NCC", db.inContracts.filter((c) => SIDE_KINDS.ncc.includes(c.kind)).length], ["thau-phu", "Hợp đồng với nhà thầu phụ", db.inContracts.filter((c) => SIDE_KINDS.thau_phu.includes(c.kind)).length]] as const).map(([k, l, n]) => (
+          <button key={k} onClick={() => setSide(k)} className={cn("-mb-px flex items-center gap-2 border-b-2 px-1 py-2.5 text-[13.5px] font-semibold uppercase tracking-wide", side === k ? "border-primary text-primary" : "border-transparent text-slate-500 hover:text-slate-800")}>
+            {l}<span className="rounded-full bg-slate-100 px-1.5 text-[11px] font-medium normal-case text-slate-500">{n}</span>
           </button>
         ))}
       </div>
-      {side === "dau-vao" ? <InContractsPanel initialProject={projectId} /> : <Card>
+      {side !== "dau-ra" ? <InContractsPanel key={side} side={side === "ncc" ? "ncc" : "thau_phu"} initialProject={projectId} createSignal={newIn} /> : <Card>
         <DataTable columns={cols} rows={rows} rowKey={(c) => c.id} loading={loading} pageSize={30} onRowClick={(c) => setView(c.id)} resetKey={projectId + quick}
           searchText={(c) => `${c.code} ${c.title} ${pName(c.projectId)}`} searchPlaceholder="Tìm số hợp đồng, nội dung, dự án..."
           toolbar={<>

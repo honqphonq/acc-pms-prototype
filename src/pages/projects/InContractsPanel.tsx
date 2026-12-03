@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { AlertTriangle, ChevronDown, ChevronRight, Lock, Pencil, Plus, Trash2 } from "lucide-react";
+import { AlertTriangle, Lock, Paperclip, Pencil, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 import { useDb } from "@/hooks/useDb";
 import { useAuth } from "@/hooks/useAuth";
@@ -45,26 +45,32 @@ const supplierType = (k: InContractKind) => (k === "thau_phu" || k === "nhan_con
 const validity = (c: InContract) => { const d = diffDays(DEMO_TODAY, c.endDate); return d < 0 ? { l: "Hết hạn", c: "bg-rose-600" } : d <= 30 ? { l: "Sắp đến hạn", c: "bg-amber-500" } : { l: "Còn hiệu lực", c: "bg-success" }; };
 const ty = (v: number, d = 2) => `${fmtNumber(v / 1e9, d)} tỷ`;
 
-export function InContractsPanel({ initialProject = "" }: { initialProject?: string }) {
+/** Nhóm tab: Hợp đồng với NCC (mua vật tư, thuê máy) / Hợp đồng với nhà thầu phụ (thầu phụ, khoán nhân công) */
+export type InSide = "ncc" | "thau_phu";
+export const SIDE_KINDS: Record<InSide, InContractKind[]> = { ncc: ["vat_tu", "thue_may"], thau_phu: ["thau_phu", "nhan_cong"] };
+
+export function InContractsPanel({ side, initialProject = "", createSignal = 0 }: { side: InSide; initialProject?: string; createSignal?: number }) {
   const { db, run } = useDb();
   const { user } = useAuth();
   const confirm = useConfirm();
   const loading = useSimulatedLoading();
   const seeAll = !!user && !SITE_ROLES.includes(user.role);
   const myProjects = useMemo(() => activeProjects(db).filter((p) => seeAll || p.commanderId === user?.id || p.memberIds.includes(user?.id ?? "")), [db, seeAll, user]);
-  const [pid, setPid] = useState(() => initialProject || (seeAll ? "" : myProjects[0]?.id ?? ""));
+  const [pid, setPid] = useState(() => initialProject);
   const [kind, setKind] = useState<"" | InContractKind>("");
   const [supplier, setSupplier] = useState("");
-  const [open, setOpen] = useState<Record<string, boolean>>({});
   const [view, setView] = useState<string | null>(null);
   const [edit, setEdit] = useState<InContract | null>(null);
-  const editableKinds = KINDS.filter((k) => canEditInKind(user?.role, k));
+  const sideKinds = SIDE_KINDS[side];
+  const editableKinds = sideKinds.filter((k) => canEditInKind(user?.role, k));
 
   const sName = (id: string) => db.suppliers.find((s) => s.id === id)?.name ?? "";
-  const visible = db.inContracts.filter((c) => (c.projectId ? myProjects.some((p) => p.id === c.projectId) : seeAll));
+  const pShort = (id: string | null) => (id ? db.projects.find((p) => p.id === id)?.shortName ?? "" : "");
+  const visible = db.inContracts.filter((c) => sideKinds.includes(c.kind) && (c.projectId ? myProjects.some((p) => p.id === c.projectId) : seeAll));
   const scoped = visible.filter((c) => (!pid ? true : pid === FRAMEWORK ? !c.projectId : c.projectId === pid || (!c.projectId && inContractProgress(db, c.id, pid).allocated > 0)));
-  const rows = scoped.filter((c) => (!kind || c.kind === kind) && (!supplier || c.supplierId === supplier));
+  const rows = scoped.filter((c) => (!kind || c.kind === kind) && (!supplier || c.supplierId === supplier)).sort((a, b) => Number(!a.projectId) - Number(!b.projectId) || (a.projectId ?? "").localeCompare(b.projectId ?? "") || a.code.localeCompare(b.code));
   const cur = db.inContracts.find((c) => c.id === view);
+  const inProject = pid && pid !== FRAMEWORK ? pid : "";
 
   const nextCode = (projectId: string | null, k: InContractKind) => {
     const seg = projectId ? db.projects.find((p) => p.id === projectId)?.code.split("-").pop() : "TCT";
@@ -73,85 +79,54 @@ export function InContractsPanel({ initialProject = "" }: { initialProject?: str
     return `${prefix}${String(n + 1).padStart(3, "0")}`;
   };
   const blank = (): InContract => {
-    const k = editableKinds[0] ?? "vat_tu";
-    const projectId = pid && pid !== FRAMEWORK ? pid : pid === FRAMEWORK ? null : myProjects[0]?.id ?? null;
+    const k = editableKinds[0] ?? sideKinds[0];
+    const projectId = inProject || (pid === FRAMEWORK ? null : myProjects[0]?.id ?? null);
     return { id: "", code: nextCode(projectId, k), signNo: "", kind: k, projectId, supplierId: "", title: "", signDate: DEMO_TODAY, value: 0, startDate: DEMO_TODAY, endDate: DEMO_TODAY, files: [], note: "" };
   };
+  // nút "Thêm hợp đồng" ở đầu trang
+  const [lastSignal, setLastSignal] = useState(createSignal);
+  if (createSignal !== lastSignal) { setLastSignal(createSignal); if (editableKinds.length) setEdit(blank()); }
+
   const del = async (c: InContract) => {
     if (await confirm({ title: `Xóa hợp đồng ${c.code}?`, description: "Các dòng công nợ của hợp đồng vẫn được giữ trong mục Công nợ thầu phụ, NCC.", destructive: true, confirmText: "Xóa" })) {
-      run(deleteInContract, c.id); setView(null); toast.success("Đã xóa hợp đồng đầu vào");
+      run(deleteInContract, c.id); setView(null); toast.success("Đã xóa hợp đồng");
     }
   };
 
   const cols: Column<InContract>[] = [
     { key: "code", header: "Số hợp đồng", sortValue: (c) => c.code, cell: (c) => <div><div className="whitespace-nowrap font-semibold">{c.code}</div><div className="whitespace-nowrap text-[12px] text-slate-500">{c.signNo} · ký {fmtDate(c.signDate)}</div></div> },
+    { key: "proj", header: "Dự án", sortValue: (c) => pShort(c.projectId) || "~", filterValue: (c) => pShort(c.projectId) || "HĐ nguyên tắc", cell: (c) => (c.projectId ? <span className="whitespace-nowrap">{pShort(c.projectId)}</span> : <Badge tone="neutral" className="whitespace-nowrap">HĐ nguyên tắc cấp TCT</Badge>) },
+    { key: "sup", header: side === "ncc" ? "Nhà cung cấp" : "Nhà thầu phụ", sortValue: (c) => sName(c.supplierId), filterValue: (c) => sName(c.supplierId), cell: (c) => <div className="max-w-[220px] truncate" title={sName(c.supplierId)}>{sName(c.supplierId)}</div> },
     { key: "kind", header: "Loại", filterValue: (c) => IN_KIND[c.kind].label, cell: (c) => <Badge tone={IN_KIND[c.kind].tone} className="whitespace-nowrap">{IN_KIND[c.kind].label}</Badge> },
-    { key: "sup", header: "Nhà cung cấp / Thầu phụ", sortValue: (c) => sName(c.supplierId), filterValue: (c) => sName(c.supplierId), cell: (c) => <div className="max-w-[230px] truncate" title={sName(c.supplierId)}>{sName(c.supplierId)}</div> },
-    { key: "title", header: "Nội dung", filter: "text", filterValue: (c) => c.title, cell: (c) => <div className="max-w-[300px] truncate" title={c.title}>{c.title}{!c.projectId && <Badge tone="neutral" className="ml-1.5">HĐ nguyên tắc</Badge>}</div> },
-    { key: "val", header: "Giá trị (tỷ)", align: "right", filter: false, sortValue: (c) => (c.projectId || !pid || pid === FRAMEWORK ? c.value : inContractProgress(db, c.id, pid).allocated), cell: (c) => {
-      if (!c.projectId && pid && pid !== FRAMEWORK) return <div className="text-right"><div className="font-semibold">{fmtNumber(inContractProgress(db, c.id, pid).allocated / 1e9, 2)}</div><div className="whitespace-nowrap text-[11px] text-slate-400">giao cho dự án / {fmtNumber(c.value / 1e9, 1)}</div></div>;
+    { key: "title", header: "Nội dung", filter: "text", filterValue: (c) => c.title, cell: (c) => <div className="max-w-[280px] truncate" title={c.title}>{c.title}</div> },
+    { key: "val", header: "Giá trị (tỷ)", align: "right", filter: false, sortValue: (c) => (c.projectId || !inProject ? c.value : inContractProgress(db, c.id, inProject).allocated), cell: (c) => {
+      if (!c.projectId && inProject) return <div className="text-right"><div className="font-semibold">{fmtNumber(inContractProgress(db, c.id, inProject).allocated / 1e9, 2)}</div><div className="whitespace-nowrap text-[11px] text-slate-400">giao cho dự án / {fmtNumber(c.value / 1e9, 1)}</div></div>;
       return <span className="font-semibold">{fmtNumber(c.value / 1e9, 2)}</span>;
     } },
     { key: "done", header: "Đã thực hiện · đã trả", filter: false, sortValue: (c) => inContractProgress(db, c.id).done / (c.value || 1), cell: (c) => {
-      const p = inContractProgress(db, c.id, !c.projectId && pid && pid !== FRAMEWORK ? pid : undefined);
-      const base = !c.projectId && pid && pid !== FRAMEWORK ? p.allocated : c.value;
+      const p = inContractProgress(db, c.id, !c.projectId && inProject ? inProject : undefined);
+      const base = !c.projectId && inProject ? p.allocated : c.value;
       return <div className="w-36"><Progress value={base ? (p.done / base) * 100 : 0} className="h-1.5" /><div className="mt-1 whitespace-nowrap text-[11.5px] text-slate-500">{fmtPct(base ? p.done / base : 0, 0)} · đã trả {fmtNumber(p.paid / 1e9, 1)} tỷ</div></div>;
     } },
-    { key: "st", header: "Hiệu lực", filterValue: (c) => validity(c).l, cell: (c) => <span className="flex items-center gap-2 whitespace-nowrap text-[13px]"><span className={cn("h-3 w-1.5 rounded-sm", validity(c).c)} />{validity(c).l}<span className="text-slate-400">· {fmtDate(c.endDate)}</span></span> },
+    { key: "st", header: "Hiệu lực", filterValue: (c) => validity(c).l, cell: (c) => <span className="flex items-center gap-2 whitespace-nowrap text-[13px]"><span className={cn("h-3 w-1.5 rounded-sm", validity(c).c)} />{validity(c).l}</span> },
+    { key: "f", header: "File", align: "center", filter: false, cell: (c) => (c.files.length ? <span className="inline-flex items-center gap-0.5 text-slate-600"><Paperclip className="h-3.5 w-3.5" />{c.files.length}</span> : <span className="text-slate-300">—</span>) },
   ];
 
-  // số lượng theo loại (trong phạm vi dự án đang chọn, trước khi lọc loại)
-  const countKind = (k: InContractKind) => scoped.filter((c) => c.kind === k && (!supplier || c.supplierId === supplier)).length;
   const supplierOpts = [...new Set(scoped.map((c) => c.supplierId))].map((id) => ({ value: id, label: sName(id) })).sort((a, b) => a.label.localeCompare(b.label, "vi"));
-  const single = pid && pid !== FRAMEWORK ? db.projects.find((p) => p.id === pid) : null;
-
-  // nhóm theo dự án khi xem tất cả
-  const groups = !pid ? [...myProjects.map((p) => ({ key: p.id, title: p.name, short: p.shortName, list: rows.filter((c) => c.projectId === p.id) })), ...(seeAll ? [{ key: FRAMEWORK, title: "Hợp đồng nguyên tắc cấp Tổng công ty (dùng chung nhiều dự án)", short: "HĐ nguyên tắc", list: rows.filter((c) => !c.projectId) }] : [])].filter((g) => g.list.length) : [];
 
   return (
     <div className="space-y-4">
-      <Card className="flex flex-wrap items-center gap-3 px-4 py-3">
-        <FilterSelect label="Dự án" value={pid} onChange={(v) => { setPid(v); setSupplier(""); }} allLabel={seeAll ? "Tất cả dự án (nhóm theo dự án)" : "Tất cả dự án của tôi"} options={[...myProjects.map((p) => ({ value: p.id, label: p.shortName })), ...(seeAll ? [{ value: FRAMEWORK, label: "HĐ nguyên tắc cấp TCT" }] : [])]} />
-        <FilterSelect label="Nhà cung cấp / thầu phụ" value={supplier} onChange={setSupplier} allLabel="Tất cả" options={supplierOpts} />
-        <div className="ml-auto">{editableKinds.length > 0 && <Button onClick={() => setEdit(blank())}><Plus /> Thêm hợp đồng đầu vào</Button>}</div>
-        <div className="flex w-full flex-wrap gap-2">
-          <button onClick={() => setKind("")} className={cn("rounded-full border px-3 py-1 text-[13px]", !kind ? "border-primary bg-primary-soft font-semibold text-primary" : "border-slate-200 text-slate-600 hover:bg-slate-50")}>Tất cả <span className="ml-0.5 text-slate-400">{scoped.filter((c) => !supplier || c.supplierId === supplier).length}</span></button>
-          {KINDS.map((k) => (
-            <button key={k} onClick={() => setKind(kind === k ? "" : k)} className={cn("flex items-center gap-1.5 rounded-full border px-3 py-1 text-[13px]", kind === k ? "border-primary bg-primary-soft font-semibold text-primary" : "border-slate-200 text-slate-600 hover:bg-slate-50")}>
-              <span className={cn("h-2 w-2 rounded-full", IN_KIND[k].dot)} />{IN_KIND[k].label} <span className="text-slate-400">{countKind(k)}</span>
-            </button>
-          ))}
-        </div>
+      {inProject && <ProjectBalance projectId={inProject} />}
+      <Card>
+        <DataTable columns={cols} rows={rows} rowKey={(c) => c.id} loading={loading} pageSize={30} onRowClick={(c) => setView(c.id)} resetKey={pid + kind + supplier + side}
+          searchText={(c) => `${c.code} ${c.signNo} ${c.title} ${sName(c.supplierId)} ${pShort(c.projectId)}`} searchPlaceholder="Tìm số hợp đồng, nội dung, dự án..."
+          emptyTitle="Chưa có hợp đồng"
+          toolbar={<>
+            <FilterSelect value={pid} onChange={(v) => { setPid(v); setSupplier(""); }} allLabel={seeAll ? "Tất cả dự án" : "Tất cả dự án của tôi"} options={[...myProjects.map((p) => ({ value: p.id, label: p.shortName })), ...(seeAll ? [{ value: FRAMEWORK, label: "HĐ nguyên tắc cấp TCT" }] : [])]} />
+            <FilterSelect value={supplier} onChange={setSupplier} allLabel={side === "ncc" ? "Tất cả nhà cung cấp" : "Tất cả nhà thầu phụ"} options={supplierOpts} />
+            <FilterSelect value={kind} onChange={(v) => setKind(v as InContractKind | "")} allLabel="Tất cả loại" options={sideKinds.map((k) => ({ value: k, label: `${IN_KIND[k].label} (${scoped.filter((c) => c.kind === k).length})` }))} />
+          </>} />
       </Card>
-
-      {single && <ProjectBalance projectId={single.id} />}
-
-      {pid ? (
-        <Card>
-          <DataTable columns={cols} rows={rows} rowKey={(c) => c.id} loading={loading} pageSize={30} onRowClick={(c) => setView(c.id)} resetKey={pid + kind + supplier}
-            searchText={(c) => `${c.code} ${c.signNo} ${c.title} ${sName(c.supplierId)}`} searchPlaceholder="Tìm số hợp đồng, nội dung, nhà cung cấp..."
-            emptyTitle="Chưa có hợp đồng đầu vào" />
-        </Card>
-      ) : groups.length === 0 ? (
-        <Card className="py-12 text-center text-sm text-slate-400">Không có hợp đồng phù hợp bộ lọc</Card>
-      ) : (
-        <div className="space-y-2">
-          {groups.map((g) => {
-            const isOpen = !!open[g.key];
-            return (
-              <Card key={g.key} className="overflow-hidden">
-                <button onClick={() => setOpen({ ...open, [g.key]: !isOpen })} className="flex w-full items-center gap-3 px-4 py-3 text-left hover:bg-slate-50">
-                  {isOpen ? <ChevronDown className="h-4 w-4 text-slate-500" /> : <ChevronRight className="h-4 w-4 text-slate-500" />}
-                  <span className="min-w-0 flex-1 truncate text-[14px] font-semibold text-slate-900">{g.title}</span>
-                  <span className="flex flex-wrap justify-end gap-1">{KINDS.filter((k) => g.list.some((c) => c.kind === k)).map((k) => <span key={k} className="flex items-center gap-1 rounded bg-slate-100 px-1.5 py-0.5 text-[11.5px] text-slate-600"><span className={cn("h-1.5 w-1.5 rounded-full", IN_KIND[k].dot)} />{g.list.filter((c) => c.kind === k).length}</span>)}</span>
-                  <span className="whitespace-nowrap text-[13px] text-slate-600">{g.list.length} HĐ · <b className="text-slate-900">{ty(g.list.reduce((x, c) => x + c.value, 0), 1)}</b></span>
-                </button>
-                {isOpen && <div className="border-t"><DataTable columns={cols} rows={g.list} rowKey={(c) => c.id} pageSize={50} onRowClick={(c) => setView(c.id)} /></div>}
-              </Card>
-            );
-          })}
-        </div>
-      )}
 
       {/* Chi tiết */}
       <Sheet open={!!cur} onOpenChange={(o) => !o && setView(null)}>
@@ -160,8 +135,8 @@ export function InContractsPanel({ initialProject = "" }: { initialProject?: str
         </SheetContent>
       </Sheet>
 
-      <InContractForm value={edit} onClose={() => setEdit(null)} user={user} seeAll={seeAll} myProjects={myProjects} editableKinds={editableKinds} nextCode={nextCode}
-        onSave={(c) => { const isNew = !c.id; run(saveInContract, { ...c, id: c.id || genId("dv") }); setEdit(null); toast.success(isNew ? "Đã thêm hợp đồng đầu vào" : "Đã cập nhật hợp đồng", { description: c.code }); }} />
+      <InContractForm value={edit} onClose={() => setEdit(null)} user={user} seeAll={seeAll} myProjects={myProjects} editableKinds={editableKinds} sideKinds={sideKinds} nextCode={nextCode}
+        onSave={(c) => { const isNew = !c.id; run(saveInContract, { ...c, id: c.id || genId("dv") }); setEdit(null); toast.success(isNew ? "Đã thêm hợp đồng" : "Đã cập nhật hợp đồng", { description: c.code }); }} />
     </div>
   );
 }
@@ -206,7 +181,7 @@ function InDetail({ c, canEdit, onEdit, onDelete }: { c: InContract; canEdit: bo
   ];
   return (
     <>
-      <SheetHeader><SheetTitle className="flex items-center gap-2">{c.code}<Badge tone={IN_KIND[c.kind].tone}>{IN_KIND[c.kind].label}</Badge></SheetTitle><p className="text-xs text-slate-500">Hợp đồng đầu vào</p></SheetHeader>
+      <SheetHeader><SheetTitle className="flex items-center gap-2">{c.code}<Badge tone={IN_KIND[c.kind].tone}>{IN_KIND[c.kind].label}</Badge></SheetTitle><p className="text-xs text-slate-500">{supplierType(c.kind) === "ncc" ? "Hợp đồng với nhà cung cấp" : "Hợp đồng với nhà thầu phụ"}</p></SheetHeader>
       <SheetBody className="space-y-5">
         <dl className="grid gap-3 text-[13.5px] sm:grid-cols-2">{rows.map(([k, v]) => <div key={k} className={k === "Nội dung" || k === "Dự án" ? "sm:col-span-2" : ""}><dt className="text-[12px] text-slate-500">{k}</dt><dd className="font-medium text-slate-900">{v}</dd></div>)}</dl>
         <section className="rounded-lg border p-3">
@@ -235,9 +210,9 @@ function InDetail({ c, canEdit, onEdit, onDelete }: { c: InContract; canEdit: bo
   );
 }
 
-function InContractForm({ value, onClose, onSave, user, seeAll, myProjects, editableKinds, nextCode }: {
+function InContractForm({ value, onClose, onSave, user, seeAll, myProjects, editableKinds, sideKinds, nextCode }: {
   value: InContract | null; onClose: () => void; onSave: (c: InContract) => void; user: User | null; seeAll: boolean;
-  myProjects: { id: string; code: string; name: string }[]; editableKinds: InContractKind[]; nextCode: (p: string | null, k: InContractKind) => string;
+  myProjects: { id: string; code: string; name: string }[]; editableKinds: InContractKind[]; sideKinds: InContractKind[]; nextCode: (p: string | null, k: InContractKind) => string;
 }) {
   const { db } = useDb();
   const [e, setE] = useState<InContract | null>(null);
@@ -265,7 +240,7 @@ function InContractForm({ value, onClose, onSave, user, seeAll, myProjects, edit
   return (
     <Dialog open onOpenChange={(o) => !o && onClose()}>
       <DialogContent className="max-w-2xl">
-        <DialogHeader><DialogTitle>{isNew ? "Thêm" : "Cập nhật"} hợp đồng đầu vào</DialogTitle></DialogHeader>
+        <DialogHeader><DialogTitle>{isNew ? "Thêm" : "Cập nhật"} {supplierType(e.kind) === "ncc" ? "hợp đồng với nhà cung cấp" : "hợp đồng với nhà thầu phụ"}</DialogTitle></DialogHeader>
         <DialogBody className="grid max-h-[70vh] gap-3 overflow-y-auto sm:grid-cols-2">
           <FormField label="Dự án" required className="sm:col-span-2" hint={locked ? "Hợp đồng đã phát sinh giá trị thực hiện / thanh toán nên không đổi được dự án" : !e.projectId ? "Hợp đồng nguyên tắc: mỗi lần giao hàng ghi công nợ cho dự án nhận hàng" : undefined}>
             <div className="flex items-center gap-2">
@@ -274,7 +249,7 @@ function InContractForm({ value, onClose, onSave, user, seeAll, myProjects, edit
               {locked && <Lock className="h-4 w-4 text-slate-400" />}
             </div>
           </FormField>
-          <FormField label="Loại hợp đồng" required><Select value={e.kind} onChange={(ev) => set({ kind: ev.target.value as InContractKind })} options={(isNew ? editableKinds : KINDS.filter((k) => editableKinds.includes(k) || k === e.kind)).map((k) => ({ value: k, label: IN_KIND[k].label }))} /></FormField>
+          <FormField label="Loại hợp đồng" required><Select value={e.kind} onChange={(ev) => set({ kind: ev.target.value as InContractKind })} options={(isNew ? editableKinds : sideKinds.filter((k) => editableKinds.includes(k) || k === e.kind)).map((k) => ({ value: k, label: IN_KIND[k].label }))} /></FormField>
           <FormField label="Mã quản lý" hint="Tự sinh theo dự án và loại hợp đồng"><Input value={e.code} readOnly className="bg-slate-50 font-semibold" /></FormField>
           <FormField label={e.kind === "thau_phu" || e.kind === "nhan_cong" ? "Thầu phụ / tổ nhân công" : "Nhà cung cấp"} required className="sm:col-span-2" hint="Chọn từ danh mục NCC và thầu phụ (Tài chính kế toán → Công nợ thầu phụ, NCC)">
             <Select value={e.supplierId} placeholder="— Chọn từ danh mục —" onChange={(ev) => set({ supplierId: ev.target.value })} options={sups.map((s) => ({ value: s.id, label: `${s.code} – ${s.name}` }))} />
