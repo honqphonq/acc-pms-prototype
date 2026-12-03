@@ -106,7 +106,8 @@ export default function ProjectDetailPage() {
               <dt className="text-slate-500">Đơn vị thực hiện</dt><dd className="text-slate-800">{unit?.name ?? "—"}</dd>
               <dt className="text-slate-500">Hợp đồng</dt><dd className="text-slate-800">HĐ số {project.contractNo} ngày {fmtDate(project.contractDate)}{db.contracts.filter((c) => c.projectId === project.id && c.kind === "phu_luc").length ? ` · ${db.contracts.filter((c) => c.projectId === project.id && c.kind === "phu_luc").length} phụ lục` : ""}</dd>
               <dt className="text-slate-500">Thời gian thực hiện</dt><dd className="font-medium text-slate-800">{fmtDate(project.startDate)} – {fmtDate(project.endDate)} · {project.status === "hoan_thanh" ? "đã hoàn thành" : `còn lại ${s.daysLeft} ngày`}</dd>
-              <dt className="text-slate-500">Loại · Địa điểm</dt><dd className="text-slate-800">{CATEGORY_LABELS[project.category]} · {project.location}</dd>
+              <dt className="text-slate-500">Loại công trình</dt><dd className="text-slate-800">{CATEGORY_LABELS[project.category]}</dd>
+              <dt className="text-slate-500">Địa điểm</dt><dd className="text-slate-800">{project.location}</dd>
               <dt className="self-center text-slate-500">Người thực hiện</dt><dd><AvatarGroup userIds={project.memberIds} max={8} /></dd>
             </dl>
           </div>
