@@ -581,35 +581,6 @@ export interface SiteStaff {
   atldCardExpiry?: string | null;
 }
 
-/** Checklist công tác chuẩn bị ATVSLĐ trước thi công */
-export interface SafetyPrepItem {
-  id: ID;
-  projectId: ID;
-  key: string;
-  name: string;
-  needOwnerApproval: boolean; // cần Chủ đầu tư phê duyệt
-  assigneeId: ID;
-  deadline: string;
-  status: "chua" | "dang" | "cho_cdt" | "xong";
-  doneDate: string | null;
-  files: Attachment[];
-  note: string;
-}
-
-/** Biên bản kiểm tra an toàn hiện trường */
-export interface SafetyInspection {
-  id: ID;
-  code: string;
-  projectId: ID;
-  date: string;
-  inspectorId: ID;
-  area: string;
-  kind: "hang_ngay" | "dot_xuat";
-  items: { key: string; label: string; ok: boolean; note: string }[];
-  photos: Attachment[];
-  note: string;
-  createdAt: string;
-}
 export type StaffDocKey = "cccd" | "syll" | "ksk" | "the_at" | "hdld" | "chung_chi" | "bao_hiem";
 
 export interface DocFolder {
@@ -900,8 +871,6 @@ export interface Database {
   estimates: Estimate[];
   debts: Debt[];
   valuePeriods: ValuePeriod[];
-  safetyPrep: SafetyPrepItem[];
-  safetyInspections: SafetyInspection[];
 }
 
 export type CollectionKey = keyof Database;

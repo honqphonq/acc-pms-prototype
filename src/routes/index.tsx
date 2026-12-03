@@ -31,7 +31,6 @@ const NotFound = lazy(() => import("@/pages/admin/NotFoundPage"));
 const Methods = lazy(() => import("@/pages/construction/MethodsPage"));
 const Staff = lazy(() => import("@/pages/construction/StaffPage"));
 const Documents = lazy(() => import("@/pages/construction/DocumentsPage"));
-const Safety = lazy(() => import("@/pages/construction/SafetyPage"));
 const Operators = lazy(() => import("@/pages/equipment/OperatorsPage"));
 const Repairs = lazy(() => import("@/pages/equipment/RepairsPage"));
 const Disposal = lazy(() => import("@/pages/equipment/DisposalPage"));
@@ -73,7 +72,6 @@ export function AppRoutes() {
         <Route path="construction/methods" element={<S><Methods /></S>} />
         <Route path="construction/staff" element={<S><Staff /></S>} />
         <Route path="construction/documents" element={<S><Documents /></S>} />
-        <Route path="construction/safety" element={<S><Safety /></S>} />
         <Route path="construction/value-report" element={<Navigate to="/finance/value" replace />} />
         <Route path="materials" element={<Navigate to="/materials/stock" replace />} />
         <Route path="materials/stock" element={<S><StockHub /></S>} />

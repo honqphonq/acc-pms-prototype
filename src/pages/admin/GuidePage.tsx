@@ -59,7 +59,6 @@ const SCENARIOS: Scenario[] = [
       { text: "Phương án TCTC: mở phương án → Tải bản mới (bản cũ tự lưu) · góp ý · thêm người theo dõi · lịch sử hoạt động", to: "/construction/methods" },
       { text: "Hồ sơ thi công: thư mục nhiều cấp, tải lên tài liệu", to: "/construction/documents" },
       { text: "Nhân sự thi công: 2 tab Nhân sự TCT / Nhân sự nhà thầu phụ, lọc theo loại chức danh, giấy tờ Có / Không", to: "/construction/staff" },
-      { text: "An toàn vệ sinh lao động: checklist chuẩn bị trước thi công, checklist đầu vào từng nhân sự (thẻ chính thức / thẻ tạm), máy thiết bị (YCNN không kiểm định → không được đưa vào), kiểm tra hiện trường – lỗi lặp lần 3 đề xuất dừng thi công", to: "/construction/safety" },
     ],
   },
   {
