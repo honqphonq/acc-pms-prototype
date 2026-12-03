@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { AlertTriangle, Camera, ImagePlus, Plus, Trash2, X } from "lucide-react";
+import { AlertTriangle, Camera, Plus, Trash2, X } from "lucide-react";
 import { NumberInput } from "@/components/ui/number-input";
 import { StatusBadge } from "@/components/common/StatusBadge";
 import { readFiles } from "@/components/common/Attachments";
@@ -7,13 +7,12 @@ import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Badge } from "@/components/ui/badge";
 import { FormField, FormSection } from "@/components/common/FormField";
 import { SitePhoto } from "@/components/common/SitePhoto";
 import { useDb } from "@/hooks/useDb";
 import { useAuth } from "@/hooks/useAuth";
 import { addConstructionLog, updateConstructionLog, updateTask } from "@/services/actions";
-import { PHOTO_LABELS, TASK_STATUS } from "@/utils/constants";
+import { TASK_STATUS } from "@/utils/constants";
 import { DEMO_TODAY } from "@/utils/date";
 import { fmtNumber } from "@/utils/format";
 import { cn } from "@/utils/cn";
@@ -27,6 +26,7 @@ export const n1 = (v: number) => v.toLocaleString("vi-VN", { minimumFractionDigi
  * Cập nhật kết quả hằng ngày: mỗi lần lưu là một bản ghi (ngày, khối lượng, nội dung, nhân công, ảnh).
  * Khối lượng được cộng dồn; trạng thái, ngày bắt đầu / kết thúc thực tế tự tính theo lịch sử.
  */
+const SAMPLE_PHOTOS = ["assets/site/ct-01.jpg", "assets/site/ct-02.jpg", "assets/site/ct-03.jpg"];
 const LABOR_TYPES: { role: string; grade: string }[] = [
   { role: "Thợ chính", grade: "3,5/7" }, { role: "Phụ hồ", grade: "2/7" }, { role: "Thợ bê tông", grade: "3,5/7" }, { role: "Thợ cốt thép", grade: "3/7" }, { role: "Thợ vận hành", grade: "3/7" },
 ];
@@ -266,10 +266,10 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
               <input type="file" accept="image/*" capture="environment" multiple className="hidden" onChange={async (e) => { const a = await readFiles(e.target.files); e.target.value = ""; setPhotos([...photos, ...a.map((x) => x.url ?? "site")]); }} />
             </label>
             <div className="mt-3 text-[11px] font-medium text-slate-500">Hoặc chọn ảnh hiện trường mẫu:</div>
-            <div className="mt-1.5 flex flex-wrap gap-1.5">
-              {Object.keys(PHOTO_LABELS).map((k) => (
-                <button key={k} onClick={() => setPhotos([...photos, k])}>
-                  <Badge tone="outline" className="cursor-pointer hover:border-primary hover:text-primary"><ImagePlus className="h-3 w-3" />{PHOTO_LABELS[k]}</Badge>
+            <div className="mt-1.5 grid grid-cols-3 gap-1.5">
+              {SAMPLE_PHOTOS.map((k) => (
+                <button key={k} onClick={() => setPhotos([...photos, k])} className="overflow-hidden rounded-md ring-primary hover:ring-2" aria-label="Chọn ảnh mẫu">
+                  <SitePhoto kind={k} caption={false} />
                 </button>
               ))}
             </div>
