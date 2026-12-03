@@ -125,7 +125,7 @@ export default function TaskDetailPage() {
           const out: ActivityItem[] = [{
             id: l.id, at: `${l.date}T17:00`, userId: l.reporterId,
             text: <>cập nhật khối lượng <b className="text-slate-800">+{fmtNumber(l.qty)} {task.unit}</b> (lũy kế {fmtNumber(c)} {task.unit}{pctTxt}){l.status === "nhap" && <Badge className="ml-1">Nháp</Badge>}</>,
-            extra: (l.content || l.photos.length > 0) && <div className={cn("rounded-md bg-slate-50 px-2.5 py-1.5 text-[12.5px] text-slate-600", editLog === l.id && "ring-2 ring-sky-300")}>{l.content}{logSummary(l) && <div className="mt-1 text-[11.5px] text-slate-500">{logSummary(l)}</div>}{l.photos.length > 0 && <div className="mt-1.5 flex gap-1">{l.photos.slice(0, 4).map((ph, k) => <SitePhoto key={k} kind={ph} caption={false} className="h-10 w-14" />)}</div>}</div>,
+            extra: <div className={cn("rounded-md bg-slate-50 px-3 py-2 text-[12.5px] text-slate-600", editLog === l.id && "ring-2 ring-sky-300")}><LogDetail log={l} /></div>,
             actions: <>
               {l.status === "da_gui" && can("log.confirm") && <Button size="xs" variant="success" onClick={() => { run(confirmLog, l.id, user!.id); toast.success("Đã xác nhận kết quả"); }}><CheckCircle2 /> Xác nhận</Button>}
               {(can("progress.update") || isAssignee) && <>
@@ -155,17 +155,49 @@ export default function TaskDetailPage() {
 }
 
 /** Tóm tắt nhật ký: thời tiết, vật liệu, nhân công, máy */
-function logSummary(l: ConstructionLog) {
-  const parts: string[] = [];
-  const w = (lbl: string, x?: { cond: string; temp: string }) => (x && (x.cond || x.temp) ? `${lbl} ${[x.cond, x.temp && `${x.temp}°C`].filter(Boolean).join(" ")}` : "");
-  const ws = [w("Sáng", l.weatherAm), w("Chiều", l.weatherPm)].filter(Boolean);
-  if (ws.length) parts.push(ws.join(", "));
-  if (l.materials?.length) parts.push(`${l.materials.length} vật liệu`);
+/** Chi tiết nhật ký hiển thị ngay trong lịch sử: thời tiết, vật liệu, nhân công, máy, ảnh */
+function LogDetail({ log: l }: { log: ConstructionLog }) {
+  const { db } = useDb();
+  const w = (x?: { cond: string; temp: string }) => (x && (x.cond || x.temp) ? [x.cond, x.temp && `${x.temp}°C`].filter(Boolean).join(" · ") : "—");
+  const hasW = l.weatherAm || l.weatherPm;
+  const mats = l.materials ?? [];
+  const machines = l.machines ?? [];
   const cong = l.labor.reduce((s, x) => s + x.workdays, 0);
-  if (cong) parts.push(`${fmtNumber(cong)} công`);
-  if (l.machines?.length) parts.push(`${l.machines.length} máy (${fmtNumber(l.machines.reduce((s, m) => s + m.qty, 0))} ca)`);
-  if (l.voucherCode) parts.push(`phiếu xuất ${l.voucherCode}`);
-  return parts.join(" · ");
+  const box = "min-w-0 rounded-md border border-slate-200 bg-white";
+  const head = "flex items-center justify-between border-b border-slate-100 px-2.5 py-1.5 text-[11px] font-semibold uppercase tracking-wide text-slate-500";
+  const td = "px-2.5 py-1 align-top";
+  return (
+    <div className="space-y-2">
+      {l.content && <div className="text-[13px] text-slate-700">{l.content}</div>}
+      {hasW && <div className="text-[12px] text-slate-500"><span className="font-medium text-slate-600">Thời tiết:</span> Sáng {w(l.weatherAm)} <span className="mx-1 text-slate-300">|</span> Chiều {w(l.weatherPm)}</div>}
+      {(mats.length > 0 || l.labor.length > 0 || machines.length > 0) && (
+        <div className="grid gap-2 lg:grid-cols-3">
+          <div className={box}>
+            <div className={head}><span>Vật liệu ({mats.length})</span>{l.voucherCode && <span className="font-medium normal-case tracking-normal text-slate-400">{l.voucherCode}</span>}</div>
+            <table className="w-full text-[12.5px]"><tbody>
+              {mats.map((m, i) => { const mt = db.materials.find((x) => x.id === m.materialId); return <tr key={i} className="border-t border-slate-50 first:border-0"><td className={td}>{mt?.name ?? "—"}</td><td className={cn(td, "tabular whitespace-nowrap text-right font-medium text-slate-800")}>{fmtNumber(m.qty)} {m.unit}</td></tr>; })}
+              {!mats.length && <tr><td className={cn(td, "text-slate-400")}>Không có</td></tr>}
+            </tbody></table>
+          </div>
+          <div className={box}>
+            <div className={head}><span>Nhân công ({l.labor.length})</span><span className="font-medium normal-case tracking-normal text-slate-400">{fmtNumber(cong)} công</span></div>
+            <table className="w-full text-[12.5px]"><tbody>
+              {l.labor.map((x, i) => <tr key={i} className="border-t border-slate-50 first:border-0"><td className={td}>{x.role} {x.grade}</td><td className={cn(td, "whitespace-nowrap text-slate-400")}>{x.from ?? "07:00"}–{x.to ?? "17:00"}</td><td className={cn(td, "tabular whitespace-nowrap text-right font-medium text-slate-800")}>{fmtNumber(x.workdays)} công</td></tr>)}
+              {!l.labor.length && <tr><td className={cn(td, "text-slate-400")}>Không có</td></tr>}
+            </tbody></table>
+          </div>
+          <div className={box}>
+            <div className={head}><span>Máy thi công ({machines.length})</span></div>
+            <table className="w-full text-[12.5px]"><tbody>
+              {machines.map((m, i) => { const e = db.equipment.find((x) => x.id === m.equipmentId); return <tr key={i} className="border-t border-slate-50 first:border-0"><td className={td}>{e?.name ?? "—"}<div className="text-[11px] text-slate-400">{e?.code}</div></td><td className={cn(td, "whitespace-nowrap text-slate-400")}>{m.from}–{m.to}</td><td className={cn(td, "tabular whitespace-nowrap text-right font-medium text-slate-800")}>{fmtNumber(m.qty)} {m.unit}</td></tr>; })}
+              {!machines.length && <tr><td className={cn(td, "text-slate-400")}>Không có</td></tr>}
+            </tbody></table>
+          </div>
+        </div>
+      )}
+      {l.photos.length > 0 && <div className="flex flex-wrap gap-1.5">{l.photos.map((ph, k) => <SitePhoto key={k} kind={ph} caption={false} className="h-20 w-28" />)}</div>}
+    </div>
+  );
 }
 
 /** Liên kết công việc (FS/SS) */
