@@ -756,6 +756,14 @@
         "qty": 1,
         "unit": "ca"
       }
+    ],
+    "comments": [
+      {
+        "id": "cm-dm-3",
+        "userId": "u04",
+        "at": "2026-08-28T18:10",
+        "text": "Ngày mai tăng thêm 1 máy lu để kịp tiến độ."
+      }
     ]
   },
   {
@@ -830,6 +838,20 @@
         "to": "17:00",
         "qty": 1,
         "unit": "ca"
+      }
+    ],
+    "comments": [
+      {
+        "id": "cm-dm-1",
+        "userId": "u04",
+        "at": "2026-09-04T17:40",
+        "text": "Kiểm tra lại cao độ đoạn cuối trước khi nghiệm thu nhé."
+      },
+      {
+        "id": "cm-dm-2",
+        "userId": "u06",
+        "at": "2026-09-04T18:05",
+        "text": "Đã kiểm tra, cao độ đạt. Gửi anh biên bản sau."
       }
     ]
   },

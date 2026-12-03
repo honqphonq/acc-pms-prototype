@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { AlertTriangle, Camera, Plus, Trash2, X } from "lucide-react";
 import { NumberInput } from "@/components/ui/number-input";
-import { StatusBadge } from "@/components/common/StatusBadge";
 import { readFiles } from "@/components/common/Attachments";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
@@ -12,11 +11,11 @@ import { SitePhoto } from "@/components/common/SitePhoto";
 import { useDb } from "@/hooks/useDb";
 import { useAuth } from "@/hooks/useAuth";
 import { addConstructionLog, updateConstructionLog, updateTask } from "@/services/actions";
-import { TASK_STATUS } from "@/utils/constants";
+
 import { DEMO_TODAY } from "@/utils/date";
 import { fmtNumber } from "@/utils/format";
 import { cn } from "@/utils/cn";
-import type { LaborLine, LogMachineLine, LogMaterialLine, TaskStatus, WeatherPart } from "@/types";
+import type { LaborLine, LogMachineLine, LogMaterialLine, WeatherPart } from "@/types";
 import { Select } from "@/components/ui/select";
 import { getStockRows } from "@/services/selectors";
 
@@ -81,7 +80,6 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
   const pctBefore = contract ? Math.min(1, before / contract) : 0;
   const pctAfter = contract ? Math.min(1, after / contract) : 0;
   const over = contract > 0 && after > contract ? Math.round((after - contract) * 100) / 100 : 0;
-  const autoStatus: TaskStatus = contract && after >= contract ? "hoan_thanh" : after > 0 ? "dang_thuc_hien" : "chua_thuc_hien";
   const canEdit = can("progress.update") || !!allowEdit;
 
   // danh mục lấy từ phần mềm: vật tư tồn kho dự án, máy đang ở dự án
@@ -126,7 +124,7 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
         <div className="min-w-0 space-y-3">
 
           {(
-            <FormSection title={editing ? `Sửa nhật ký ngày ${editing.date.split("-").reverse().join("/")}` : "Khối lượng"} right={<span className="flex items-center gap-2 text-[12px] text-slate-500">Trạng thái sau khi lưu: <StatusBadge map={TASK_STATUS} value={autoStatus} /></span>}>
+            <FormSection title={editing ? `Sửa nhật ký ngày ${editing.date.split("-").reverse().join("/")}` : "Khối lượng"}>
               <div className="grid gap-3 sm:grid-cols-3">
                 <FormField label="Ngày nhật ký" required><Input type="date" value={date} max={DEMO_TODAY} disabled={!canEdit} onChange={(e) => { setDate(e.target.value); setError(""); }} /></FormField>
                 <FormField label="Khối lượng thực hiện trong ngày" required error={error}>

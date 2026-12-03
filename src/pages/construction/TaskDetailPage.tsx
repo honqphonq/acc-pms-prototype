@@ -20,7 +20,6 @@ import { n1, p1 } from "./TaskUpdateForm";
 import { TaskFormDialog } from "./TaskFormDialog";
 import { confirmLog, deleteLog, deleteTask, duplicateTask } from "@/services/actions";
 import { TaskProgressDialog } from "./TaskProgressDialog";
-import { cn } from "@/utils/cn";
 import { DEMO_TODAY } from "@/utils/date";
 import { taskActualPct, taskHealth, taskPlannedPct, TASK_HEALTH_LABEL } from "@/services/selectors";
 import { TASK_STATUS } from "@/utils/constants";
@@ -124,15 +123,8 @@ export default function TaskDetailPage() {
           const out: ActivityItem[] = [{
             id: l.id, at: `${l.date}T17:00`, userId: l.reporterId,
             text: <>cập nhật khối lượng <b className="text-slate-800">+{fmtNumber(l.qty)} {task.unit}</b> (lũy kế {fmtNumber(c)} {task.unit}{pctTxt}){l.status === "nhap" && <Badge className="ml-1">Nháp</Badge>}</>,
-            extra: l.content && <div className={cn("rounded-md bg-slate-50 px-2.5 py-1.5 text-[12.5px] text-slate-600", editLog === l.id && "ring-2 ring-sky-300")}>{l.content}</div>,
-            actions: <>
-              {l.status === "da_gui" && can("log.confirm") && <Button size="xs" variant="success" onClick={() => { run(confirmLog, l.id, user!.id); toast.success("Đã xác nhận kết quả"); }}><CheckCircle2 /> Xác nhận</Button>}
-              {(can("progress.update") || isAssignee) && <>
-                <Button size="icon-sm" variant="ghost" aria-label="Sửa" className="text-slate-400 opacity-0 group-hover:opacity-100" onClick={() => { setEditLog(l.id); setDiary(true); }}><Pencil /></Button>
-                <Button size="icon-sm" variant="ghost" aria-label="Xóa" className="text-slate-400 opacity-0 hover:text-rose-600 group-hover:opacity-100" onClick={async () => { if (await confirm({ title: `Xóa bản ghi ngày ${fmtDate(l.date)}?`, description: "Lũy kế, tiến độ và trạng thái công việc sẽ được tính lại.", destructive: true, confirmText: "Xóa" })) { run(deleteLog, l.id); if (editLog === l.id) setEditLog(null); toast.success("Đã xóa bản ghi"); } }}><Trash2 /></Button>
-              </>}
-            </>,
           }];
+          (l.comments ?? []).forEach((cm) => out.push({ id: cm.id, at: cm.at, userId: cm.userId, text: <>bình luận nhật ký ngày {fmtDate(l.date)}</> }));
           if (l.status === "da_xac_nhan" && l.confirmedById) out.push({ id: `${l.id}-c`, at: `${l.date}T18:30`, userId: l.confirmedById, text: <>xác nhận kết quả ngày {fmtDate(l.date)}</> });
           return out;
         });
@@ -140,14 +132,16 @@ export default function TaskDetailPage() {
         if (task.actualEnd && a >= 1) items.push({ id: "end", at: `${task.actualEnd}T19:00`, userId: task.assigneeId, text: <>hoàn thành 100% khối lượng công việc</> });
         return (
           <>
-          <LogView task={task} logs={logs} cum={cum} actions={(l) => <>
+          <LogView task={task} logs={logs} cum={cum}
+            history={<ActivityLog items={items} empty="Chưa có hoạt động." />}
+            historyRight={task.actualQty > task.contractQty && task.contractQty > 0 ? <Badge tone="warning">Phát sinh {fmtNumber(task.actualQty - task.contractQty)} {task.unit}</Badge> : undefined}
+            actions={(l) => <>
             {l.status === "da_gui" && can("log.confirm") && <Button size="sm" variant="success" onClick={() => { run(confirmLog, l.id, user!.id); toast.success("Đã xác nhận nhật ký"); }}><CheckCircle2 /> Xác nhận</Button>}
-            {(can("progress.update") || isAssignee) && <Button size="sm" variant="outline" onClick={() => { setEditLog(l.id); setDiary(true); }}><Pencil /> Sửa</Button>}
+            {(can("progress.update") || isAssignee) && <>
+              <Button size="sm" variant="outline" onClick={() => { setEditLog(l.id); setDiary(true); }}><Pencil /> Sửa</Button>
+              <Button size="icon-sm" variant="outline" aria-label="Xóa nhật ký" className="text-slate-500 hover:text-rose-600" onClick={async () => { if (await confirm({ title: `Xóa nhật ký ngày ${fmtDate(l.date)}?`, description: "Lũy kế, tiến độ và trạng thái công việc sẽ được tính lại.", destructive: true, confirmText: "Xóa" })) { run(deleteLog, l.id); if (editLog === l.id) setEditLog(null); toast.success("Đã xóa nhật ký"); } }}><Trash2 /></Button>
+            </>}
           </>} />
-          <Card>
-            <CardHeader><CardTitle>Lịch sử hoạt động</CardTitle>{task.actualQty > task.contractQty && task.contractQty > 0 && <Badge tone="warning">Khối lượng phát sinh: {fmtNumber(task.actualQty - task.contractQty)} {task.unit}</Badge>}</CardHeader>
-            <CardContent><ActivityLog items={items} empty="Chưa có nhật ký thi công." /></CardContent>
-          </Card>
           </>
         );
       })()}

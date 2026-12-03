@@ -246,6 +246,17 @@ export function updateConstructionLog(db: Database, id: ID, changes: Partial<Con
   if (!log) return db;
   return recomputeTask(syncLogLinks(patch(db, "constructionLogs", id, changes), id), log.taskId);
 }
+/** Bình luận trên nhật ký thi công → báo người lập nhật ký, CHT, người theo dõi công việc */
+export function addLogComment(db: Database, logId: ID, userId: ID, text: string): Database {
+  const l = db.constructionLogs.find((x) => x.id === logId);
+  if (!l) return db;
+  const at = `${DEMO_TODAY}T${new Date().toTimeString().slice(0, 8)}`;
+  db = patch(db, "constructionLogs", logId, { comments: [...(l.comments ?? []), { id: genId("cm"), userId, at, text }] });
+  const t = db.constructionPlans.find((x) => x.id === l.taskId);
+  const p = db.projects.find((x) => x.id === l.projectId);
+  const who = db.users.find((u) => u.id === userId)?.name ?? "";
+  return pushNotification(db, { type: "task", severity: "info", title: "Bình luận nhật ký thi công", message: `${who} bình luận nhật ký ngày ${l.date.split("-").reverse().join("/")} – ${t?.code ?? ""} ${t?.name ?? ""}: ${text.slice(0, 80)}`, projectId: l.projectId, link: `/construction/plan/${l.projectId}/task/${l.taskId}`, to: [l.reporterId, p?.commanderId ?? "", ...(t?.watcherIds ?? [])], from: userId });
+}
 export const confirmLog = (db: Database, id: ID, byId: ID) => syncLogLinks(patch(db, "constructionLogs", id, { status: "da_xac_nhan", confirmedById: byId }), id);
 export function deleteLog(db: Database, id: ID): Database {
   const log = db.constructionLogs.find((l) => l.id === id);

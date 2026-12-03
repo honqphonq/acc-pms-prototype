@@ -1,5 +1,10 @@
 import { useEffect, useState } from "react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, MessageSquare, Send } from "lucide-react";
+import { Textarea } from "@/components/ui/textarea";
+import { Avatar } from "@/components/common/UserAvatar";
+import { useAuth } from "@/hooks/useAuth";
+import { addLogComment } from "@/services/actions";
+import { fmtDateTime } from "@/utils/format";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -17,8 +22,10 @@ const STATUS: Record<ConstructionLog["status"], { label: string; tone: "success"
 };
 
 /** Xem nhật ký thi công theo ngày – cùng bố cục với hộp thoại nhập nhật ký (chỉ xem) */
-export function LogView({ task, logs, cum, actions }: { task: PlanTask; logs: ConstructionLog[]; cum: Map<string, number>; actions?: (l: ConstructionLog) => React.ReactNode }) {
-  const { db } = useDb();
+export function LogView({ task, logs, cum, actions, history, historyRight }: { task: PlanTask; logs: ConstructionLog[]; cum: Map<string, number>; actions?: (l: ConstructionLog) => React.ReactNode; history?: React.ReactNode; historyRight?: React.ReactNode }) {
+  const { db, run } = useDb();
+  const { user } = useAuth();
+  const [text, setText] = useState("");
   const sorted = [...logs].sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
   const [id, setId] = useState(sorted[0]?.id ?? "");
   useEffect(() => { if (!sorted.some((l) => l.id === id)) setId(sorted[0]?.id ?? ""); }, [sorted, id]);
@@ -40,6 +47,7 @@ export function LogView({ task, logs, cum, actions }: { task: PlanTask; logs: Co
   );
   if (!l) return <Card className="overflow-hidden">{head}<div className="px-5 py-8 text-center text-[13px] text-slate-400">Chưa có nhật ký thi công.</div></Card>;
 
+  const send = () => { if (!text.trim() || !user) return; run(addLogComment, l.id, user.id, text.trim()); setText(""); };
   const c = cum.get(l.id) ?? 0;
   const pct = task.contractQty ? Math.min(1, c / task.contractQty) : 0;
   const reporter = db.users.find((u) => u.id === l.reporterId)?.name ?? "—";
@@ -54,6 +62,7 @@ export function LogView({ task, logs, cum, actions }: { task: PlanTask; logs: Co
   const empty = (n: number, t: string) => <tr><td colSpan={n} className="border-t border-slate-100 py-3 text-center text-[12.5px] text-slate-400">{t}</td></tr>;
 
   return (
+    <>
     <Card className="overflow-hidden">
       {head}
       <div className="grid gap-4 bg-slate-50/60 p-5 lg:grid-cols-[1fr_280px]">
@@ -103,7 +112,7 @@ export function LogView({ task, logs, cum, actions }: { task: PlanTask; logs: Co
           </FormSection>
         </div>
 
-        <div className="space-y-4">
+        <div className="flex flex-col gap-4">
           <FormSection title="Thời tiết" className="h-fit">
             <div className="space-y-3">
               {([["Sáng", l.weatherAm], ["Chiều", l.weatherPm]] as const).map(([lbl, w]) => (
@@ -117,8 +126,38 @@ export function LogView({ task, logs, cum, actions }: { task: PlanTask; logs: Co
           <FormSection title={`Hình ảnh thi công (${l.photos.length})`} className="h-fit">
             {l.photos.length ? <div className="grid grid-cols-2 gap-2">{l.photos.map((p, k) => <a key={k} href={p.startsWith("assets/") ? `${import.meta.env.BASE_URL}${p}` : undefined} target="_blank" rel="noreferrer"><SitePhoto kind={p} caption={false} /></a>)}</div> : <div className="text-[12.5px] text-slate-400">Không có ảnh</div>}
           </FormSection>
+          {history && (
+            <section className="relative min-w-0 rounded-lg border border-slate-200 bg-white p-4 lg:min-h-[260px] lg:flex-1">
+              <div className="mb-3 flex items-center justify-between gap-2"><h4 className="text-[12px] font-semibold uppercase tracking-wide text-slate-600">Lịch sử hoạt động</h4>{historyRight}</div>
+              <div className="max-h-[420px] overflow-y-auto pr-1 lg:absolute lg:inset-x-4 lg:bottom-4 lg:top-11 lg:max-h-none">{history}</div>
+            </section>
+          )}
         </div>
       </div>
     </Card>
+    <Card className="overflow-hidden">
+      <div className="flex items-center justify-between gap-3 border-b px-5 py-3">
+        <div className="flex items-center gap-1.5 text-[13px] font-semibold uppercase tracking-wide text-slate-700"><MessageSquare className="h-4 w-4" /> Bình luận ({l.comments?.length ?? 0})</div>
+        <span className="text-[12px] text-slate-500">Nhật ký ngày {dmy(l.date)}</span>
+      </div>
+      <div className="px-5 py-4">
+        <div className="space-y-3">
+          {(l.comments ?? []).map((c) => {
+            const u = db.users.find((x) => x.id === c.userId);
+            return (
+              <div key={c.id} className="flex gap-2.5">
+                <Avatar name={u?.name ?? "?"} size="sm" />
+                <div className="min-w-0 flex-1 rounded-lg bg-slate-50 px-3 py-2"><div className="text-[12px]"><b className="text-slate-800">{u?.name}</b> <span className="text-slate-400">· {fmtDateTime(c.at)}</span></div><div className="whitespace-pre-line text-[13.5px] text-slate-700">{c.text}</div></div>
+              </div>
+            );
+          })}
+        </div>
+        <div className={cn("flex items-end gap-2", l.comments?.length && "mt-4")}>
+          <Textarea rows={2} value={text} onChange={(e) => setText(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(); } }} placeholder="Viết bình luận… (Enter để gửi)" />
+          <Button size="icon" onClick={send} aria-label="Gửi"><Send /></Button>
+        </div>
+      </div>
+    </Card>
+    </>
   );
 }

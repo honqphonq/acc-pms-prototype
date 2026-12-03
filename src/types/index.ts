@@ -202,6 +202,7 @@ export interface ConstructionLog {
   weatherPm?: WeatherPart;
   /** phiếu xuất kho sinh từ phần vật liệu của nhật ký */
   voucherCode?: string;
+  comments?: DirectiveComment[];
 }
 
 export interface Material {
