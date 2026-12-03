@@ -30,8 +30,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -73,7 +73,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -115,8 +115,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -190,7 +189,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -264,8 +263,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -339,7 +338,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -413,8 +414,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -488,7 +488,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -562,8 +564,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -637,7 +639,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -711,8 +713,9 @@
       }
     ],
     "photos": [
+      "assets/site/ct-01.jpg",
       "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -786,7 +789,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-03.jpg",
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -860,8 +864,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -935,6 +939,7 @@
       }
     ],
     "photos": [
+      "assets/site/ct-05.jpg",
       "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
@@ -1009,8 +1014,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -1084,6 +1088,7 @@
       }
     ],
     "photos": [
+      "assets/site/ct-03.jpg",
       "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
@@ -1158,8 +1163,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -1233,7 +1237,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -1307,8 +1311,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -1382,7 +1386,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-03.jpg",
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -1457,7 +1463,7 @@
     ],
     "photos": [
       "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -1531,7 +1537,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -1605,8 +1612,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -1694,7 +1700,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -1782,8 +1789,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -1871,7 +1878,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -1959,8 +1967,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -2048,7 +2055,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-03.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -2136,8 +2145,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -2225,7 +2235,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-03.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -2313,8 +2324,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -2410,7 +2422,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -2498,8 +2510,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -2573,7 +2586,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -2647,8 +2661,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-03.jpg",
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -2722,7 +2737,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -2796,8 +2811,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -2871,7 +2886,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -2945,8 +2960,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -3020,7 +3034,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -3094,8 +3109,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -3169,7 +3185,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -3243,8 +3260,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -3318,7 +3335,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -3392,8 +3410,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -3467,6 +3485,7 @@
       }
     ],
     "photos": [
+      "assets/site/ct-02.jpg",
       "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
@@ -3542,7 +3561,7 @@
     ],
     "photos": [
       "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -3630,7 +3649,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -3718,8 +3738,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-03.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -3895,8 +3915,9 @@
       }
     ],
     "photos": [
+      "assets/site/ct-05.jpg",
       "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -3984,7 +4005,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -4072,8 +4094,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -4161,7 +4182,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -4249,8 +4272,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -4338,7 +4360,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -4412,8 +4436,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -4487,7 +4511,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -4561,8 +4585,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -4636,7 +4659,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -4710,8 +4733,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -4785,7 +4808,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -4859,8 +4883,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -4934,7 +4957,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-03.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -5008,8 +5033,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -5083,7 +5108,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -5171,8 +5196,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -5348,8 +5374,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -5437,7 +5462,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -5525,8 +5551,9 @@
       }
     ],
     "photos": [
+      "assets/site/ct-06.jpg",
       "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -5614,6 +5641,7 @@
       }
     ],
     "photos": [
+      "assets/site/ct-05.jpg",
       "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
@@ -5702,8 +5730,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -5777,7 +5805,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -5851,7 +5879,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
+      "assets/site/ct-06.jpg",
       "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
@@ -5926,7 +5954,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -6000,8 +6029,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-03.jpg",
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -6043,7 +6072,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -6117,8 +6147,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -6192,7 +6222,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -6267,7 +6298,8 @@
     ],
     "photos": [
       "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -6341,7 +6373,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -6415,8 +6448,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -6490,6 +6523,7 @@
       }
     ],
     "photos": [
+      "assets/site/ct-04.jpg",
       "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
@@ -6713,8 +6747,9 @@
       }
     ],
     "photos": [
+      "assets/site/ct-02.jpg",
       "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -6788,6 +6823,8 @@
       }
     ],
     "photos": [
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-06.jpg",
       "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
@@ -6862,8 +6899,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-03.jpg",
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -6937,7 +6975,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -7025,7 +7063,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
+      "assets/site/ct-04.jpg",
       "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
@@ -7114,7 +7152,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-03.jpg",
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -7202,7 +7242,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-06.jpg",
       "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
@@ -7291,7 +7332,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -7379,8 +7421,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -7468,7 +7509,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -7542,8 +7585,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -7617,7 +7660,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -7691,8 +7735,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -7766,7 +7809,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -7840,7 +7884,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
+      "assets/site/ct-01.jpg",
       "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
@@ -7915,7 +7959,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-03.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -7989,8 +8034,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -8064,7 +8109,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -8138,8 +8184,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -8213,7 +8259,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -8287,8 +8335,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -8362,7 +8410,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -8436,8 +8484,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -8511,7 +8559,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -8585,8 +8634,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -8660,7 +8710,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -8734,8 +8785,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -8809,6 +8861,7 @@
       }
     ],
     "photos": [
+      "assets/site/ct-02.jpg",
       "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
@@ -8883,8 +8936,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -8958,7 +9010,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -9033,7 +9087,8 @@
     ],
     "photos": [
       "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -9107,7 +9162,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -9181,6 +9237,7 @@
       }
     ],
     "photos": [
+      "assets/site/ct-05.jpg",
       "assets/site/ct-02.jpg",
       "assets/site/ct-03.jpg"
     ],
@@ -9256,7 +9313,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -9331,7 +9389,8 @@
     ],
     "photos": [
       "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -9405,6 +9464,7 @@
       }
     ],
     "photos": [
+      "assets/site/ct-01.jpg",
       "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
@@ -9479,8 +9539,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -9554,7 +9615,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -9703,7 +9764,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",
@@ -9777,8 +9839,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -9852,7 +9913,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -9926,8 +9989,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-04.jpg",
+      "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -10001,7 +10065,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-02.jpg",
+      "assets/site/ct-03.jpg",
+      "assets/site/ct-05.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -10075,8 +10141,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -10150,6 +10215,7 @@
       }
     ],
     "photos": [
+      "assets/site/ct-01.jpg",
       "assets/site/ct-03.jpg"
     ],
     "weatherAm": {
@@ -10224,8 +10290,9 @@
       }
     ],
     "photos": [
+      "assets/site/ct-04.jpg",
       "assets/site/ct-01.jpg",
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -10299,7 +10366,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng",
@@ -10373,7 +10441,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
+      "assets/site/ct-05.jpg",
       "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
@@ -10448,7 +10516,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -10522,8 +10590,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Mưa nhỏ",
@@ -10597,7 +10664,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-03.jpg",
+      "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
       "cond": "Nhiều mây",
@@ -10671,7 +10739,7 @@
       }
     ],
     "photos": [
-      "assets/site/ct-01.jpg",
+      "assets/site/ct-03.jpg",
       "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
@@ -10760,7 +10828,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg"
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-03.jpg",
+      "assets/site/ct-04.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nhẹ",
@@ -10848,8 +10918,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg",
-      "assets/site/ct-01.jpg"
+      "assets/site/ct-05.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -10937,6 +11007,8 @@
       }
     ],
     "photos": [
+      "assets/site/ct-06.jpg",
+      "assets/site/ct-03.jpg",
       "assets/site/ct-01.jpg"
     ],
     "weatherAm": {
@@ -11025,8 +11097,8 @@
       }
     ],
     "photos": [
-      "assets/site/ct-02.jpg",
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-02.jpg"
     ],
     "weatherAm": {
       "cond": "Nắng nóng",
@@ -11114,7 +11186,9 @@
       }
     ],
     "photos": [
-      "assets/site/ct-03.jpg"
+      "assets/site/ct-01.jpg",
+      "assets/site/ct-03.jpg",
+      "assets/site/ct-06.jpg"
     ],
     "weatherAm": {
       "cond": "Âm u",

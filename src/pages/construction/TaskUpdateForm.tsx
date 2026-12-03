@@ -26,7 +26,7 @@ export const n1 = (v: number) => v.toLocaleString("vi-VN", { minimumFractionDigi
  * Cập nhật kết quả hằng ngày: mỗi lần lưu là một bản ghi (ngày, khối lượng, nội dung, nhân công, ảnh).
  * Khối lượng được cộng dồn; trạng thái, ngày bắt đầu / kết thúc thực tế tự tính theo lịch sử.
  */
-const SAMPLE_PHOTOS = ["assets/site/ct-01.jpg", "assets/site/ct-02.jpg", "assets/site/ct-03.jpg"];
+const SAMPLE_PHOTOS = [1, 2, 3, 4, 5, 6].map((i) => `assets/site/ct-0${i}.jpg`);
 const LABOR_TYPES: { role: string; grade: string }[] = [
   { role: "Thợ chính", grade: "3,5/7" }, { role: "Phụ hồ", grade: "2/7" }, { role: "Thợ bê tông", grade: "3,5/7" }, { role: "Thợ cốt thép", grade: "3/7" }, { role: "Thợ vận hành", grade: "3/7" },
 ];
