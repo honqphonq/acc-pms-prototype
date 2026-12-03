@@ -944,5 +944,33 @@
       }
     ],
     "note": ""
+  },
+  {
+    "id": "hd-p27",
+    "code": "1811/2026/HĐXD-ACV",
+    "kind": "hop_dong",
+    "projectId": "p27",
+    "parentId": null,
+    "title": "Hợp đồng thi công xây dựng – Sân đỗ Buôn Ma Thuột",
+    "signDate": "2026-11-05",
+    "value": 268400000000,
+    "startDate": "2026-12-01",
+    "endDate": "2027-11-30",
+    "files": [],
+    "note": ""
+  },
+  {
+    "id": "hd-p28",
+    "code": "0911/2026/HĐXD-ACV",
+    "kind": "hop_dong",
+    "projectId": "p28",
+    "parentId": null,
+    "title": "Hợp đồng thi công xây dựng – Nhà ga hàng hóa Phú Quốc",
+    "signDate": "2026-11-09",
+    "value": 196500000000,
+    "startDate": "2026-12-15",
+    "endDate": "2028-01-31",
+    "files": [],
+    "note": ""
   }
 ]

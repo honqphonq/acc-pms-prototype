@@ -9,9 +9,9 @@ import { cn } from "@/utils/cn";
 
 const ty = (v: number) => `${fmtNumber(v / 1e9, Math.abs(v) >= 1e11 ? 0 : 1)} tỷ`;
 
-export const FIN_COLORS = { contract: "#2563EB", output: "#8B5CF6", cost: "#F97316", accepted: "#16A34A" };
+export const FIN_COLORS = { contract: "#2563EB", output: "#8B5CF6", cost: "#F97316", accepted: "#16A34A", paid: "#0891B2" };
 
-interface Row { id: string; name: string; full: string; unit: string; contract: number; output: number; cost: number; accepted: number; profit: number }
+interface Row { id: string; name: string; full: string; unit: string; contract: number; output: number; cost: number; accepted: number; paid: number }
 
 function Tip({ active, payload }: { active?: boolean; payload?: { payload: Row }[] }) {
   if (!active || !payload?.length) return null;
@@ -26,11 +26,8 @@ function Tip({ active, payload }: { active?: boolean; payload?: { payload: Row }
         {line("Giá trị hợp đồng", d.contract, FIN_COLORS.contract)}
         {line("Sản lượng thi công", d.output, FIN_COLORS.output)}
         {line("Giá trị nghiệm thu", d.accepted, FIN_COLORS.accepted)}
-        {line("Chi phí đã giải ngân", d.cost, FIN_COLORS.cost)}
-      </div>
-      <div className="mt-1.5 flex justify-between border-t pt-1.5 text-slate-600">
-        <span>Nghiệm thu − chi phí</span>
-        <b className={cn("tabular", d.profit < 0 ? "text-rose-600" : "text-emerald-700")}>{d.profit >= 0 ? "Lãi " : "Lỗ "}{ty(Math.abs(d.profit))}</b>
+        {line("Đã thu từ CĐT", d.paid, FIN_COLORS.paid)}
+        {line("Tổng chi phí", d.cost, FIN_COLORS.cost)}
       </div>
     </div>
   );
@@ -38,17 +35,19 @@ function Tip({ active, payload }: { active?: boolean; payload?: { payload: Row }
 
 /**
  * Hợp đồng – Sản lượng – Nghiệm thu – Chi phí theo dự án (lũy kế từ khởi công đến nay):
- * sản lượng = khối lượng đã làm × đơn giá lấy từ dự toán; chi phí đã giải ngân = chi phí tập hợp.
+ * sản lượng = khối lượng đã làm × đơn giá lấy từ dự toán; đã thu từ CĐT = tạm ứng + thanh toán; tổng chi phí = chi phí tập hợp.
  */
 export function ContractCostAcceptance({ stats }: { stats: ProjectStats[] }) {
   const { db } = useDb();
-  const [sort, setSort] = useState<"profit" | "contract">("profit");
+  const [sort, setSort] = useState<"contract" | "name">("contract");
   const [unit, setUnit] = useState("");
+  const [pid, setPid] = useState("");
   const data: Row[] = stats
-    .filter((s) => !unit || s.project.unitId === unit)
-    .map((s) => ({ id: s.project.id, name: s.project.shortName, full: s.project.name, unit: s.project.unitId, contract: contractTotal(db, s.project.id), output: s.execValue, cost: s.cost, accepted: s.acceptedValue, profit: s.acceptedValue - s.cost }))
-    .sort((a, b) => (sort === "profit" ? b.profit - a.profit : b.contract - a.contract));
-  const width = Math.max(640, data.length * 118);
+    .filter((s) => (!unit || s.project.unitId === unit) && (!pid || s.project.id === pid))
+    .map((s) => ({ id: s.project.id, name: s.project.shortName, full: s.project.name, unit: s.project.unitId, contract: contractTotal(db, s.project.id), output: s.execValue, cost: s.cost, accepted: s.acceptedValue, paid: s.paidValue }))
+    .sort((a, b) => (sort === "name" ? a.name.localeCompare(b.name, "vi") : b.contract - a.contract));
+  const projOpts = stats.filter((s) => !unit || s.project.unitId === unit).map((s) => s.project).sort((a, b) => a.shortName.localeCompare(b.shortName, "vi"));
+  const width = Math.max(640, data.length * 140);
   const sum = (f: (r: Row) => number) => data.reduce((x, r) => x + f(r), 0);
   const units = db.departments.filter(isUnit).filter((d) => stats.some((s) => s.project.unitId === d.id));
   const sel = "h-8 rounded-md border border-slate-300 bg-white px-2 text-[12.5px]";
@@ -58,17 +57,21 @@ export function ContractCostAcceptance({ stats }: { stats: ProjectStats[] }) {
         <div className="min-w-0">
           <CardTitle>Hợp đồng – Sản lượng – Nghiệm thu – Chi phí theo dự án</CardTitle>
           <p className="mt-0.5 text-[12px] text-slate-500">
-            Lũy kế từ khởi công đến nay · {data.length} dự án · hợp đồng <b className="text-slate-800">{ty(sum((r) => r.contract))}</b> · sản lượng <b className="text-slate-800">{ty(sum((r) => r.output))}</b> · nghiệm thu <b className="text-slate-800">{ty(sum((r) => r.accepted))}</b> · chi phí đã giải ngân <b className="text-slate-800">{ty(sum((r) => r.cost))}</b>
+            Lũy kế từ khởi công đến nay · {data.length} dự án · hợp đồng <b className="text-slate-800">{ty(sum((r) => r.contract))}</b> · sản lượng <b className="text-slate-800">{ty(sum((r) => r.output))}</b> · nghiệm thu <b className="text-slate-800">{ty(sum((r) => r.accepted))}</b> · đã thu từ CĐT <b className="text-slate-800">{ty(sum((r) => r.paid))}</b> · tổng chi phí <b className="text-slate-800">{ty(sum((r) => r.cost))}</b>
           </p>
         </div>
         <div className="ml-auto flex flex-wrap items-center gap-2">
-          <select value={unit} onChange={(e) => setUnit(e.target.value)} className={sel} aria-label="Đơn vị thi công">
+          <select value={unit} onChange={(e) => { setUnit(e.target.value); setPid(""); }} className={sel} aria-label="Đơn vị thi công">
             <option value="">Tất cả đơn vị thi công</option>
             {units.map((d) => <option key={d.id} value={d.id}>{d.code}</option>)}
           </select>
-          <select value={sort} onChange={(e) => setSort(e.target.value as "profit" | "contract")} className={sel} aria-label="Sắp xếp">
-            <option value="profit">Xếp theo lãi (cao → thấp)</option>
+          <select value={pid} onChange={(e) => setPid(e.target.value)} className={cn(sel, "max-w-[220px]")} aria-label="Dự án">
+            <option value="">Tất cả dự án</option>
+            {projOpts.map((p) => <option key={p.id} value={p.id}>{p.shortName}</option>)}
+          </select>
+          <select value={sort} onChange={(e) => setSort(e.target.value as "contract" | "name")} className={sel} aria-label="Sắp xếp">
             <option value="contract">Xếp theo giá trị hợp đồng</option>
+            <option value="name">Xếp theo tên dự án</option>
           </select>
         </div>
       </CardHeader>
@@ -76,7 +79,8 @@ export function ContractCostAcceptance({ stats }: { stats: ProjectStats[] }) {
         <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm" style={{ background: FIN_COLORS.contract }} />Giá trị hợp đồng</span>
         <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm" style={{ background: FIN_COLORS.output }} />Sản lượng thi công</span>
         <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm" style={{ background: FIN_COLORS.accepted }} />Giá trị nghiệm thu</span>
-        <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm" style={{ background: FIN_COLORS.cost }} />Chi phí đã giải ngân</span>
+        <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm" style={{ background: FIN_COLORS.paid }} />Đã thu từ CĐT</span>
+        <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm" style={{ background: FIN_COLORS.cost }} />Tổng chi phí</span>
       </div>
       <div className="scrollbar-visible overflow-x-auto px-2 pb-2">
         <BarChart width={width} height={340} data={data} margin={{ left: 8, right: 8, top: 12, bottom: 70 }} barGap={2} barCategoryGap="22%">
@@ -87,6 +91,7 @@ export function ContractCostAcceptance({ stats }: { stats: ProjectStats[] }) {
           <Bar dataKey="contract" fill={FIN_COLORS.contract} radius={[3, 3, 0, 0]} maxBarSize={20} />
           <Bar dataKey="output" fill={FIN_COLORS.output} radius={[3, 3, 0, 0]} maxBarSize={20} />
           <Bar dataKey="accepted" fill={FIN_COLORS.accepted} radius={[3, 3, 0, 0]} maxBarSize={20} />
+          <Bar dataKey="paid" fill={FIN_COLORS.paid} radius={[3, 3, 0, 0]} maxBarSize={20} />
           <Bar dataKey="cost" fill={FIN_COLORS.cost} radius={[3, 3, 0, 0]} maxBarSize={20} />
         </BarChart>
       </div>
