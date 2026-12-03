@@ -16,19 +16,31 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "team",
       "team"
-    ]
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "34"
+    }
   },
   {
     "id": "lg-0002",
@@ -47,18 +59,30 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "site"
-    ]
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "33"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "36"
+    }
   },
   {
     "id": "lg-0003",
@@ -77,18 +101,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "35"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1519.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -108,18 +176,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "33"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2005.5,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -139,17 +251,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "33"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "36"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1191.9,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -169,17 +325,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "34"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "37"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1243.7,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -199,18 +399,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "35"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "37"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1355.5,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -230,18 +474,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "33"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "36"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1480.9,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -261,17 +549,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "34"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1425.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -291,18 +623,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "33"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "35"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1099.9,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -322,18 +698,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "31"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "32"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1341.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -353,18 +773,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "30"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "32"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1544.9,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -384,17 +848,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "33"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1314.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -414,18 +922,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "33"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1025.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -445,17 +997,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "34"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1197.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -475,17 +1071,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "34"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "36"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 708.4,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -505,17 +1145,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "33"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1519.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -535,17 +1219,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "35"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1180.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -565,18 +1293,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "34"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "35"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1488.4,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -596,17 +1368,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "31"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "32"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1206.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -626,17 +1442,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "34"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1145.9,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -656,18 +1516,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "30"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1022.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -687,17 +1591,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "35"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 958.6,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2396,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -717,17 +1679,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1334.9,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 3337,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -747,17 +1767,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "30"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1669,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 4172,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -777,17 +1855,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "30"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1147.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2868,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -807,18 +1943,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "31"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "32"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2324,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 5810,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -838,18 +2032,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1778.4,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 4446,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -869,17 +2121,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "27"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "30"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 913.5,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2284,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -899,17 +2209,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "28"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 919.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2298,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -929,17 +2297,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "23"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "26"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1669.6,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 4174,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -959,24 +2385,84 @@
         "role": "Thợ bê tông",
         "grade": "3,5/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Thợ cốt thép",
         "grade": "3/7",
         "people": 2,
-        "workdays": 2
+        "workdays": 2,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "24"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "26"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1541.7,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 3854,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -996,17 +2482,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "23"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "25"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1962.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1026,17 +2556,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "25"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "27"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 177.8,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1056,18 +2630,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "33"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1353.4,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1087,17 +2705,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "33"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "36"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2616.8,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1117,18 +2779,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "31"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "32"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 3158.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1148,18 +2854,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "33"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "34"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 3146.6,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1179,17 +2929,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "31"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "34"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2780,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1209,18 +3003,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "30"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1501,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1240,18 +3078,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "31"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "33"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2220.4,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1271,18 +3153,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "33"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2027.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1302,17 +3228,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "34"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1449.9,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1332,17 +3302,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "30"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "33"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1602,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1362,18 +3376,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "33"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2454.8,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1393,17 +3451,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "31"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "32"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2243.6,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1423,17 +3525,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "31"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "34"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2410.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 6025,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1453,18 +3613,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "30"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 970.7,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2427,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1484,17 +3702,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "28"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "29"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2041.8,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 5104,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1514,18 +3790,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "27"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "30"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1750.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 4376,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1545,17 +3879,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "30"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2168,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 5420,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1575,18 +3967,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "30"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1424.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 3561,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1606,18 +4056,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "26"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "27"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 997.6,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2494,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1637,18 +4145,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "23"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "26"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1038.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2596,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1668,17 +4234,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "22"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "25"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1913.4,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 4784,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1698,17 +4322,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "25"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "26"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1679.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1728,17 +4396,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "33"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1639,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1758,18 +4470,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "31"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "33"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2552.6,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1789,17 +4545,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "34"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "36"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2671.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1819,18 +4619,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "33"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "35"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2079.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1850,17 +4694,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "34"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "35"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1675.4,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1880,18 +4768,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "34"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "36"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2213.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1911,18 +4843,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "34"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "37"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1304.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1942,17 +4918,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "31"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "32"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 901.6,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -1972,17 +4992,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "35"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1276.6,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2002,17 +5066,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "30"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1477.5,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 3694,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2032,17 +5154,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "31"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "32"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 775.6,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1939,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2062,17 +5242,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "30"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1266.8,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 3167,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2092,18 +5330,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "32"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1779.5,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 4449,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2123,17 +5419,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1182.9,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2957,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2153,17 +5507,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "27"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "29"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1343.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 3358,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2183,18 +5595,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1894.5,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 4736,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2214,18 +5684,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1242.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2245,18 +5759,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "23"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "25"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 697.9,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2276,17 +5834,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "23"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "26"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 516.8,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2306,18 +5908,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "23"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "24"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 304.5,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2337,18 +5983,30 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "finishing"
-    ]
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "24"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "26"
+    }
   },
   {
     "id": "lg-0078",
@@ -2367,17 +6025,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "30"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2035.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2397,18 +6099,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "30"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 815.9,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2428,18 +6174,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "26"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "28"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1442.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2459,18 +6249,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1833.8,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2490,18 +6324,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "33"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 707.4,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2521,18 +6399,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "26"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "28"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 484.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2552,18 +6474,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "28"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "30"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 450.6,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2583,17 +6549,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "26"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "27"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 386.4,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2613,17 +6623,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "28"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 696.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2643,18 +6697,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "26"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "28"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 754.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2674,17 +6772,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "22"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "25"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 482.9,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2704,17 +6846,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "22"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "24"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 634.6,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2734,17 +6920,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "26"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "29"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 703.8,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1759,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2764,17 +7008,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "32"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 648.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1620,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2794,18 +7096,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "32"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 712.7,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1782,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2825,18 +7185,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "22"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "23"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 752.6,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1882,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2856,18 +7274,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "25"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "28"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 940.8,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2352,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2887,17 +7363,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "23"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "24"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 504.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1261,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2917,17 +7451,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "34"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2701.5,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2947,18 +7525,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "32"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1351.5,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -2978,18 +7600,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "30"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1658.4,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3009,17 +7675,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 3220.7,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3039,18 +7749,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "32"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 3063.4,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3070,17 +7824,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "27"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "29"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2440,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3100,18 +7898,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "28"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2830.8,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3131,17 +7973,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "27"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "28"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2467.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3161,17 +8047,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "22"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "23"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2097.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3191,17 +8121,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "25"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "26"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1566.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3221,18 +8195,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "26"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "27"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1322,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3252,18 +8270,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "25"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "26"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1350,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3283,18 +8345,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "24"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "27"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2123.7,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3314,17 +8420,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "22"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "25"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 924.7,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3344,18 +8494,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "27"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "28"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1744.9,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3375,17 +8569,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "26"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "29"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2508.6,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3405,17 +8643,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 3976.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3435,17 +8717,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "22"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "24"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 4034.4,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3465,17 +8791,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "22"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "23"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1690.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3495,17 +8865,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "22"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "25"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 3697.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3525,18 +8939,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1811.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3556,18 +9014,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "24"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "25"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2829,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3587,18 +9089,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "23"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "25"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1580.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3618,18 +9164,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 3,
-        "workdays": 3
+        "workdays": 3,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "31"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "33"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1908.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3649,17 +9239,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "33"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1958.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3679,17 +9313,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "30"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "32"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1501.6,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3709,18 +9387,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "35"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 954,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3740,17 +9462,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "26"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "29"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1711.9,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3770,17 +9536,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "28"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "30"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1991.5,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3800,18 +9610,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "26"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "27"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1186.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3831,18 +9685,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "26"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "27"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1386.3,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3862,18 +9760,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "25"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "28"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2051.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3893,18 +9835,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "25"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "26"
+    },
+    "materials": [
+      {
+        "materialId": "m18",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1079.8,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-007",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3924,18 +9910,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "32"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1562.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3955,17 +9985,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "30"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1671.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -3985,17 +10059,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "30"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 795.9,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -4015,17 +10133,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "32"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "35"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 721.4,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -4045,17 +10207,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "28"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "30"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 740.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -4075,18 +10281,62 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng",
+      "temp": "26"
+    },
+    "weatherPm": {
+      "cond": "Nắng",
+      "temp": "28"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1303.8,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -4106,17 +10356,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 10,
-        "workdays": 10
+        "workdays": 10,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "27"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "28"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1430.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -4136,17 +10430,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "26"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "27"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1379.8,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -4166,17 +10504,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Mưa nhỏ",
+      "temp": "25"
+    },
+    "weatherPm": {
+      "cond": "Mưa nhỏ",
+      "temp": "27"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1488.8,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -4196,17 +10578,61 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 9,
-        "workdays": 9
+        "workdays": 9,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "25"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "26"
+    },
+    "materials": [
+      {
+        "materialId": "m26",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 945.5,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 128,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-008",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-032",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -4226,17 +10652,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "28"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1018,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2545,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -4256,18 +10740,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 7,
-        "workdays": 7
+        "workdays": 7,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 4,
-        "workdays": 4
+        "workdays": 4,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "excavation",
       "concrete"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nhẹ",
+      "temp": "26"
+    },
+    "weatherPm": {
+      "cond": "Nắng nhẹ",
+      "temp": "27"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 572,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1430,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -4287,17 +10829,75 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "29"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "31"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 719.5,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1799,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -4317,18 +10917,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 6,
-        "workdays": 6
+        "workdays": 6,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Nhiều mây",
+      "temp": "26"
+    },
+    "weatherPm": {
+      "cond": "Nhiều mây",
+      "temp": "27"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1146.5,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2866,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -4348,18 +11006,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "excavation"
+    ],
+    "weatherAm": {
+      "cond": "Nắng nóng",
+      "temp": "24"
+    },
+    "weatherPm": {
+      "cond": "Nắng nóng",
+      "temp": "26"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 518.2,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1296,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {
@@ -4379,18 +11095,76 @@
         "role": "Thợ chính",
         "grade": "3,5/7",
         "people": 5,
-        "workdays": 5
+        "workdays": 5,
+        "from": "07:00",
+        "to": "17:00"
       },
       {
         "role": "Phụ hồ",
         "grade": "2/7",
         "people": 8,
-        "workdays": 8
+        "workdays": 8,
+        "from": "07:00",
+        "to": "17:00"
       }
     ],
     "photos": [
       "formwork",
       "formwork"
+    ],
+    "weatherAm": {
+      "cond": "Âm u",
+      "temp": "23"
+    },
+    "weatherPm": {
+      "cond": "Âm u",
+      "temp": "24"
+    },
+    "materials": [
+      {
+        "materialId": "m11",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 1063.1,
+        "unit": "m³"
+      },
+      {
+        "materialId": "m25",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 2658,
+        "unit": "m²"
+      },
+      {
+        "materialId": "m31",
+        "warehouse": "Kho công trường Sân bay Gia Bình",
+        "time": "07:00",
+        "qty": 536,
+        "unit": "lít"
+      }
+    ],
+    "machines": [
+      {
+        "equipmentId": "eq-001",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-030",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      },
+      {
+        "equipmentId": "eq-057",
+        "from": "07:00",
+        "to": "17:00",
+        "qty": 1,
+        "unit": "ca"
+      }
     ]
   },
   {

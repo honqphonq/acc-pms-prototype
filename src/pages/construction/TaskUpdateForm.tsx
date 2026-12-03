@@ -30,7 +30,6 @@ export const n1 = (v: number) => v.toLocaleString("vi-VN", { minimumFractionDigi
 const LABOR_TYPES: { role: string; grade: string }[] = [
   { role: "Thợ chính", grade: "3,5/7" }, { role: "Phụ hồ", grade: "2/7" }, { role: "Thợ bê tông", grade: "3,5/7" }, { role: "Thợ cốt thép", grade: "3/7" }, { role: "Thợ vận hành", grade: "3/7" },
 ];
-type Tab = "kl" | "vl" | "nc" | "may";
 
 export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footerExtra, className, editLogId, onEditDone, allowEdit }: { taskId: string; active?: boolean; onDone?: () => void; onCancel?: () => void; footerExtra?: React.ReactNode; className?: string; editLogId?: string | null; onEditDone?: () => void; allowEdit?: boolean }) {
   const { db, run } = useDb();
@@ -38,7 +37,6 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
   const task = db.constructionPlans.find((t) => t.id === taskId);
   const editing = db.constructionLogs.find((l) => l.id === editLogId) ?? null;
 
-  const [tab, setTab] = useState<Tab>("kl");
   const [date, setDate] = useState(DEMO_TODAY);
   const [qty, setQty] = useState(0);
   const [content, setContent] = useState("");
@@ -59,12 +57,16 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
       setMaterials(editing.materials ?? []); setMachines(editing.machines ?? []);
       setAm(editing.weatherAm ?? { cond: editing.weather || "", temp: "" }); setPm(editing.weatherPm ?? { cond: editing.weather || "", temp: "" });
     } else {
-      setDate(DEMO_TODAY); setQty(0); setContent(""); setPhotos([]); setMaterials([]); setMachines([]);
+      setDate(DEMO_TODAY); setQty(0); setContent(""); setPhotos([]);
       setAm({ cond: "", temp: "" }); setPm({ cond: "", temp: "" });
-      setLabor([{ role: "Thợ chính", grade: "3,5/7", people: 8, workdays: 8, from: "07:00", to: "17:00" }, { role: "Phụ hồ", grade: "2/7", people: 6, workdays: 6, from: "07:00", to: "17:00" }]);
+      // lấy nhân công, máy, danh mục vật liệu từ nhật ký gần nhất để đỡ nhập lại
+      const last = db.constructionLogs.filter((l) => l.taskId === taskId).sort((a, b) => b.date.localeCompare(a.date))[0];
+      setLabor(last?.labor.length ? last.labor.map((x) => ({ ...x })) : [{ role: "Thợ chính", grade: "3,5/7", people: 8, workdays: 8, from: "07:00", to: "17:00" }, { role: "Phụ hồ", grade: "2/7", people: 6, workdays: 6, from: "07:00", to: "17:00" }]);
+      setMachines((last?.machines ?? []).map((x) => ({ ...x })));
+      setMaterials((last?.materials ?? []).map((x) => ({ ...x, qty: 0 })));
     }
     setExpectedEnd(task.expectedEnd ?? task.plannedEnd);
-    setError(""); setTab("kl");
+    setError("");
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [active, taskId, version, editLogId]);
 
@@ -89,7 +91,7 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
   const submit = (draft: boolean) => {
     if (!date) return setError("Chọn ngày cập nhật");
     if (date > DEMO_TODAY) return setError("Không cập nhật cho ngày trong tương lai");
-    if (!draft && !(qty > 0)) { setTab("kl"); return setError("Nhập khối lượng thực hiện trong ngày (> 0)"); }
+    if (!draft && !(qty > 0)) return setError("Nhập khối lượng thực hiện trong ngày (> 0)");
     const body = {
       date, qty: qty || 0, content: content || `Thực hiện ${fmtNumber(qty || 0)} ${task.unit} ${task.name.toLowerCase()}`,
       labor, photos, materials: materials.filter((m) => m.materialId && m.qty > 0), machines: machines.filter((m) => m.equipmentId && m.qty > 0),
@@ -108,9 +110,6 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
     onDone?.();
   };
 
-  const TABS: { key: Tab; label: string; n?: number }[] = [
-    { key: "kl", label: "Khối lượng" }, { key: "vl", label: "Vật liệu", n: materials.length }, { key: "nc", label: "Nhân công", n: labor.length }, { key: "may", label: "Máy thi công", n: machines.length },
-  ];
   const th = "whitespace-nowrap py-1.5 text-left text-[11px] font-medium uppercase text-slate-500";
   const del = (fn: () => void) => <button className="text-slate-400 hover:text-rose-600" onClick={fn} aria-label="Xóa dòng"><Trash2 className="h-4 w-4" /></button>;
   const addBtn = (label: string, fn: () => void) => <button className="mt-2 flex items-center gap-1 text-xs font-medium text-primary hover:underline disabled:opacity-50" disabled={!canEdit} onClick={fn}><Plus className="h-3.5 w-3.5" /> {label}</button>;
@@ -120,20 +119,11 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
     <div className={cn("flex min-h-0 flex-col", className)}>
       <div className="grid flex-1 gap-4 overflow-y-auto bg-slate-50/60 p-5 lg:grid-cols-[1fr_280px]">
         <div className="min-w-0 space-y-3">
-          <div className="flex flex-wrap items-end justify-between gap-3">
-            <div className="flex rounded-lg border bg-white p-0.5">
-              {TABS.map((t) => (
-                <button key={t.key} onClick={() => setTab(t.key)} className={cn("rounded-md px-3 py-1.5 text-[13px] font-medium", tab === t.key ? "bg-primary text-white" : "text-slate-600 hover:bg-slate-100")}>
-                  {t.label}{t.n ? <span className={cn("ml-1 text-[11px]", tab === t.key ? "text-white/80" : "text-slate-400")}>({t.n})</span> : null}
-                </button>
-              ))}
-            </div>
-            <FormField label="Ngày nhật ký" required className="w-44"><Input type="date" value={date} max={DEMO_TODAY} disabled={!canEdit} onChange={(e) => { setDate(e.target.value); setError(""); }} /></FormField>
-          </div>
 
-          {tab === "kl" && (
-            <FormSection title={editing ? `Sửa nhật ký ngày ${editing.date.split("-").reverse().join("/")}` : "Khối lượng thực hiện trong ngày"} right={<span className="flex items-center gap-2 text-[12px] text-slate-500">Trạng thái sau khi lưu: <StatusBadge map={TASK_STATUS} value={autoStatus} /></span>}>
-              <div className="grid gap-3 sm:grid-cols-2">
+          {(
+            <FormSection title={editing ? `Sửa nhật ký ngày ${editing.date.split("-").reverse().join("/")}` : "Khối lượng"} right={<span className="flex items-center gap-2 text-[12px] text-slate-500">Trạng thái sau khi lưu: <StatusBadge map={TASK_STATUS} value={autoStatus} /></span>}>
+              <div className="grid gap-3 sm:grid-cols-3">
+                <FormField label="Ngày nhật ký" required><Input type="date" value={date} max={DEMO_TODAY} disabled={!canEdit} onChange={(e) => { setDate(e.target.value); setError(""); }} /></FormField>
                 <FormField label="Khối lượng thực hiện trong ngày" required error={error}>
                   <div className="relative">
                     <NumberInput autoFocus value={qty} onChange={(v) => { setQty(v); setError(""); }} className="border-success/60 pr-12 font-semibold focus-visible:ring-success/20" placeholder="0" disabled={!canEdit} />
@@ -162,7 +152,7 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
             </FormSection>
           )}
 
-          {tab === "vl" && (
+          {(
             <FormSection title={`Vật liệu (${materials.length})`}>
               <div className="overflow-x-auto">
                 <table className="w-full text-[13px]">
@@ -190,7 +180,7 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
             </FormSection>
           )}
 
-          {tab === "nc" && (
+          {(
             <FormSection title={`Nhân công (${labor.length})`} right={task.team ? <span className="text-[11px] text-slate-500">{task.team}</span> : undefined}>
               <div className="overflow-x-auto">
                 <table className="w-full text-[13px]">
@@ -218,7 +208,7 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
             </FormSection>
           )}
 
-          {tab === "may" && (
+          {(
             <FormSection title={`Máy thi công (${machines.length})`}>
               <div className="overflow-x-auto">
                 <table className="w-full text-[13px]">
