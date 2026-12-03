@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import { ArrowLeft, CheckCircle2, Copy, MoreHorizontal, NotebookPen, Pencil, Trash2, UserPlus } from "lucide-react";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuSeparator, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { WatchersDialog } from "./WatchersDialog";
+import { LogView } from "./LogView";
 import { toast } from "sonner";
 import { useDb } from "@/hooks/useDb";
 import { useAuth } from "@/hooks/useAuth";
@@ -12,7 +13,6 @@ import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
 import { StatusBadge } from "@/components/common/StatusBadge";
 import { UserCell } from "@/components/common/UserAvatar";
-import { SitePhoto } from "@/components/common/SitePhoto";
 import { EmptyState } from "@/components/common/EmptyState";
 import { ActivityLog, type ActivityItem } from "@/components/common/ActivityLog";
 import { useConfirm } from "@/components/common/ConfirmProvider";
@@ -26,7 +26,6 @@ import { taskActualPct, taskHealth, taskPlannedPct, TASK_HEALTH_LABEL } from "@/
 import { TASK_STATUS } from "@/utils/constants";
 import { diffDays } from "@/utils/date";
 import { fmtDate, fmtNumber } from "@/utils/format";
-import type { ConstructionLog } from "@/types";
 
 /** Màn hình chi tiết công việc: thông tin, cập nhật kết quả (tự tính %), lịch sử nhật ký & hình ảnh */
 export default function TaskDetailPage() {
@@ -125,7 +124,7 @@ export default function TaskDetailPage() {
           const out: ActivityItem[] = [{
             id: l.id, at: `${l.date}T17:00`, userId: l.reporterId,
             text: <>cập nhật khối lượng <b className="text-slate-800">+{fmtNumber(l.qty)} {task.unit}</b> (lũy kế {fmtNumber(c)} {task.unit}{pctTxt}){l.status === "nhap" && <Badge className="ml-1">Nháp</Badge>}</>,
-            extra: <div className={cn("rounded-md bg-slate-50 px-3 py-2 text-[12.5px] text-slate-600", editLog === l.id && "ring-2 ring-sky-300")}><LogDetail log={l} /></div>,
+            extra: l.content && <div className={cn("rounded-md bg-slate-50 px-2.5 py-1.5 text-[12.5px] text-slate-600", editLog === l.id && "ring-2 ring-sky-300")}>{l.content}</div>,
             actions: <>
               {l.status === "da_gui" && can("log.confirm") && <Button size="xs" variant="success" onClick={() => { run(confirmLog, l.id, user!.id); toast.success("Đã xác nhận kết quả"); }}><CheckCircle2 /> Xác nhận</Button>}
               {(can("progress.update") || isAssignee) && <>
@@ -140,10 +139,16 @@ export default function TaskDetailPage() {
         if (task.actualStart) items.push({ id: "start", at: `${task.actualStart}T07:00`, userId: task.assigneeId, text: <>bắt đầu thực hiện công việc <b className="text-slate-800">{task.name}</b></> });
         if (task.actualEnd && a >= 1) items.push({ id: "end", at: `${task.actualEnd}T19:00`, userId: task.assigneeId, text: <>hoàn thành 100% khối lượng công việc</> });
         return (
+          <>
+          <LogView task={task} logs={logs} cum={cum} actions={(l) => <>
+            {l.status === "da_gui" && can("log.confirm") && <Button size="sm" variant="success" onClick={() => { run(confirmLog, l.id, user!.id); toast.success("Đã xác nhận nhật ký"); }}><CheckCircle2 /> Xác nhận</Button>}
+            {(can("progress.update") || isAssignee) && <Button size="sm" variant="outline" onClick={() => { setEditLog(l.id); setDiary(true); }}><Pencil /> Sửa</Button>}
+          </>} />
           <Card>
             <CardHeader><CardTitle>Lịch sử hoạt động</CardTitle>{task.actualQty > task.contractQty && task.contractQty > 0 && <Badge tone="warning">Khối lượng phát sinh: {fmtNumber(task.actualQty - task.contractQty)} {task.unit}</Badge>}</CardHeader>
             <CardContent><ActivityLog items={items} empty="Chưa có nhật ký thi công." /></CardContent>
           </Card>
+          </>
         );
       })()}
       <TaskProgressDialog taskId={quick} open={!!quick} onOpenChange={(o) => !o && setQuick(null)} />
@@ -155,51 +160,6 @@ export default function TaskDetailPage() {
 }
 
 /** Tóm tắt nhật ký: thời tiết, vật liệu, nhân công, máy */
-/** Chi tiết nhật ký hiển thị ngay trong lịch sử: thời tiết, vật liệu, nhân công, máy, ảnh */
-function LogDetail({ log: l }: { log: ConstructionLog }) {
-  const { db } = useDb();
-  const w = (x?: { cond: string; temp: string }) => (x && (x.cond || x.temp) ? [x.cond, x.temp && `${x.temp}°C`].filter(Boolean).join(" · ") : "—");
-  const hasW = l.weatherAm || l.weatherPm;
-  const mats = l.materials ?? [];
-  const machines = l.machines ?? [];
-  const cong = l.labor.reduce((s, x) => s + x.workdays, 0);
-  const box = "min-w-0 rounded-md border border-slate-200 bg-white";
-  const head = "flex items-center justify-between border-b border-slate-100 px-2.5 py-1.5 text-[11px] font-semibold uppercase tracking-wide text-slate-500";
-  const td = "px-2.5 py-1 align-top";
-  return (
-    <div className="space-y-2">
-      {l.content && <div className="text-[13px] text-slate-700">{l.content}</div>}
-      {hasW && <div className="text-[12px] text-slate-500"><span className="font-medium text-slate-600">Thời tiết:</span> Sáng {w(l.weatherAm)} <span className="mx-1 text-slate-300">|</span> Chiều {w(l.weatherPm)}</div>}
-      {(mats.length > 0 || l.labor.length > 0 || machines.length > 0) && (
-        <div className="grid gap-2 lg:grid-cols-3">
-          <div className={box}>
-            <div className={head}><span>Vật liệu ({mats.length})</span>{l.voucherCode && <span className="font-medium normal-case tracking-normal text-slate-400">{l.voucherCode}</span>}</div>
-            <table className="w-full text-[12.5px]"><tbody>
-              {mats.map((m, i) => { const mt = db.materials.find((x) => x.id === m.materialId); return <tr key={i} className="border-t border-slate-50 first:border-0"><td className={td}>{mt?.name ?? "—"}</td><td className={cn(td, "tabular whitespace-nowrap text-right font-medium text-slate-800")}>{fmtNumber(m.qty)} {m.unit}</td></tr>; })}
-              {!mats.length && <tr><td className={cn(td, "text-slate-400")}>Không có</td></tr>}
-            </tbody></table>
-          </div>
-          <div className={box}>
-            <div className={head}><span>Nhân công ({l.labor.length})</span><span className="font-medium normal-case tracking-normal text-slate-400">{fmtNumber(cong)} công</span></div>
-            <table className="w-full text-[12.5px]"><tbody>
-              {l.labor.map((x, i) => <tr key={i} className="border-t border-slate-50 first:border-0"><td className={td}>{x.role} {x.grade}</td><td className={cn(td, "whitespace-nowrap text-slate-400")}>{x.from ?? "07:00"}–{x.to ?? "17:00"}</td><td className={cn(td, "tabular whitespace-nowrap text-right font-medium text-slate-800")}>{fmtNumber(x.workdays)} công</td></tr>)}
-              {!l.labor.length && <tr><td className={cn(td, "text-slate-400")}>Không có</td></tr>}
-            </tbody></table>
-          </div>
-          <div className={box}>
-            <div className={head}><span>Máy thi công ({machines.length})</span></div>
-            <table className="w-full text-[12.5px]"><tbody>
-              {machines.map((m, i) => { const e = db.equipment.find((x) => x.id === m.equipmentId); return <tr key={i} className="border-t border-slate-50 first:border-0"><td className={td}>{e?.name ?? "—"}<div className="text-[11px] text-slate-400">{e?.code}</div></td><td className={cn(td, "whitespace-nowrap text-slate-400")}>{m.from}–{m.to}</td><td className={cn(td, "tabular whitespace-nowrap text-right font-medium text-slate-800")}>{fmtNumber(m.qty)} {m.unit}</td></tr>; })}
-              {!machines.length && <tr><td className={cn(td, "text-slate-400")}>Không có</td></tr>}
-            </tbody></table>
-          </div>
-        </div>
-      )}
-      {l.photos.length > 0 && <div className="flex flex-wrap gap-1.5">{l.photos.map((ph, k) => <SitePhoto key={k} kind={ph} caption={false} className="h-20 w-28" />)}</div>}
-    </div>
-  );
-}
-
 /** Liên kết công việc (FS/SS) */
 function TaskLinks({ taskId }: { taskId: string }) {
   const { db } = useDb();
