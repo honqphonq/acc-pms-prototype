@@ -1,5 +1,4 @@
 import { useMemo, useState } from "react";
-import { useNavigate } from "react-router-dom";
 import { AlertTriangle, Lock, Paperclip, Pencil, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 import { useDb } from "@/hooks/useDb";
@@ -12,7 +11,6 @@ import { Input } from "@/components/ui/input";
 import { Select } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
 import { NumberInput } from "@/components/ui/number-input";
-import { Progress } from "@/components/ui/progress";
 import { Dialog, DialogBody, DialogContent, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Sheet, SheetBody, SheetContent, SheetFooter, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { DataTable, FilterSelect, type Column } from "@/components/common/DataTable";
@@ -103,11 +101,6 @@ export function InContractsPanel({ side, initialProject = "", createSignal = 0 }
       if (!c.projectId && inProject) return <div className="text-right"><div className="font-semibold">{fmtNumber(inContractProgress(db, c.id, inProject).allocated / 1e9, 2)}</div><div className="whitespace-nowrap text-[11px] text-slate-400">giao cho dự án / {fmtNumber(c.value / 1e9, 1)}</div></div>;
       return <span className="font-semibold">{fmtNumber(c.value / 1e9, 2)}</span>;
     } },
-    { key: "done", header: "Đã thực hiện · đã trả", filter: false, sortValue: (c) => inContractProgress(db, c.id).done / (c.value || 1), cell: (c) => {
-      const p = inContractProgress(db, c.id, !c.projectId && inProject ? inProject : undefined);
-      const base = !c.projectId && inProject ? p.allocated : c.value;
-      return <div className="w-36"><Progress value={base ? (p.done / base) * 100 : 0} className="h-1.5" /><div className="mt-1 whitespace-nowrap text-[11.5px] text-slate-500">{fmtPct(base ? p.done / base : 0, 0)} · đã trả {fmtNumber(p.paid / 1e9, 1)} tỷ</div></div>;
-    } },
     { key: "st", header: "Hiệu lực", filterValue: (c) => validity(c).l, cell: (c) => <span className="flex items-center gap-2 whitespace-nowrap text-[13px]"><span className={cn("h-3 w-1.5 rounded-sm", validity(c).c)} />{validity(c).l}</span> },
     { key: "f", header: "File", align: "center", filter: false, cell: (c) => (c.files.length ? <span className="inline-flex items-center gap-0.5 text-slate-600"><Paperclip className="h-3.5 w-3.5" />{c.files.length}</span> : <span className="text-slate-300">—</span>) },
   ];
@@ -170,7 +163,6 @@ export function ProjectBalance({ projectId, compact }: { projectId: string; comp
 
 function InDetail({ c, canEdit, onEdit, onDelete }: { c: InContract; canEdit: boolean; onEdit: () => void; onDelete: () => void }) {
   const { db } = useDb();
-  const navigate = useNavigate();
   const s = db.suppliers.find((x) => x.id === c.supplierId);
   const prog = inContractProgress(db, c.id);
   const rows: [string, string][] = [
@@ -184,18 +176,11 @@ function InDetail({ c, canEdit, onEdit, onDelete }: { c: InContract; canEdit: bo
       <SheetHeader><SheetTitle className="flex items-center gap-2">{c.code}<Badge tone={IN_KIND[c.kind].tone}>{IN_KIND[c.kind].label}</Badge></SheetTitle><p className="text-xs text-slate-500">{supplierType(c.kind) === "ncc" ? "Hợp đồng với nhà cung cấp" : "Hợp đồng với nhà thầu phụ"}</p></SheetHeader>
       <SheetBody className="space-y-5">
         <dl className="grid gap-3 text-[13.5px] sm:grid-cols-2">{rows.map(([k, v]) => <div key={k} className={k === "Nội dung" || k === "Dự án" ? "sm:col-span-2" : ""}><dt className="text-[12px] text-slate-500">{k}</dt><dd className="font-medium text-slate-900">{v}</dd></div>)}</dl>
-        <section className="rounded-lg border p-3">
-          <div className="grid grid-cols-2 gap-3 text-[13px] sm:grid-cols-4">
-            {[["Giá trị hợp đồng", c.value], ["Đã thực hiện", prog.done], ["Đã thanh toán", prog.paid], ["Còn phải trả", prog.done - prog.paid]].map(([k, v]) => <div key={k as string}><div className="text-[12px] text-slate-500">{k}</div><div className="font-semibold text-slate-900">{fmtNumber((v as number) / 1e9, 2)} tỷ</div></div>)}
-          </div>
-          <Progress value={c.value ? (prog.done / c.value) * 100 : 0} className="mt-3 h-2" />
-          <div className="mt-1 text-[12px] text-slate-500">Thực hiện {fmtPct(c.value ? prog.done / c.value : 0, 0)} giá trị hợp đồng · số liệu từ mục Công nợ thầu phụ, NCC</div>
-        </section>
         {!c.projectId && (
           <section>
             <h4 className="mb-2 text-[12px] font-semibold uppercase tracking-wide text-slate-600">Phân bổ theo dự án ({prog.debts.length})</h4>
             <div className="divide-y rounded-lg border text-[13px]">
-              {prog.debts.map((d) => <div key={d.id} className="flex items-center justify-between gap-3 px-3 py-2"><span className="font-medium">{db.projects.find((p) => p.id === d.projectId)?.shortName}</span><span className="text-right"><b>{fmtVnd(d.contractValue)} đ</b><span className="block text-[11.5px] text-slate-500">đã trả {fmtVnd(d.paidValue)} đ</span></span></div>)}
+              {prog.debts.map((d) => <div key={d.id} className="flex items-center justify-between gap-3 px-3 py-2"><span className="font-medium">{db.projects.find((p) => p.id === d.projectId)?.shortName}</span><b>{fmtVnd(d.contractValue)} đ</b></div>)}
               {!prog.debts.length && <div className="px-3 py-3 text-slate-400">Chưa giao hàng cho dự án nào</div>}
             </div>
           </section>
@@ -203,8 +188,7 @@ function InDetail({ c, canEdit, onEdit, onDelete }: { c: InContract; canEdit: bo
         <section><h4 className="mb-2 text-[12px] font-semibold uppercase tracking-wide text-slate-600">File đính kèm ({c.files.length})</h4><AttachmentList files={c.files} /></section>
       </SheetBody>
       <SheetFooter>
-        <Button variant="outline" className="mr-auto" onClick={() => navigate("/finance/debts")}>Xem công nợ</Button>
-        {canEdit && <><Button variant="outline" className="text-rose-600" onClick={onDelete}><Trash2 /> Xóa</Button><Button onClick={onEdit}><Pencil /> Cập nhật</Button></>}
+        {canEdit && <><Button variant="outline" className="mr-auto text-rose-600" onClick={onDelete}><Trash2 /> Xóa</Button><Button onClick={onEdit}><Pencil /> Cập nhật</Button></>}
       </SheetFooter>
     </>
   );

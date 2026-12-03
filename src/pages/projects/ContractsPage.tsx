@@ -26,7 +26,7 @@ import { cn } from "@/utils/cn";
 import type { Contract } from "@/types";
 import { activeProjects } from "@/utils/labels";
 import { useQueryParam } from "@/hooks/useQueryParam";
-import { InContractsPanel, SIDE_KINDS, canEditInKind, type InSide } from "./InContractsPanel";
+import { InContractsPanel, SIDE_KINDS, canEditInKind } from "./InContractsPanel";
 
 type Validity = "con_han" | "sap_het" | "het_han";
 const VALIDITY: Record<Validity, { label: string; color: string }> = {
@@ -49,7 +49,7 @@ export default function ContractsPage() {
   const side = sideRaw === "dau-vao" ? "ncc" : sideRaw; // link cũ
   const [newIn, setNewIn] = useState(0);
   const { user } = useAuth();
-  const canAddIn = side !== "dau-ra" && SIDE_KINDS[side as InSide]?.some((k) => canEditInKind(user?.role, k));
+  const canAddIn = side !== "dau-ra" && SIDE_KINDS[side === "ncc" ? "ncc" : "thau_phu"].some((k) => canEditInKind(user?.role, k));
   const [view, setView] = useState<string | null>(null);
   const [edit, setEdit] = useState<Contract | null>(null);
   const [overview, setOverview] = useState(false);
