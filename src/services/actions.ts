@@ -181,6 +181,7 @@ export function duplicateTask(db: Database, id: ID): Database {
 }
 export function deleteTask(db: Database, id: ID): Database {
   const ids = new Set([id, ...db.constructionPlans.filter((t) => t.parentId === id).map((t) => t.id)]);
+  db.constructionLogs.filter((l) => ids.has(l.taskId)).forEach((l) => { db = unlinkLog(db, l); });
   db = remove(db, "constructionPlans", (t) => ids.has(t.id));
   return remove(db, "constructionLogs", (l) => ids.has(l.taskId));
 }
@@ -233,6 +234,7 @@ export function addConstructionLog(db: Database, input: LogInput): Database {
   const log: ConstructionLog = { ...input, id: genId("lg"), projectId: task.projectId, confirmedById: null };
   db = insert(db, "constructionLogs", log, true);
   if (input.status === "nhap") return db; // lưu nháp: chưa cộng khối lượng
+  db = syncLogLinks(db, log.id);
   db = recomputeTask(db, task.id);
   const p = db.projects.find((x) => x.id === task.projectId)!;
   const n = { type: "task" as const, severity: "info" as const, title: "Nhật ký thi công chờ xác nhận", message: `${task.code} ${task.name}: +${input.qty.toLocaleString("vi-VN")} ${task.unit} (${input.date.split("-").reverse().join("/")}).`, projectId: p.id, link: `/construction/plan/${p.id}/task/${task.id}` };
@@ -242,13 +244,71 @@ export function addConstructionLog(db: Database, input: LogInput): Database {
 export function updateConstructionLog(db: Database, id: ID, changes: Partial<ConstructionLog>): Database {
   const log = db.constructionLogs.find((l) => l.id === id);
   if (!log) return db;
-  return recomputeTask(patch(db, "constructionLogs", id, changes), log.taskId);
+  return recomputeTask(syncLogLinks(patch(db, "constructionLogs", id, changes), id), log.taskId);
 }
-export const confirmLog = (db: Database, id: ID, byId: ID) => patch(db, "constructionLogs", id, { status: "da_xac_nhan", confirmedById: byId });
+export const confirmLog = (db: Database, id: ID, byId: ID) => syncLogLinks(patch(db, "constructionLogs", id, { status: "da_xac_nhan", confirmedById: byId }), id);
 export function deleteLog(db: Database, id: ID): Database {
   const log = db.constructionLogs.find((l) => l.id === id);
   if (!log) return db;
+  db = unlinkLog(db, log);
   return recomputeTask(remove(db, "constructionLogs", (l) => l.id === id), log.taskId);
+}
+
+const spanHours = (a: string, b: string) => {
+  const m = (t: string) => { const [h, mm] = (t || "0:0").split(":").map(Number); return h * 60 + (mm || 0); };
+  return Math.max(0, Math.round((m(b) - m(a)) / 6) / 10);
+};
+/** Gỡ phiếu xuất kho, ca máy, chứng từ chi phí đã sinh từ nhật ký (trả lại giờ đồng hồ máy nếu ca đã duyệt) */
+function unlinkLog(db: Database, log: ConstructionLog): Database {
+  if (log.voucherCode) db = deleteVoucher(db, log.voucherCode);
+  db.equipmentShifts.filter((s) => s.logId === log.id && s.approval === "da_duyet").forEach((s) => {
+    const e = db.equipment.find((x) => x.id === s.equipmentId);
+    if (e) db = patch(db, "equipment", e.id, { totalHours: Math.round((e.totalHours - shiftMeter(e, s)) * 10) / 10 });
+  });
+  db = remove(db, "equipmentShifts", (s) => s.logId === log.id);
+  return remove(db, "costDocs", (c) => c.logId === log.id);
+}
+/**
+ * Nhật ký thi công → các phân hệ khác:
+ * - Vật liệu → phiếu xuất kho thi công (chờ xác nhận; CHT xác nhận nhật ký thì phiếu được xác nhận, trừ tồn kho)
+ * - Máy thi công → ca máy (chờ duyệt; CHT xác nhận nhật ký thì ca được duyệt, cộng giờ máy, nhiên liệu theo định mức)
+ * - Nhật ký đã xác nhận → chứng từ Chi phí tập hợp: NVL = SL × đơn giá vật tư; MTC = số ca × đơn giá thuê (máy thuê ngoài)
+ */
+export function syncLogLinks(db: Database, logId: ID): Database {
+  const log = db.constructionLogs.find((l) => l.id === logId);
+  if (!log) return db;
+  db = unlinkLog(db, log);
+  if (log.status === "nhap") return patch(db, "constructionLogs", logId, { voucherCode: undefined });
+  const task = db.constructionPlans.find((t) => t.id === log.taskId);
+  const ok = log.status === "da_xac_nhan";
+  const dd = log.date.split("-").reverse().join("/");
+  const label = task ? `${task.code} ${task.name}` : "";
+  let voucherCode: string | undefined;
+  const mats = (log.materials ?? []).filter((m) => m.materialId && m.qty > 0);
+  if (mats.length) {
+    voucherCode = nextCode("PXK-", db.stockTransactions.filter((x) => x.type === "xuat").map((x) => x.voucherCode ?? x.code), 4);
+    db = createVoucher(db, { type: "xuat", subType: "thi_cong", projectId: log.projectId, date: log.date, supplierId: null, taskId: log.taskId, toProjectId: null, note: `Theo nhật ký thi công ${label} ngày ${dd}`, files: [] }, mats.map((m) => ({ materialId: m.materialId, docQty: m.qty, qty: m.qty })), log.reporterId, ok);
+  }
+  const shiftName = db.shiftTypes?.find((t) => t.active)?.name ?? "Ca ngày";
+  let mtc = 0;
+  (log.machines ?? []).filter((m) => m.equipmentId && m.qty > 0).forEach((m) => {
+    const e = db.equipment.find((x) => x.id === m.equipmentId);
+    if (!e) return;
+    const hours = spanHours(m.from, m.to);
+    const s: EquipmentShift = {
+      id: genId("sh"), equipmentId: e.id, projectId: log.projectId, date: log.date, shift: shiftName, operatorId: e.operatorId ?? "", hours,
+      fuelLiters: e.kind === "may_thiet_bi" ? Math.round(e.fuelNorm * hours) : 0, output: label, note: `Theo nhật ký thi công ngày ${dd}`, logged: true, logId: log.id,
+      approval: ok ? "da_duyet" : "cho_duyet", submittedById: log.reporterId, ...(ok ? { approvedById: log.confirmedById ?? undefined, approvedAt: DEMO_TODAY } : {}),
+    };
+    db = insert(db, "equipmentShifts", s, true);
+    if (ok) db = patch(db, "equipment", e.id, { totalHours: Math.round((e.totalHours + shiftMeter(e, s)) * 10) / 10 });
+    if (e.ownership === "thue_ngoai" && e.rentalRate) mtc += e.rentalRate * m.qty;
+  });
+  if (ok) {
+    const nvl = mats.reduce((x, m) => x + m.qty * (db.materials.find((v) => v.id === m.materialId)?.unitPrice ?? 0), 0);
+    if (nvl + mtc > 0) db = insert(db, "costDocs", { id: genId("cd"), projectId: log.projectId, docNo: `NKTC-${log.date.replace(/-/g, "")}-${task?.code ?? ""}`, date: log.date, description: `Vật liệu, ca máy theo nhật ký thi công ${label}`, nvl: Math.round(nvl), nc: 0, mtc: Math.round(mtc), sxc: 0, vat: 0, logId: log.id }, true);
+  }
+  return patch(db, "constructionLogs", logId, { voucherCode });
 }
 
 // ======================= VẬT TƯ =======================

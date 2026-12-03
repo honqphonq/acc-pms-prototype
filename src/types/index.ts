@@ -200,6 +200,8 @@ export interface ConstructionLog {
   machines?: LogMachineLine[];
   weatherAm?: WeatherPart;
   weatherPm?: WeatherPart;
+  /** phiếu xuất kho sinh từ phần vật liệu của nhật ký */
+  voucherCode?: string;
 }
 
 export interface Material {
@@ -407,6 +409,7 @@ export interface EquipmentShift {
   logged?: boolean; // đã cập nhật nhật trình
   /** Phê duyệt nhật trình: lái xe / tổ trưởng gửi → Chỉ huy trưởng duyệt (chỉ ca đã duyệt mới được cộng giờ máy, km, nhiên liệu) */
   approval?: "cho_duyet" | "da_duyet" | "tra_lai";
+  logId?: ID; // ca máy sinh từ nhật ký thi công
   route?: string; // lịch trình (xe ô tô): điểm đi → điểm đến, nội dung
   kmStart?: number; // chỉ số đồng hồ đầu ca
   kmEnd?: number; // chỉ số đồng hồ cuối ca
@@ -831,6 +834,7 @@ export interface CostDoc {
   mtc: number; // CPMTC
   sxc: number; // CPSXC
   vat: number; // thuế GTGT đầu vào
+  logId?: ID; // chứng từ sinh từ nhật ký thi công đã xác nhận
 }
 /** Công nợ với nhà cung cấp / thầu phụ theo hợp đồng */
 export interface Debt {

@@ -164,6 +164,7 @@ function logSummary(l: ConstructionLog) {
   const cong = l.labor.reduce((s, x) => s + x.workdays, 0);
   if (cong) parts.push(`${fmtNumber(cong)} công`);
   if (l.machines?.length) parts.push(`${l.machines.length} máy (${fmtNumber(l.machines.reduce((s, m) => s + m.qty, 0))} ca)`);
+  if (l.voucherCode) parts.push(`phiếu xuất ${l.voucherCode}`);
   return parts.join(" · ");
 }
 

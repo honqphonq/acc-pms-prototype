@@ -18,6 +18,7 @@ import { fmtNumber } from "@/utils/format";
 import { cn } from "@/utils/cn";
 import type { LaborLine, LogMachineLine, LogMaterialLine, TaskStatus, WeatherPart } from "@/types";
 import { Select } from "@/components/ui/select";
+import { getStockRows } from "@/services/selectors";
 
 export const p1 = (v: number) => `${(v * 100).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
 export const n1 = (v: number) => v.toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
@@ -86,6 +87,7 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
   const matOpts = inv.map((i) => db.materials.find((m) => m.id === i.materialId)).filter(Boolean).map((m) => ({ value: m!.id, label: `${m!.code} – ${m!.name}` }));
   const machinesHere = db.equipment.filter((e) => e.currentProjectId === task.projectId);
   const matOf = (id: string) => db.materials.find((m) => m.id === id);
+  const stock = getStockRows(db).filter((r) => r.inv.projectId === task.projectId);
   const laborKey = (l: { role: string; grade: string }) => `${l.role}|${l.grade}`;
 
   const submit = (draft: boolean) => {
@@ -156,23 +158,26 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
             <FormSection title={`Vật liệu (${materials.length})`}>
               <div className="overflow-x-auto">
                 <table className="w-full text-[13px]">
-                  <thead><tr><th className={cn(th, "w-8")}>STT</th><th className={th}>Vật liệu</th><th className={th}>Kho xuất</th><th className={th}>Thời gian xuất</th><th className={cn(th, "text-right")}>Số lượng</th><th className={cn(th, "pl-3")}>Đơn vị</th><th /></tr></thead>
+                  <thead><tr><th className={cn(th, "w-8")}>STT</th><th className={th}>Vật liệu</th><th className={th}>Kho xuất</th><th className={th}>Thời gian xuất</th><th className={cn(th, "pr-3 text-right")}>Tồn kho</th><th className={cn(th, "text-right")}>Số lượng</th><th className={cn(th, "pl-3")}>Đơn vị</th><th /></tr></thead>
                   <tbody>
                     {materials.map((m, i) => {
                       const set = (c: Partial<LogMaterialLine>) => setMaterials(materials.map((x, j) => (j === i ? { ...x, ...c } : x)));
                       return (
                         <tr key={i} className="border-t border-slate-100 align-middle">
                           <td className="py-1 text-slate-500">{i + 1}</td>
-                          <td className="min-w-[240px] py-1 pr-2"><Select title={matOf(m.materialId)?.name} value={m.materialId} placeholder="— Chọn vật liệu —" options={matOpts} onChange={(e) => set({ materialId: e.target.value, unit: matOf(e.target.value)?.unit ?? "" })} /></td>
-                          <td className="min-w-[260px] pr-2"><Select title={m.warehouse} value={m.warehouse} options={warehouses.map((w) => ({ value: w, label: w }))} onChange={(e) => set({ warehouse: e.target.value })} /></td>
+                          <td className="min-w-[270px] py-1 pr-2"><Select title={matOf(m.materialId)?.name} value={m.materialId} placeholder="— Chọn vật liệu —" options={matOpts} onChange={(e) => set({ materialId: e.target.value, unit: matOf(e.target.value)?.unit ?? "" })} /></td>
+                          <td className="min-w-[190px] pr-2"><Select title={m.warehouse} value={m.warehouse} options={warehouses.map((w) => ({ value: w, label: w }))} onChange={(e) => set({ warehouse: e.target.value })} /></td>
                           <td className="pr-2">{time(m.time, (v) => set({ time: v }))}</td>
-                          <td className="pr-2"><NumberInput className="h-8 w-24 text-right" value={m.qty} onChange={(v) => set({ qty: v })} /></td>
+                          {(() => { const st = stock.find((r) => r.material.id === m.materialId); const left = (st?.onHand ?? 0) + (editing?.status === "da_xac_nhan" && editing.materials?.find((x) => x.materialId === m.materialId)?.qty || 0); const short = !!m.materialId && m.qty > left; return <>
+                            <td className={cn("tabular whitespace-nowrap pr-3 text-right text-[12.5px]", short ? "font-semibold text-rose-600" : "text-slate-500")}>{m.materialId ? fmtNumber(left) : "—"}</td>
+                            <td className="pr-2"><NumberInput className={cn("h-8 w-24 text-right", short && "border-rose-400")} value={m.qty} onChange={(v) => set({ qty: v })} /></td>
+                          </>; })()}
                           <td className="pl-3 pr-2 text-slate-600">{m.unit || "—"}</td>
                           <td className="w-8">{del(() => setMaterials(materials.filter((_, j) => j !== i)))}</td>
                         </tr>
                       );
                     })}
-                    {!materials.length && <tr><td colSpan={7} className="py-4 text-center text-[12.5px] text-slate-400">Chưa có vật liệu xuất dùng trong ngày</td></tr>}
+                    {!materials.length && <tr><td colSpan={8} className="py-4 text-center text-[12.5px] text-slate-400">Chưa có vật liệu xuất dùng trong ngày</td></tr>}
                   </tbody>
                 </table>
               </div>
