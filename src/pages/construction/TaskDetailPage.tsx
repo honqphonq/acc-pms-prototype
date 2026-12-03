@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
-import { ArrowLeft, CheckCircle2, Pencil, Trash2 } from "lucide-react";
+import { ArrowLeft, CheckCircle2, Copy, MoreHorizontal, NotebookPen, Pencil, Trash2, UserPlus } from "lucide-react";
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuSeparator, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
+import { WatchersDialog } from "./WatchersDialog";
 import { toast } from "sonner";
 import { useDb } from "@/hooks/useDb";
 import { useAuth } from "@/hooks/useAuth";
@@ -14,9 +16,9 @@ import { SitePhoto } from "@/components/common/SitePhoto";
 import { EmptyState } from "@/components/common/EmptyState";
 import { ActivityLog, type ActivityItem } from "@/components/common/ActivityLog";
 import { useConfirm } from "@/components/common/ConfirmProvider";
-import { TaskUpdateForm, n1, p1 } from "./TaskUpdateForm";
+import { n1, p1 } from "./TaskUpdateForm";
 import { TaskFormDialog } from "./TaskFormDialog";
-import { confirmLog, deleteLog, deleteTask } from "@/services/actions";
+import { confirmLog, deleteLog, deleteTask, duplicateTask } from "@/services/actions";
 import { TaskProgressDialog } from "./TaskProgressDialog";
 import { cn } from "@/utils/cn";
 import { DEMO_TODAY } from "@/utils/date";
@@ -24,6 +26,7 @@ import { taskActualPct, taskHealth, taskPlannedPct, TASK_HEALTH_LABEL } from "@/
 import { TASK_STATUS } from "@/utils/constants";
 import { diffDays } from "@/utils/date";
 import { fmtDate, fmtNumber } from "@/utils/format";
+import type { ConstructionLog } from "@/types";
 
 /** Màn hình chi tiết công việc: thông tin, cập nhật kết quả (tự tính %), lịch sử nhật ký & hình ảnh */
 export default function TaskDetailPage() {
@@ -35,6 +38,8 @@ export default function TaskDetailPage() {
   const [editOpen, setEditOpen] = useState(false);
   const [editLog, setEditLog] = useState<string | null>(null);
   const [quick, setQuick] = useState<string | null>(null);
+  const [diary, setDiary] = useState(false);
+  const [watchOpen, setWatchOpen] = useState(false);
   const task = db.constructionPlans.find((t) => t.id === taskId);
   const backTo = `/construction/plan/${projectId}`;
   if (!task) return <Card><EmptyState title="Không tìm thấy công việc" description="Công việc có thể đã bị xóa." action={<Button onClick={() => navigate(backTo)}>Về kế hoạch thi công</Button>} /></Card>;
@@ -46,6 +51,9 @@ export default function TaskDetailPage() {
   const logs = db.constructionLogs.filter((l) => l.taskId === task.id).sort((a, b) => b.date.localeCompare(a.date));
   const a = taskActualPct(task);
   const pl = taskPlannedPct(task);
+  const isManager = can("plan.edit");
+  const isAssignee = user?.id === task.assigneeId;
+  const watchers = task.watcherIds ?? [];
   const h = taskHealth({ actual: a, planned: pl, plannedEnd: task.plannedEnd, plannedStart: task.plannedStart, actualEnd: task.actualEnd });
 
   return (
@@ -60,16 +68,26 @@ export default function TaskDetailPage() {
             {!task.isGroup && <Badge tone={TASK_HEALTH_LABEL[h].tone}>{TASK_HEALTH_LABEL[h].label}</Badge>}
           </h1>
         </div>
-        {can("plan.edit") && (
-          <div className="flex gap-2">
-            <Button variant="outline" onClick={() => setEditOpen(true)}><Pencil /> Sửa / giao lại</Button>
-            <Button variant="ghost" className="text-rose-600" onClick={async () => { if (await confirm({ title: `Xóa công việc ${task.code}?`, description: "Công việc cùng nhật ký liên quan sẽ bị xóa; tiến độ dự án được tính lại.", destructive: true, confirmText: "Xóa" })) { run(deleteTask, task.id); toast.success("Đã xóa công việc"); navigate(backTo); } }}><Trash2 /> Xóa</Button>
-          </div>
+        {(isManager || isAssignee) && (
+          <DropdownMenu>
+            <DropdownMenuTrigger asChild><Button variant="outline" size="icon" aria-label="Thao tác"><MoreHorizontal /></Button></DropdownMenuTrigger>
+            <DropdownMenuContent align="end" className="w-64">
+              {isManager && <DropdownMenuItem onClick={() => setEditOpen(true)}><Pencil /> Chỉnh sửa thông tin công việc</DropdownMenuItem>}
+              <DropdownMenuItem onClick={() => setWatchOpen(true)}><UserPlus /> Thêm người theo dõi</DropdownMenuItem>
+              {isManager && <DropdownMenuItem onClick={() => { const next = run(duplicateTask, task.id); const t = [...next.constructionPlans].reverse().find((x) => x.projectId === task.projectId && x.name === `${task.name} (bản sao)`); toast.success("Đã nhân bản công việc"); if (t) navigate(`/construction/plan/${projectId}/task/${t.id}`); }}><Copy /> Nhân bản công việc</DropdownMenuItem>}
+              {!task.isGroup && <DropdownMenuItem onClick={() => { setEditLog(null); setDiary(true); }}><NotebookPen /> Nhật ký thi công</DropdownMenuItem>}
+              {isManager && <>
+                <DropdownMenuSeparator />
+                <DropdownMenuItem className="text-rose-600 focus:text-rose-600" onClick={async () => { if (await confirm({ title: `Xóa công việc ${task.code}?`, description: "Công việc cùng nhật ký liên quan sẽ bị xóa; tiến độ dự án được tính lại.", destructive: true, confirmText: "Xóa" })) { run(deleteTask, task.id); toast.success("Đã xóa công việc"); navigate(backTo); } }}><Trash2 /> Xóa công việc</DropdownMenuItem>
+              </>}
+            </DropdownMenuContent>
+          </DropdownMenu>
         )}
       </div>
 
-      <Card className="grid gap-4 p-4 sm:grid-cols-2 lg:grid-cols-5">
+      <Card className="grid gap-4 p-4 sm:grid-cols-2 lg:grid-cols-6">
         <div><div className="mb-1 text-[11.5px] text-slate-500">Người thực hiện</div><UserCell userId={task.assigneeId} sub="" /></div>
+        <div><div className="mb-1 text-[11.5px] text-slate-500">Người theo dõi</div>{watchers.length ? <div className="space-y-1">{watchers.map((w) => <UserCell key={w} userId={w} sub="" />)}</div> : <span className="text-[13px] text-slate-400">—</span>}</div>
         <div><div className="mb-1 text-[11.5px] text-slate-500">Tổ thực hiện</div><div className="text-[13px] font-medium text-slate-800">{task.team || "—"}</div></div>
         <div><div className="mb-1 text-[11.5px] text-slate-500">Kế hoạch</div><div className="text-[13px] font-medium text-slate-800">{fmtDate(task.plannedStart)} – {fmtDate(task.plannedEnd)}</div><div className="text-[11px] text-slate-400">{diffDays(task.plannedStart, task.plannedEnd) + 1} ngày{task.expectedEnd && task.expectedEnd !== task.plannedEnd ? ` · dự kiến xong ${fmtDate(task.expectedEnd)}` : ""}</div></div>
         <div><div className="mb-1 text-[11.5px] text-slate-500">Thực tế</div><div className="text-[13px] font-medium text-slate-800">{task.actualStart ? `${fmtDate(task.actualStart)} – ${a >= 1 && task.actualEnd ? fmtDate(task.actualEnd) : "đang thực hiện"}` : "Chưa bắt đầu"}</div>{a >= 1 && task.actualEnd && <div className="text-[11px] text-slate-400">Hoàn thành thực tế {fmtDate(task.actualEnd)}</div>}</div>
@@ -92,12 +110,7 @@ export default function TaskDetailPage() {
             ))}
           </CardContent>
         </Card>
-      ) : (
-        <Card className="overflow-hidden">
-          <div className="border-b px-5 py-3 text-[13px] font-semibold uppercase tracking-wide text-slate-700">Cập nhật kết quả thực hiện</div>
-          <TaskUpdateForm taskId={task.id} editLogId={editLog} onEditDone={() => setEditLog(null)} />
-        </Card>
-      )}
+      ) : null}
 
       {!task.isGroup && <TaskLinks taskId={task.id} />}
 
@@ -112,11 +125,11 @@ export default function TaskDetailPage() {
           const out: ActivityItem[] = [{
             id: l.id, at: `${l.date}T17:00`, userId: l.reporterId,
             text: <>cập nhật khối lượng <b className="text-slate-800">+{fmtNumber(l.qty)} {task.unit}</b> (lũy kế {fmtNumber(c)} {task.unit}{pctTxt}){l.status === "nhap" && <Badge className="ml-1">Nháp</Badge>}</>,
-            extra: (l.content || l.photos.length > 0) && <div className={cn("rounded-md bg-slate-50 px-2.5 py-1.5 text-[12.5px] text-slate-600", editLog === l.id && "ring-2 ring-sky-300")}>{l.content}{l.photos.length > 0 && <div className="mt-1.5 flex gap-1">{l.photos.slice(0, 4).map((ph, k) => <SitePhoto key={k} kind={ph} caption={false} className="h-10 w-14" />)}</div>}</div>,
+            extra: (l.content || l.photos.length > 0) && <div className={cn("rounded-md bg-slate-50 px-2.5 py-1.5 text-[12.5px] text-slate-600", editLog === l.id && "ring-2 ring-sky-300")}>{l.content}{logSummary(l) && <div className="mt-1 text-[11.5px] text-slate-500">{logSummary(l)}</div>}{l.photos.length > 0 && <div className="mt-1.5 flex gap-1">{l.photos.slice(0, 4).map((ph, k) => <SitePhoto key={k} kind={ph} caption={false} className="h-10 w-14" />)}</div>}</div>,
             actions: <>
               {l.status === "da_gui" && can("log.confirm") && <Button size="xs" variant="success" onClick={() => { run(confirmLog, l.id, user!.id); toast.success("Đã xác nhận kết quả"); }}><CheckCircle2 /> Xác nhận</Button>}
-              {can("progress.update") && <>
-                <Button size="icon-sm" variant="ghost" aria-label="Sửa" className="text-slate-400 opacity-0 group-hover:opacity-100" onClick={() => { setEditLog(l.id); window.scrollTo({ top: 300, behavior: "smooth" }); }}><Pencil /></Button>
+              {(can("progress.update") || isAssignee) && <>
+                <Button size="icon-sm" variant="ghost" aria-label="Sửa" className="text-slate-400 opacity-0 group-hover:opacity-100" onClick={() => { setEditLog(l.id); setDiary(true); }}><Pencil /></Button>
                 <Button size="icon-sm" variant="ghost" aria-label="Xóa" className="text-slate-400 opacity-0 hover:text-rose-600 group-hover:opacity-100" onClick={async () => { if (await confirm({ title: `Xóa bản ghi ngày ${fmtDate(l.date)}?`, description: "Lũy kế, tiến độ và trạng thái công việc sẽ được tính lại.", destructive: true, confirmText: "Xóa" })) { run(deleteLog, l.id); if (editLog === l.id) setEditLog(null); toast.success("Đã xóa bản ghi"); } }}><Trash2 /></Button>
               </>}
             </>,
@@ -129,14 +142,27 @@ export default function TaskDetailPage() {
         return (
           <Card>
             <CardHeader><CardTitle>Lịch sử hoạt động</CardTitle>{task.actualQty > task.contractQty && task.contractQty > 0 && <Badge tone="warning">Khối lượng phát sinh: {fmtNumber(task.actualQty - task.contractQty)} {task.unit}</Badge>}</CardHeader>
-            <CardContent><ActivityLog items={items} empty="Chưa có cập nhật – nhập khối lượng thực hiện ở form phía trên." /></CardContent>
+            <CardContent><ActivityLog items={items} empty="Chưa có nhật ký thi công." /></CardContent>
           </Card>
         );
       })()}
       <TaskProgressDialog taskId={quick} open={!!quick} onOpenChange={(o) => !o && setQuick(null)} />
+      <TaskProgressDialog taskId={diary ? task.id : null} open={diary} onOpenChange={(o) => { setDiary(o); if (!o) setEditLog(null); }} editLogId={editLog} allowEdit={isAssignee} />
+      <WatchersDialog open={watchOpen} onOpenChange={setWatchOpen} task={task} />
       <TaskFormDialog open={editOpen} onOpenChange={setEditOpen} projectId={task.projectId} task={task} />
     </div>
   );
+}
+
+/** Tóm tắt nhật ký: thời tiết, vật liệu, nhân công, máy */
+function logSummary(l: ConstructionLog) {
+  const parts: string[] = [];
+  if (l.weatherAm || l.weatherPm) parts.push(`Sáng ${l.weatherAm?.cond ?? ""}${l.weatherAm?.temp ? ` ${l.weatherAm.temp}°C` : ""} · Chiều ${l.weatherPm?.cond ?? ""}${l.weatherPm?.temp ? ` ${l.weatherPm.temp}°C` : ""}`);
+  if (l.materials?.length) parts.push(`${l.materials.length} vật liệu`);
+  const cong = l.labor.reduce((s, x) => s + x.workdays, 0);
+  if (cong) parts.push(`${fmtNumber(cong)} công`);
+  if (l.machines?.length) parts.push(`${l.machines.length} máy (${fmtNumber(l.machines.reduce((s, m) => s + m.qty, 0))} ca)`);
+  return parts.join(" · ");
 }
 
 /** Liên kết công việc (FS/SS) */

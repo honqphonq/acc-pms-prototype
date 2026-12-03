@@ -154,6 +154,8 @@ export interface PlanTask {
   predecessors?: TaskDependency[];
   /** đánh giá chất lượng / nghiệm thu nội bộ */
   quality?: QualityEvaluation | null;
+  /** người theo dõi: nhận thông báo khi công việc được cập nhật */
+  watcherIds?: ID[];
 }
 
 export interface TaskDependency {
@@ -173,7 +175,12 @@ export interface LaborLine {
   grade: string;
   people: number;
   workdays: number;
+  from?: string;
+  to?: string;
 }
+export interface LogMaterialLine { materialId: ID; warehouse: string; time: string; qty: number; unit: string }
+export interface LogMachineLine { equipmentId: ID; from: string; to: string; qty: number; unit: string }
+export interface WeatherPart { cond: string; temp: string }
 
 export interface ConstructionLog {
   id: ID;
@@ -189,6 +196,10 @@ export interface ConstructionLog {
   status: "nhap" | "da_gui" | "da_xac_nhan";
   labor: LaborLine[];
   photos: string[]; // mock photo keys
+  materials?: LogMaterialLine[];
+  machines?: LogMachineLine[];
+  weatherAm?: WeatherPart;
+  weatherPm?: WeatherPart;
 }
 
 export interface Material {

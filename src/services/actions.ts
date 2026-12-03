@@ -164,6 +164,21 @@ export function createTask(db: Database, input: TaskInput): Database {
   return pushNotification(db, { type: "task", severity: "info", title: "Giao việc mới", message: `${task.code} ${task.name} được giao cho ${assignee?.name ?? ""}.`, projectId: input.projectId, link: `/construction/plan/${input.projectId}/task/${task.id}`, to: [input.assigneeId] });
 }
 export const updateTask = (db: Database, id: ID, changes: Partial<PlanTask>) => patch(db, "constructionPlans", id, changes);
+/** Thêm / bớt người theo dõi; người mới được báo */
+export function setTaskWatchers(db: Database, id: ID, watcherIds: ID[], byId: ID): Database {
+  const task = db.constructionPlans.find((t) => t.id === id);
+  if (!task) return db;
+  const added = watcherIds.filter((w) => !(task.watcherIds ?? []).includes(w));
+  db = patch(db, "constructionPlans", id, { watcherIds });
+  if (!added.length) return db;
+  return pushNotification(db, { type: "task", severity: "info", title: "Bạn được thêm theo dõi công việc", message: `${task.code} ${task.name}`, projectId: task.projectId, link: `/construction/plan/${task.projectId}/task/${task.id}`, to: added, from: byId });
+}
+/** Nhân bản công việc: chép thông tin kế hoạch, chưa có khối lượng thực hiện */
+export function duplicateTask(db: Database, id: ID): Database {
+  const t = db.constructionPlans.find((x) => x.id === id);
+  if (!t) return db;
+  return createTask(db, { projectId: t.projectId, itemId: t.itemId, parentId: t.parentId, name: `${t.name} (bản sao)`, assigneeId: t.assigneeId, team: t.team, unit: t.unit, contractQty: t.contractQty, unitPrice: t.unitPrice, plannedStart: t.plannedStart, plannedEnd: t.plannedEnd, isGroup: t.isGroup, note: t.note, predecessors: t.predecessors, estimateLineIds: t.estimateLineIds });
+}
 export function deleteTask(db: Database, id: ID): Database {
   const ids = new Set([id, ...db.constructionPlans.filter((t) => t.parentId === id).map((t) => t.id)]);
   db = remove(db, "constructionPlans", (t) => ids.has(t.id));
@@ -220,7 +235,9 @@ export function addConstructionLog(db: Database, input: LogInput): Database {
   if (input.status === "nhap") return db; // lưu nháp: chưa cộng khối lượng
   db = recomputeTask(db, task.id);
   const p = db.projects.find((x) => x.id === task.projectId)!;
-  return pushNotification(db, { type: "task", severity: "info", title: "Cập nhật khối lượng mới", message: `${task.code} ${task.name}: +${input.qty.toLocaleString("vi-VN")} ${task.unit} (${input.date.split("-").reverse().join("/")}).`, projectId: p.id, link: `/construction/plan/${p.id}/task/${task.id}` });
+  const n = { type: "task" as const, severity: "info" as const, title: "Cập nhật khối lượng mới", message: `${task.code} ${task.name}: +${input.qty.toLocaleString("vi-VN")} ${task.unit} (${input.date.split("-").reverse().join("/")}).`, projectId: p.id, link: `/construction/plan/${p.id}/task/${task.id}` };
+  const base = notificationRecipients(db, { ...n, id: "", createdAt: "", read: false });
+  return pushNotification(db, { ...n, to: [...base, ...(task.watcherIds ?? [])], from: input.reporterId });
 }
 export function updateConstructionLog(db: Database, id: ID, changes: Partial<ConstructionLog>): Database {
   const log = db.constructionLogs.find((l) => l.id === id);
