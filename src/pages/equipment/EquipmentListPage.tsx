@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { Download, Eye, MoreHorizontal, Pencil, Plus, Trash2, Truck, Upload } from "lucide-react";
 import { toast } from "sonner";
 import { useDb } from "@/hooks/useDb";
@@ -69,10 +69,10 @@ export default function EquipmentListPage() {
       else { const ss = db.equipmentShifts.filter((s) => s.equipmentId === e.id && s.projectId === e.currentProjectId && shiftCounted(s) && (s.km ?? 0) > 0); const km = ss.reduce((x, s) => x + (s.km ?? 0), 0); rate = km ? (ss.reduce((x, s) => x + s.fuelLiters, 0) / km) * 100 : null; }
       const over = rate != null && rate > e.fuelNorm * 1.08;
       return <Tip content={`Nhiên liệu từ khi về công trình: ${fmtNumber(w.fuel, 0)} lít · định mức ${e.fuelNorm} ${fuelUnit(e)}${rate != null ? ` · thực tế ${fmtNumber(rate, 1)} ${fuelUnit(e)}` : ""}`}>
-        <div className="whitespace-nowrap"><div className="text-[13px] text-slate-800">{fmtNumber(w.fuel, 0)} lít</div><div className={cn("text-[11.5px]", over ? "font-semibold text-rose-600" : "text-slate-400")}>{rate != null ? `${fmtNumber(rate, 1)} / ` : "ĐM "}{e.fuelNorm} {fuelUnit(e)}</div></div>
+        <span className={cn("whitespace-nowrap text-[13px]", over ? "font-semibold text-rose-600" : "text-slate-800")}>{fmtNumber(w.fuel, 0)} lít</span>
       </Tip>;
     } },
-    { key: "user", header: "Người sử dụng", sortValue: (e) => opName(e)?.name ?? "zzz", filterValue: (e) => opName(e)?.name ?? "", cell: (e) => { const o = opName(e); return o ? <div className="whitespace-nowrap"><div className="text-[13px] text-slate-800">{o.name}</div><div className="text-[11.5px] text-slate-400">{o.phone}</div></div> : <span className="text-slate-300">—</span>; } },
+    { key: "user", header: "Người sử dụng", sortValue: (e) => opName(e)?.name ?? "zzz", filterValue: (e) => opName(e)?.name ?? "", cell: (e) => { const o = opName(e); return o ? <Link to={`/equipment/operators?id=${o.id}`} onClick={(ev) => ev.stopPropagation()} className="whitespace-nowrap text-[13px] text-primary hover:underline">{o.name}</Link> : <span className="text-slate-300">—</span>; } },
     { key: "price", header: "Giá mua / Đơn giá thuê", align: "right", sortValue: (e) => e.purchasePrice ?? e.rentalRate ?? 0, cell: (e) => (e.ownership === "so_huu" ? (e.purchasePrice ? <span className="whitespace-nowrap">{fmtNumber(e.purchasePrice / 1e9, 2)} tỷ</span> : <span className="text-slate-300">—</span>) : e.rentalRate ? <span className="whitespace-nowrap text-purple-700">{fmtNumber(e.rentalRate / 1e6, 1)} tr/ca</span> : <span className="text-slate-300">—</span>) },
     { key: "st", header: "Trạng thái", sortValue: (e) => e.status, cell: (e) => <StatusBadge map={EQUIPMENT_STATUS} value={e.status} /> },
     {
