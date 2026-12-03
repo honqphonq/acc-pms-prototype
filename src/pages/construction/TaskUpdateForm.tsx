@@ -30,7 +30,6 @@ export const n1 = (v: number) => v.toLocaleString("vi-VN", { minimumFractionDigi
 const LABOR_TYPES: { role: string; grade: string }[] = [
   { role: "Thợ chính", grade: "3,5/7" }, { role: "Phụ hồ", grade: "2/7" }, { role: "Thợ bê tông", grade: "3,5/7" }, { role: "Thợ cốt thép", grade: "3/7" }, { role: "Thợ vận hành", grade: "3/7" },
 ];
-const WEATHER = ["Nắng", "Nắng nhẹ", "Nắng nóng", "Nhiều mây", "Âm u", "Mưa nhỏ", "Mưa to"];
 type Tab = "kl" | "vl" | "nc" | "may";
 
 export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footerExtra, className, editLogId, onEditDone, allowEdit }: { taskId: string; active?: boolean; onDone?: () => void; onCancel?: () => void; footerExtra?: React.ReactNode; className?: string; editLogId?: string | null; onEditDone?: () => void; allowEdit?: boolean }) {
@@ -47,8 +46,8 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
   const [labor, setLabor] = useState<LaborLine[]>([]);
   const [materials, setMaterials] = useState<LogMaterialLine[]>([]);
   const [machines, setMachines] = useState<LogMachineLine[]>([]);
-  const [am, setAm] = useState<WeatherPart>({ cond: "Nắng", temp: "" });
-  const [pm, setPm] = useState<WeatherPart>({ cond: "Nắng", temp: "" });
+  const [am, setAm] = useState<WeatherPart>({ cond: "", temp: "" });
+  const [pm, setPm] = useState<WeatherPart>({ cond: "", temp: "" });
   const [photos, setPhotos] = useState<string[]>([]);
   const [error, setError] = useState("");
   const [version, setVersion] = useState(0);
@@ -58,10 +57,10 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
     if (editing) {
       setDate(editing.date); setQty(editing.qty); setContent(editing.content); setLabor(editing.labor); setPhotos(editing.photos);
       setMaterials(editing.materials ?? []); setMachines(editing.machines ?? []);
-      setAm(editing.weatherAm ?? { cond: editing.weather || "Nắng", temp: "" }); setPm(editing.weatherPm ?? { cond: editing.weather || "Nắng", temp: "" });
+      setAm(editing.weatherAm ?? { cond: editing.weather || "", temp: "" }); setPm(editing.weatherPm ?? { cond: editing.weather || "", temp: "" });
     } else {
       setDate(DEMO_TODAY); setQty(0); setContent(""); setPhotos([]); setMaterials([]); setMachines([]);
-      setAm({ cond: "Nắng", temp: "" }); setPm({ cond: "Nắng", temp: "" });
+      setAm({ cond: "", temp: "" }); setPm({ cond: "", temp: "" });
       setLabor([{ role: "Thợ chính", grade: "3,5/7", people: 8, workdays: 8, from: "07:00", to: "17:00" }, { role: "Phụ hồ", grade: "2/7", people: 6, workdays: 6, from: "07:00", to: "17:00" }]);
     }
     setExpectedEnd(task.expectedEnd ?? task.plannedEnd);
@@ -94,7 +93,7 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
     const body = {
       date, qty: qty || 0, content: content || `Thực hiện ${fmtNumber(qty || 0)} ${task.unit} ${task.name.toLowerCase()}`,
       labor, photos, materials: materials.filter((m) => m.materialId && m.qty > 0), machines: machines.filter((m) => m.equipmentId && m.qty > 0),
-      weather: am.cond, weatherAm: am, weatherPm: pm,
+      weather: am.cond || pm.cond, weatherAm: am, weatherPm: pm,
     };
     if (editing) {
       run(updateConstructionLog, editing.id, { ...body, status: draft ? "nhap" : editing.status === "nhap" ? "da_gui" : editing.status });
@@ -102,7 +101,7 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
       onEditDone?.();
     } else {
       run(addConstructionLog, { taskId: task.id, ...body, shift: "Ca ngày 07:00 – 17:00", reporterId: user!.id, status: draft ? "nhap" : "da_gui" });
-      toast.success(draft ? "Đã lưu nháp" : `Đã cập nhật: lũy kế ${n1(after)} ${task.unit} (${p1(pctAfter)})`, { description: over ? `Vượt khối lượng hợp đồng ${n1(over)} ${task.unit} – khối lượng phát sinh` : draft ? undefined : "Tiến độ hạng mục, dự án và Gantt đã được tính lại." });
+      toast.success(draft ? "Đã lưu nháp" : `Đã gửi nhật ký – lũy kế ${n1(after)} ${task.unit} (${p1(pctAfter)})`, { description: over ? `Vượt khối lượng hợp đồng ${n1(over)} ${task.unit} – khối lượng phát sinh` : draft ? undefined : "Tiến độ hạng mục, dự án và Gantt đã được tính lại." });
     }
     if (!draft && expectedEnd && expectedEnd !== (task.expectedEnd ?? task.plannedEnd)) run(updateTask, task.id, { expectedEnd });
     setVersion((v) => v + 1);
@@ -115,11 +114,11 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
   const th = "whitespace-nowrap py-1.5 text-left text-[11px] font-medium uppercase text-slate-500";
   const del = (fn: () => void) => <button className="text-slate-400 hover:text-rose-600" onClick={fn} aria-label="Xóa dòng"><Trash2 className="h-4 w-4" /></button>;
   const addBtn = (label: string, fn: () => void) => <button className="mt-2 flex items-center gap-1 text-xs font-medium text-primary hover:underline disabled:opacity-50" disabled={!canEdit} onClick={fn}><Plus className="h-3.5 w-3.5" /> {label}</button>;
-  const time = (v: string | undefined, on: (v: string) => void) => <Input type="time" className="h-8 w-[84px] px-1.5" value={v ?? ""} onChange={(e) => on(e.target.value)} />;
+  const time = (v: string | undefined, on: (v: string) => void) => <Input type="time" className="h-8 w-[104px] px-2" value={v ?? ""} onChange={(e) => on(e.target.value)} />;
 
   return (
     <div className={cn("flex min-h-0 flex-col", className)}>
-      <div className="grid flex-1 gap-4 overflow-y-auto bg-slate-50/60 p-5 lg:grid-cols-[1fr_290px]">
+      <div className="grid flex-1 gap-4 overflow-y-auto bg-slate-50/60 p-5 lg:grid-cols-[1fr_280px]">
         <div className="min-w-0 space-y-3">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div className="flex rounded-lg border bg-white p-0.5">
@@ -167,18 +166,18 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
             <FormSection title={`Vật liệu (${materials.length})`}>
               <div className="overflow-x-auto">
                 <table className="w-full text-[13px]">
-                  <thead><tr><th className={cn(th, "w-8")}>STT</th><th className={th}>Vật liệu</th><th className={th}>Kho xuất</th><th className={th}>Thời gian xuất</th><th className={cn(th, "text-right")}>Số lượng</th><th className={th}>Đơn vị</th><th /></tr></thead>
+                  <thead><tr><th className={cn(th, "w-8")}>STT</th><th className={th}>Vật liệu</th><th className={th}>Kho xuất</th><th className={th}>Thời gian xuất</th><th className={cn(th, "text-right")}>Số lượng</th><th className={cn(th, "pl-3")}>Đơn vị</th><th /></tr></thead>
                   <tbody>
                     {materials.map((m, i) => {
                       const set = (c: Partial<LogMaterialLine>) => setMaterials(materials.map((x, j) => (j === i ? { ...x, ...c } : x)));
                       return (
                         <tr key={i} className="border-t border-slate-100 align-middle">
                           <td className="py-1 text-slate-500">{i + 1}</td>
-                          <td className="min-w-[200px] py-1 pr-2"><Select className="h-8" value={m.materialId} placeholder="— Chọn vật liệu —" options={matOpts} onChange={(e) => set({ materialId: e.target.value, unit: matOf(e.target.value)?.unit ?? "" })} /></td>
-                          <td className="min-w-[150px] pr-2"><Select value={m.warehouse} options={warehouses.map((w) => ({ value: w, label: w }))} onChange={(e) => set({ warehouse: e.target.value })} /></td>
+                          <td className="min-w-[240px] py-1 pr-2"><Select title={matOf(m.materialId)?.name} value={m.materialId} placeholder="— Chọn vật liệu —" options={matOpts} onChange={(e) => set({ materialId: e.target.value, unit: matOf(e.target.value)?.unit ?? "" })} /></td>
+                          <td className="min-w-[260px] pr-2"><Select title={m.warehouse} value={m.warehouse} options={warehouses.map((w) => ({ value: w, label: w }))} onChange={(e) => set({ warehouse: e.target.value })} /></td>
                           <td className="pr-2">{time(m.time, (v) => set({ time: v }))}</td>
                           <td className="pr-2"><NumberInput className="h-8 w-24 text-right" value={m.qty} onChange={(v) => set({ qty: v })} /></td>
-                          <td className="pr-2 text-slate-600">{m.unit || "—"}</td>
+                          <td className="pl-3 pr-2 text-slate-600">{m.unit || "—"}</td>
                           <td className="w-8">{del(() => setMaterials(materials.filter((_, j) => j !== i)))}</td>
                         </tr>
                       );
@@ -195,7 +194,7 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
             <FormSection title={`Nhân công (${labor.length})`} right={task.team ? <span className="text-[11px] text-slate-500">{task.team}</span> : undefined}>
               <div className="overflow-x-auto">
                 <table className="w-full text-[13px]">
-                  <thead><tr><th className={cn(th, "w-8")}>STT</th><th className={th}>Nhân công</th><th className={th}>Giờ làm</th><th className={cn(th, "text-right")}>Số lượng</th><th className={th}>Đơn vị</th><th /></tr></thead>
+                  <thead><tr><th className={cn(th, "w-8")}>STT</th><th className={th}>Nhân công</th><th className={th}>Giờ làm</th><th className={cn(th, "text-right")}>Số lượng</th><th className={cn(th, "pl-3")}>Đơn vị</th><th /></tr></thead>
                   <tbody>
                     {labor.map((l, i) => {
                       const set = (c: Partial<LaborLine>) => setLabor(labor.map((x, j) => (j === i ? { ...x, ...c } : x)));
@@ -206,12 +205,12 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
                           <td className="min-w-[200px] py-1 pr-2"><Select value={laborKey(l)} options={opts.map((t) => ({ value: laborKey(t), label: `${t.role} ${t.grade}` }))} onChange={(e) => { const [role, grade] = e.target.value.split("|"); set({ role, grade }); }} /></td>
                           <td className="pr-2"><span className="flex items-center gap-1">{time(l.from ?? "07:00", (v) => set({ from: v }))}–{time(l.to ?? "17:00", (v) => set({ to: v }))}</span></td>
                           <td className="pr-2"><NumberInput className="h-8 w-24 text-right" value={l.workdays} onChange={(v) => set({ workdays: v, people: Math.ceil(v) })} /></td>
-                          <td className="pr-2 text-slate-600">công</td>
+                          <td className="pl-3 pr-2 text-slate-600">công</td>
                           <td className="w-8">{del(() => setLabor(labor.filter((_, j) => j !== i)))}</td>
                         </tr>
                       );
                     })}
-                    <tr className="border-t font-semibold"><td /><td className="py-1.5">Tổng</td><td /><td className="tabular pr-2 text-right">{fmtNumber(labor.reduce((s, l) => s + l.workdays, 0))}</td><td>công</td><td /></tr>
+                    <tr className="border-t font-semibold"><td /><td className="py-1.5">Tổng</td><td /><td className="tabular pr-2 text-right">{fmtNumber(labor.reduce((s, l) => s + l.workdays, 0))}</td><td className="pl-3">công</td><td /></tr>
                   </tbody>
                 </table>
               </div>
@@ -223,17 +222,17 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
             <FormSection title={`Máy thi công (${machines.length})`}>
               <div className="overflow-x-auto">
                 <table className="w-full text-[13px]">
-                  <thead><tr><th className={cn(th, "w-8")}>STT</th><th className={th}>Máy thi công</th><th className={th}>Giờ làm</th><th className={cn(th, "text-right")}>Số lượng</th><th className={th}>Đơn vị</th><th /></tr></thead>
+                  <thead><tr><th className={cn(th, "w-8")}>STT</th><th className={th}>Máy thi công</th><th className={th}>Giờ làm</th><th className={cn(th, "text-right")}>Số lượng</th><th className={cn(th, "pl-3")}>Đơn vị</th><th /></tr></thead>
                   <tbody>
                     {machines.map((m, i) => {
                       const set = (c: Partial<LogMachineLine>) => setMachines(machines.map((x, j) => (j === i ? { ...x, ...c } : x)));
                       return (
                         <tr key={i} className="border-t border-slate-100">
                           <td className="py-1 text-slate-500">{i + 1}</td>
-                          <td className="min-w-[240px] py-1 pr-2"><Select value={m.equipmentId} placeholder="— Chọn máy —" options={machinesHere.map((e) => ({ value: e.id, label: `${e.code} – ${e.name}` }))} onChange={(e) => set({ equipmentId: e.target.value })} /></td>
+                          <td className="min-w-[300px] py-1 pr-2"><Select value={m.equipmentId} placeholder="— Chọn máy —" options={machinesHere.map((e) => ({ value: e.id, label: `${e.code} – ${e.name}` }))} onChange={(e) => set({ equipmentId: e.target.value })} /></td>
                           <td className="pr-2"><span className="flex items-center gap-1">{time(m.from, (v) => set({ from: v }))}–{time(m.to, (v) => set({ to: v }))}</span></td>
                           <td className="pr-2"><NumberInput className="h-8 w-24 text-right" value={m.qty} onChange={(v) => set({ qty: v })} /></td>
-                          <td className="pr-2 text-slate-600">{m.unit}</td>
+                          <td className="pl-3 pr-2 text-slate-600">{m.unit}</td>
                           <td className="w-8">{del(() => setMachines(machines.filter((_, j) => j !== i)))}</td>
                         </tr>
                       );
@@ -248,6 +247,19 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
         </div>
 
         <div className="space-y-4">
+          <FormSection title="Thời tiết" className="h-fit">
+            <div className="space-y-3">
+              {([["Sáng", am, setAm], ["Chiều", pm, setPm]] as const).map(([label, v, set]) => (
+                <div key={label}>
+                  <div className="mb-1 flex items-center justify-between gap-2">
+                    <span className="text-[12px] font-medium text-slate-600">{label}</span>
+                    <div className="relative w-24"><Input value={v.temp} inputMode="numeric" aria-label={`Nhiệt độ ${label.toLowerCase()}`} onChange={(e) => set({ ...v, temp: e.target.value })} className="h-8 pr-7 text-right" /><span className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-xs text-slate-400">°C</span></div>
+                  </div>
+                  <Textarea rows={2} value={v.cond} placeholder="Điều kiện thời tiết" onChange={(e) => set({ ...v, cond: e.target.value })} className="min-h-0 resize-y" />
+                </div>
+              ))}
+            </div>
+          </FormSection>
           <FormSection title="Hình ảnh thi công" className="h-fit">
             <div className="grid grid-cols-2 gap-2">
               {photos.map((p, i) => (
@@ -272,19 +284,6 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
               ))}
             </div>
           </FormSection>
-          <FormSection title="Thời tiết" className="h-fit">
-            <table className="w-full text-[13px]">
-              <thead><tr><th className={th} /><th className={th}>Sáng</th><th className={th}>Chiều</th></tr></thead>
-              <tbody>
-                <tr><td className="whitespace-nowrap pr-2 text-slate-600">Điều kiện</td>
-                  <td className="py-1 pr-1"><Select value={am.cond} options={WEATHER.map((w) => ({ value: w, label: w }))} onChange={(e) => setAm({ ...am, cond: e.target.value })} /></td>
-                  <td className="py-1"><Select value={pm.cond} options={WEATHER.map((w) => ({ value: w, label: w }))} onChange={(e) => setPm({ ...pm, cond: e.target.value })} /></td></tr>
-                <tr><td className="whitespace-nowrap pr-2 text-slate-600">Nhiệt độ</td>
-                  <td className="py-1 pr-1"><div className="relative"><Input value={am.temp} inputMode="numeric" onChange={(e) => setAm({ ...am, temp: e.target.value })} className="pr-7" /><span className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-xs text-slate-400">°C</span></div></td>
-                  <td className="py-1"><div className="relative"><Input value={pm.temp} inputMode="numeric" onChange={(e) => setPm({ ...pm, temp: e.target.value })} className="pr-7" /><span className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-xs text-slate-400">°C</span></div></td></tr>
-              </tbody>
-            </table>
-          </FormSection>
         </div>
       </div>
       <div className="flex flex-wrap items-center justify-between gap-2 border-t bg-white px-5 py-3">
@@ -292,7 +291,6 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
         <div className="flex gap-2">
           {editing && <Button variant="outline" onClick={() => onEditDone?.()}>Hủy sửa</Button>}
           {onCancel && !editing && <Button variant="outline" onClick={onCancel}>Hủy</Button>}
-          {!editing && <Button variant="outline" onClick={() => submit(true)} disabled={!canEdit}>Lưu nháp</Button>}
           <Button variant="success" onClick={() => submit(false)} disabled={!canEdit}>{editing ? "Lưu thay đổi" : "Lưu nhật ký"}</Button>
         </div>
       </div>

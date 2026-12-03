@@ -157,7 +157,9 @@ export default function TaskDetailPage() {
 /** Tóm tắt nhật ký: thời tiết, vật liệu, nhân công, máy */
 function logSummary(l: ConstructionLog) {
   const parts: string[] = [];
-  if (l.weatherAm || l.weatherPm) parts.push(`Sáng ${l.weatherAm?.cond ?? ""}${l.weatherAm?.temp ? ` ${l.weatherAm.temp}°C` : ""} · Chiều ${l.weatherPm?.cond ?? ""}${l.weatherPm?.temp ? ` ${l.weatherPm.temp}°C` : ""}`);
+  const w = (lbl: string, x?: { cond: string; temp: string }) => (x && (x.cond || x.temp) ? `${lbl} ${[x.cond, x.temp && `${x.temp}°C`].filter(Boolean).join(" ")}` : "");
+  const ws = [w("Sáng", l.weatherAm), w("Chiều", l.weatherPm)].filter(Boolean);
+  if (ws.length) parts.push(ws.join(", "));
   if (l.materials?.length) parts.push(`${l.materials.length} vật liệu`);
   const cong = l.labor.reduce((s, x) => s + x.workdays, 0);
   if (cong) parts.push(`${fmtNumber(cong)} công`);

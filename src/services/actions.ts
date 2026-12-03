@@ -235,9 +235,9 @@ export function addConstructionLog(db: Database, input: LogInput): Database {
   if (input.status === "nhap") return db; // lưu nháp: chưa cộng khối lượng
   db = recomputeTask(db, task.id);
   const p = db.projects.find((x) => x.id === task.projectId)!;
-  const n = { type: "task" as const, severity: "info" as const, title: "Cập nhật khối lượng mới", message: `${task.code} ${task.name}: +${input.qty.toLocaleString("vi-VN")} ${task.unit} (${input.date.split("-").reverse().join("/")}).`, projectId: p.id, link: `/construction/plan/${p.id}/task/${task.id}` };
+  const n = { type: "task" as const, severity: "info" as const, title: "Nhật ký thi công chờ xác nhận", message: `${task.code} ${task.name}: +${input.qty.toLocaleString("vi-VN")} ${task.unit} (${input.date.split("-").reverse().join("/")}).`, projectId: p.id, link: `/construction/plan/${p.id}/task/${task.id}` };
   const base = notificationRecipients(db, { ...n, id: "", createdAt: "", read: false });
-  return pushNotification(db, { ...n, to: [...base, ...(task.watcherIds ?? [])], from: input.reporterId });
+  return pushNotification(db, { ...n, to: [p.commanderId, ...base, ...(task.watcherIds ?? [])], from: input.reporterId });
 }
 export function updateConstructionLog(db: Database, id: ID, changes: Partial<ConstructionLog>): Database {
   const log = db.constructionLogs.find((l) => l.id === id);

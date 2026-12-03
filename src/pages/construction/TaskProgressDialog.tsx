@@ -13,7 +13,7 @@ export function TaskProgressDialog({ taskId, open, onOpenChange, onViewDetail, e
   if (!task) return null;
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="max-w-6xl">
+      <DialogContent className="max-w-[1320px]">
         <DialogHeader>
           <div className="text-[11px] text-slate-500">Nhật ký thi công › {item?.name}{parent ? ` › ${parent.name}` : ""}</div>
           <DialogTitle className="flex flex-wrap items-center gap-2">
