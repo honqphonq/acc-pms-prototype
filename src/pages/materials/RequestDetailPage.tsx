@@ -46,6 +46,8 @@ export default function RequestDetailPage() {
   const canApprove = can("material.approve");
   const canPurchase = can("material.purchase");
   const total = requestValue(r);
+  const priced = !!r.orderNo; // giá chỉ có từ bước đặt hàng
+  const [prices, setPrices] = useState<Record<string, number>>({});
   const sup = db.suppliers.find((s) => s.id === r.supplierId);
   const matGroups = new Set(lines.map((x) => x.m.group));
   const suggested = db.suppliers.filter((s) => s.materialGroups.some((g) => matGroups.has(g)));
@@ -85,7 +87,7 @@ export default function RequestDetailPage() {
           {r.status === "da_duyet" && canPurchase && (
             <>
               <Button variant="navy" disabled={!enoughStock} title={enoughStock ? "" : "Tồn kho không đủ"} onClick={async () => { if (await confirm({ title: "Xuất trực tiếp từ tồn kho?", description: "Tồn kho công trường đủ đáp ứng – xuất sử dụng ngay, không cần mua hàng." })) { run(fulfillFromStock, r.id, user!.id); toast.success("Đã xuất vật tư từ tồn kho – đề xuất hoàn thành"); } }}><Boxes /> Còn hàng: xuất từ kho</Button>
-              <Button onClick={() => { setOrder({ supplierId: suggested[0]?.id ?? "", orderNo: `ĐH-2026-${String(Math.floor(Math.random() * 9000) + 1000)}`, expected: addDays(DEMO_TODAY, 5) }); setOrderOpen(true); }}><ShoppingCart /> Hết hàng: chọn NCC & đặt hàng</Button>
+              <Button onClick={() => { setOrder({ supplierId: suggested[0]?.id ?? "", orderNo: `ĐH-2026-${String(Math.floor(Math.random() * 9000) + 1000)}`, expected: addDays(DEMO_TODAY, 5) }); setPrices(Object.fromEntries(r.lines.map((l) => [l.materialId, l.unitPrice || db.materials.find((m) => m.id === l.materialId)?.unitPrice || 0]))); setOrderOpen(true); }}><ShoppingCart /> Hết hàng: chọn NCC & đặt hàng</Button>
             </>
           )}
           {r.status === "dat_hang" && canPurchase && <Button onClick={() => { run(receiveRequest, r.id, user!.id); toast.success("Đã nhập kho – tồn kho được cập nhật", { description: "Đề nghị thanh toán NCC đã được tạo tự động." }); }}><PackageCheck /> Xác nhận nhập kho</Button>}
@@ -106,7 +108,6 @@ export default function RequestDetailPage() {
                 <div><dt className="text-xs text-slate-500">Người đề xuất</dt><dd><UserCell userId={r.requesterId} sub="" /></dd></div>
                 <div><dt className="text-xs text-slate-500">Người xét duyệt</dt><dd><UserCell userId={r.approverId} sub="" /></dd></div>
                 <div><dt className="text-xs text-slate-500">Ngày tạo · Ngày cần</dt><dd className="font-medium">{fmtDate(r.createdAt)} · <span className={isRequestOverdue(r) ? "text-rose-600" : ""}>{fmtDate(r.neededDate)}</span></dd></div>
-                <div><dt className="text-xs text-slate-500">Tổng giá trị</dt><dd className="text-base font-bold">{fmtVnd(total)} đ</dd></div>
                 {r.note && <div className="md:col-span-2"><dt className="text-xs text-slate-500">Ghi chú</dt><dd>{r.note}</dd></div>}
               </dl>
             </CardContent>
@@ -114,21 +115,21 @@ export default function RequestDetailPage() {
           <Card>
             <CardHeader><CardTitle>Chi tiết vật tư & kiểm tra tồn kho</CardTitle>{["da_duyet", "cho_duyet"].includes(r.status) && <Badge tone={enoughStock ? "success" : "danger"}>{enoughStock ? "Tồn kho đủ đáp ứng" : "Tồn kho không đủ – cần mua hàng"}</Badge>}</CardHeader>
             <Table>
-              <TableHeader><TableRow><TableHead>Vật tư</TableHead><TableHead>ĐVT</TableHead><TableHead className="text-right">KL đề xuất</TableHead><TableHead className="text-right">Đơn giá</TableHead><TableHead className="text-right">Thành tiền</TableHead><TableHead className="text-right">Tồn kho</TableHead><TableHead className="text-right">Đã dùng / ĐM</TableHead></TableRow></TableHeader>
+              <TableHeader><TableRow><TableHead>Vật tư</TableHead><TableHead>ĐVT</TableHead><TableHead className="text-right">KL đề xuất</TableHead>{priced && <><TableHead className="text-right">Đơn giá</TableHead><TableHead className="text-right">Thành tiền</TableHead></>}<TableHead className="text-right">Tồn kho</TableHead><TableHead className="text-right">Đã dùng / ĐM</TableHead></TableRow></TableHeader>
               <TableBody>
                 {lines.map(({ l, m, s }) => (
                   <TableRow key={l.materialId}>
                     <TableCell><div className="font-medium">{m.name}</div><div className="text-[11px] text-slate-400">{m.code} · {m.spec}</div></TableCell>
                     <TableCell>{m.unit}</TableCell>
                     <TableCell className="tabular text-right font-semibold">{fmtNumber(l.qty)}</TableCell>
-                    <TableCell className="tabular text-right">{fmtVnd(l.unitPrice)}</TableCell>
-                    <TableCell className="tabular text-right">{fmtVnd(lineAmount(l))}</TableCell>
+                    {priced && <><TableCell className="tabular text-right">{fmtVnd(l.unitPrice)}</TableCell>
+                    <TableCell className="tabular text-right">{fmtVnd(lineAmount(l))}</TableCell></>}
                     <TableCell className={`tabular text-right ${(s?.onHand ?? 0) < l.qty ? "text-rose-600" : "text-success-fg"}`}>{fmtNumber(s?.onHand ?? 0)}</TableCell>
                     <TableCell className="tabular text-right text-xs">{s ? `${fmtNumber(s.issued)} / ${fmtNumber(s.inv.normQty)} (${Math.round(s.usage * 100)}%)` : "—"}</TableCell>
                   </TableRow>
                 ))}
               </TableBody>
-              <TableFooter><TableRow><TableCell colSpan={4}>Tổng cộng</TableCell><TableCell className="tabular text-right">{fmtVnd(total)}</TableCell><TableCell colSpan={2} /></TableRow></TableFooter>
+              {priced && <TableFooter><TableRow><TableCell colSpan={4}>Tổng giá trị đơn hàng</TableCell><TableCell className="tabular text-right">{fmtVnd(total)}</TableCell><TableCell colSpan={2} /></TableRow></TableFooter>}
             </Table>
           </Card>
           {sup && (
@@ -151,7 +152,7 @@ export default function RequestDetailPage() {
 
       <Dialog open={!!decision} onOpenChange={(o) => !o && setDecision(null)}>
         <DialogContent>
-          <DialogHeader><DialogTitle>{decision === "da_duyet" ? "Phê duyệt đề xuất" : decision === "tu_choi" ? "Từ chối đề xuất" : "Trả lại đề xuất"}</DialogTitle><DialogDescription>{r.code} – {r.title} · {fmtVnd(total)} đ</DialogDescription></DialogHeader>
+          <DialogHeader><DialogTitle>{decision === "da_duyet" ? "Phê duyệt đề xuất" : decision === "tu_choi" ? "Từ chối đề xuất" : "Trả lại đề xuất"}</DialogTitle><DialogDescription>{r.code} – {r.title}</DialogDescription></DialogHeader>
           <DialogBody><FormField label={decision === "da_duyet" ? "Ý kiến phê duyệt (không bắt buộc)" : "Lý do"} required={decision !== "da_duyet"}><Textarea autoFocus value={note} onChange={(e) => setNote(e.target.value)} placeholder={decision === "tra_lai" ? "VD: Bổ sung bảng tính khối lượng" : ""} /></FormField></DialogBody>
           <DialogFooter><Button variant="outline" onClick={() => setDecision(null)}>Hủy</Button><Button variant={decision === "da_duyet" ? "success" : "destructive"} onClick={doDecide}>Xác nhận</Button></DialogFooter>
         </DialogContent>
@@ -167,8 +168,20 @@ export default function RequestDetailPage() {
               <FormField label="Số đơn hàng"><Input value={order.orderNo} onChange={(e) => setOrder({ ...order, orderNo: e.target.value })} /></FormField>
               <FormField label="Ngày giao dự kiến"><Input type="date" value={order.expected} min={DEMO_TODAY} onChange={(e) => setOrder({ ...order, expected: e.target.value })} /></FormField>
             </div>
+            <FormField label="Đơn giá đặt hàng (đ, đã gồm VAT)" required>
+              <div className="divide-y rounded-md border">
+                {lines.map(({ l, m }) => (
+                  <div key={l.materialId} className="flex items-center gap-3 px-3 py-2 text-[13px]">
+                    <div className="min-w-0 flex-1"><div className="truncate font-medium">{m.name}</div><div className="text-[11px] text-slate-500">{fmtNumber(l.qty)} {m.unit}</div></div>
+                    <Input type="number" min={0} value={prices[l.materialId] ?? 0} onChange={(e) => setPrices({ ...prices, [l.materialId]: Number(e.target.value) })} className="h-8 w-32 text-right" />
+                    <div className="tabular w-32 text-right font-medium">{fmtVnd((prices[l.materialId] ?? 0) * l.qty)}</div>
+                  </div>
+                ))}
+                <div className="flex justify-between bg-slate-50 px-3 py-2 text-[13px] font-semibold"><span>Tổng giá trị đơn hàng</span><span className="tabular">{fmtVnd(lines.reduce((x, { l }) => x + (prices[l.materialId] ?? 0) * l.qty, 0))} đ</span></div>
+              </div>
+            </FormField>
           </DialogBody>
-          <DialogFooter><Button variant="outline" onClick={() => setOrderOpen(false)}>Hủy</Button><Button disabled={!order.supplierId} onClick={() => { run(placeOrder, r.id, order.supplierId, order.orderNo, order.expected, user!.id); toast.success("Đã đặt hàng – trạng thái “Đang đặt hàng”"); setOrderOpen(false); }}>Đặt hàng</Button></DialogFooter>
+          <DialogFooter><Button variant="outline" onClick={() => setOrderOpen(false)}>Hủy</Button><Button disabled={!order.supplierId} onClick={() => { run(placeOrder, r.id, order.supplierId, order.orderNo, order.expected, user!.id, prices); toast.success("Đã đặt hàng – trạng thái “Đang đặt hàng”"); setOrderOpen(false); }}>Đặt hàng</Button></DialogFooter>
         </DialogContent>
       </Dialog>
     </div>

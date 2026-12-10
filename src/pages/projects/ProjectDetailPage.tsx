@@ -28,11 +28,11 @@ import { SitePhoto } from "@/components/common/SitePhoto";
 import { ProjectFormDialog } from "./ProjectFormDialog";
 import { TaskProgressDialog } from "../construction/TaskProgressDialog";
 import {
-  equipmentByGroup, equipmentWork, utilizationOf, getStockRows, itemStats, leafTasks, monthlyProgress, projectStats, requestValue,
+  equipmentByGroup, equipmentWork, utilizationOf, getStockRows, itemStats, leafTasks, monthlyProgress, projectStats,
   STOCK_STATUS, taskActualPct, taskPlannedPct, TASK_HEALTH_LABEL, taskHealth, type TaskHealth,
 } from "@/services/selectors";
 import { CATEGORY_LABELS, CHART_COLORS, EQUIPMENT_STATUS, PROJECT_HEALTH, MR_STATUS, PROJECT_STATUS } from "@/utils/constants";
-import { fmtDate, fmtNumber, fmtPct, fmtMoneyShort } from "@/utils/format";
+import { fmtDate, fmtNumber, fmtPct } from "@/utils/format";
 import { DEMO_TODAY, monthLabel } from "@/utils/date";
 
 export default function ProjectDetailPage() {
@@ -316,7 +316,6 @@ export default function ProjectDetailPage() {
                   {requests.map((r) => (
                     <TableRow key={r.id} className="cursor-pointer" onClick={() => navigate(`/materials/requests/${r.id}`)}>
                       <TableCell><div className="font-medium">{r.title}</div><div className="text-[11px] text-slate-400">{r.code} · {fmtDate(r.createdAt)}</div></TableCell>
-                      <TableCell className="tabular text-right">{fmtMoneyShort(requestValue(r))}</TableCell>
                       <TableCell><StatusBadge map={MR_STATUS} value={r.status} /></TableCell>
                     </TableRow>
                   ))}

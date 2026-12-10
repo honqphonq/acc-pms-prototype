@@ -14,10 +14,10 @@ import { PageHeader } from "@/components/common/PageHeader";
 import { Avatar } from "@/components/common/UserAvatar";
 import { EmptyState } from "@/components/common/EmptyState";
 import { saveRequest, type RequestInput } from "@/services/actions";
-import { getStockRows, lineAmount, requestValue } from "@/services/selectors";
+import { getStockRows } from "@/services/selectors";
 import { MR_TYPE } from "@/utils/constants";
 import { DEMO_TODAY, addDays } from "@/utils/date";
-import { fmtNumber, fmtVnd } from "@/utils/format";
+import { fmtNumber } from "@/utils/format";
 import type { MaterialRequest, MaterialRequestLine } from "@/types";
 import { activeProjects } from "@/utils/labels";
 
@@ -71,7 +71,6 @@ export function RequestForm({ existingId, initProject: initProjectProp, initTeam
     .filter((m) => !f.lines.some((l) => l.materialId === m.id) && `${m.code} ${m.name} ${m.group}`.toLowerCase().includes(matSearch.trim().toLowerCase()))
     .map((m) => ({ m, s: stock.find((x) => x.inv.materialId === m.id) }))
     .sort((a, b) => Number(!!b.s) - Number(!!a.s) || a.m.code.localeCompare(b.m.code));
-  const total = requestValue(f);
 
   if (id && !existing) return <Card><EmptyState title="Không tìm thấy đề xuất" /></Card>;
   if (existing && !["nhap", "tra_lai"].includes(existing.status)) return <Card><EmptyState title="Đề xuất đã gửi phê duyệt – không thể chỉnh sửa" action={<Button onClick={() => navigate(`/materials/requests/${existing.id}`)}>Xem đề xuất</Button>} /></Card>;
@@ -135,7 +134,6 @@ export function RequestForm({ existingId, initProject: initProjectProp, initTeam
               <FormField label="Hạng mục"><Select value={f.itemId ?? ""} onChange={(e) => { set("itemId", e.target.value || null); set("taskId", null); }} placeholder="— Tất cả hạng mục —" options={items.map((i) => ({ value: i.id, label: `${i.code} ${i.name}` }))} /></FormField>
               <FormField label="Công việc"><Select value={f.taskId ?? ""} onChange={(e) => set("taskId", e.target.value || null)} placeholder="— Chọn công việc —" options={tasks.map((t) => ({ value: t.id, label: `${t.code} ${t.name}` }))} /></FormField>
               <FormField label="Ngày cần vật tư" required error={err.neededDate}><Input type="date" value={f.neededDate} min={DEMO_TODAY} onChange={(e) => set("neededDate", e.target.value)} /></FormField>
-              <FormField label="Tổng tiền vật liệu"><Input disabled value={`${fmtVnd(total)} đ`} className="font-semibold" /></FormField>
               <FormField label="Ghi chú / lý do" className="md:col-span-2"><Textarea value={f.note} onChange={(e) => set("note", e.target.value)} className="min-h-[56px]" /></FormField>
             </div>
           </FormSection>
@@ -164,8 +162,8 @@ export function RequestForm({ existingId, initProject: initProjectProp, initTeam
             />
             {pickerOpen && (
               <div className="absolute z-30 mt-1 w-[min(760px,90vw)] overflow-hidden rounded-lg border bg-white shadow-xl">
-                <div className="grid grid-cols-[70px_1fr_50px_100px_90px_90px] gap-2 border-b bg-slate-50 px-3 py-2 text-[11px] font-semibold uppercase text-slate-500">
-                  <span>Mã</span><span>Tên vật tư</span><span>ĐVT</span><span className="text-right">Đơn giá</span><span className="text-right">Định mức</span><span className="text-right">Tồn kho</span>
+                <div className="grid grid-cols-[70px_1fr_50px_90px_90px] gap-2 border-b bg-slate-50 px-3 py-2 text-[11px] font-semibold uppercase text-slate-500">
+                  <span>Mã</span><span>Tên vật tư</span><span>ĐVT</span><span className="text-right">Định mức</span><span className="text-right">Tồn kho</span>
                 </div>
                 <div className="max-h-72 overflow-y-auto">
                   {suggestions.length === 0 && <div className="px-3 py-4 text-center text-xs text-slate-400">Không tìm thấy vật tư phù hợp</div>}
@@ -174,12 +172,11 @@ export function RequestForm({ existingId, initProject: initProjectProp, initTeam
                       key={m.id}
                       onMouseDown={(e) => e.preventDefault()}
                       onClick={() => { set("lines", [...f.lines, { materialId: m.id, qty: 0, unitPrice: m.unitPrice, discount: 0, vat: 0 }]); setMatSearch(""); setPickerOpen(false); }}
-                      className="grid w-full grid-cols-[70px_1fr_50px_100px_90px_90px] items-center gap-2 border-b border-slate-50 px-3 py-2 text-left text-[13px] hover:bg-sky-50"
+                      className="grid w-full grid-cols-[70px_1fr_50px_90px_90px] items-center gap-2 border-b border-slate-50 px-3 py-2 text-left text-[13px] hover:bg-sky-50"
                     >
                       <span className="text-slate-500">{m.code}</span>
                       <span className="min-w-0"><span className="block truncate font-medium text-slate-800">{m.name}</span><span className="block truncate text-[11px] text-slate-400">{m.spec}</span></span>
                       <span className="text-slate-600">{m.unit}</span>
-                      <span className="tabular text-right">{fmtVnd(m.unitPrice)}</span>
                       <span className="tabular text-right">{st ? fmtNumber(st.inv.normQty) : <span className="text-slate-300">—</span>}</span>
                       <span className={`tabular text-right ${st && st.onHand < st.inv.minStock ? "font-semibold text-rose-600" : ""}`}>{st ? fmtNumber(st.onHand) : <span className="text-slate-300">0</span>}</span>
                     </button>
@@ -191,16 +188,16 @@ export function RequestForm({ existingId, initProject: initProjectProp, initTeam
           <Button size="sm" variant="success" onMouseDown={(e) => e.preventDefault()} onClick={() => { clearTimeout(blurTimer.current); setPickerOpen(true); searchRef.current?.focus(); }}><Plus /> Thêm vật liệu</Button>
         </div>
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[1080px] text-[13px]">
+          <table className="w-full min-w-[760px] text-[13px]">
             <thead className="bg-slate-50 text-[11px] uppercase text-slate-500">
               <tr>
                 <th className="px-2 py-2 text-left">STT</th><th className="px-2 text-left">Tên vật liệu</th><th className="px-2 text-left">ĐV</th>
-                <th className="px-2 text-right">Đề xuất mới</th><th className="px-2 text-right">Đơn giá</th><th className="px-2 text-right">Chiết khấu (%)</th><th className="px-2 text-right">VAT (%)</th>
-                <th className="px-2 text-right">Thành tiền</th><th className="px-2 text-right">Định mức</th><th className="px-2 text-right">Tổng xuất</th><th className="px-2 text-right">Tồn kho</th><th className="px-2 text-right">Còn lại ĐM</th><th />
+                <th className="px-2 text-right">Đề xuất mới</th>
+                <th className="px-2 text-right">Định mức</th><th className="px-2 text-right">Tổng xuất</th><th className="px-2 text-right">Tồn kho</th><th className="px-2 text-right">Còn lại ĐM</th><th />
               </tr>
             </thead>
             <tbody>
-              {f.lines.length === 0 && <tr><td colSpan={13} className="py-8 text-center text-xs text-slate-400">Chưa có vật liệu – bấm vào ô tìm kiếm hoặc “Thêm vật liệu” để chọn từ danh sách gợi ý</td></tr>}
+              {f.lines.length === 0 && <tr><td colSpan={9} className="py-8 text-center text-xs text-slate-400">Chưa có vật liệu – bấm vào ô tìm kiếm hoặc “Thêm vật liệu” để chọn từ danh sách gợi ý</td></tr>}
               {f.lines.map((l, i) => {
                 const m = db.materials.find((x) => x.id === l.materialId)!;
                 const info = lineInfo(l);
@@ -210,10 +207,6 @@ export function RequestForm({ existingId, initProject: initProjectProp, initTeam
                     <td className="px-2 py-2"><div className="font-medium">{m.name}</div>{info.warn && <div className="mt-1 flex items-center gap-1 text-[11px] text-rose-600"><AlertCircle className="h-3 w-3 shrink-0" />{info.warn}</div>}</td>
                     <td className="px-2 py-2">{m.unit}</td>
                     <td className="px-2 py-1.5"><Input type="number" min={0} value={l.qty || ""} onChange={(e) => setLine(i, { qty: Number(e.target.value) })} className={`ml-auto h-8 w-24 text-right ${info.warn ? "border-rose-300" : ""}`} /></td>
-                    <td className="px-2 py-1.5"><Input type="number" value={l.unitPrice} onChange={(e) => setLine(i, { unitPrice: Number(e.target.value) })} className="ml-auto h-8 w-28 text-right" /></td>
-                    <td className="px-2 py-1.5"><Input type="number" min={0} max={100} value={l.discount ?? 0} onChange={(e) => setLine(i, { discount: Number(e.target.value) })} className="ml-auto h-8 w-16 text-right" /></td>
-                    <td className="px-2 py-1.5"><Input type="number" min={0} max={100} value={l.vat ?? 0} onChange={(e) => setLine(i, { vat: Number(e.target.value) })} className="ml-auto h-8 w-16 text-right" /></td>
-                    <td className="tabular px-2 py-2 text-right font-medium">{fmtVnd(lineAmount(l))}</td>
                     <td className="tabular px-2 py-2 text-right">{fmtNumber(info.norm)}</td>
                     <td className="tabular px-2 py-2 text-right">{fmtNumber(info.issued)}</td>
                     <td className="tabular px-2 py-2 text-right">{fmtNumber(info.onHand)}</td>
@@ -223,7 +216,6 @@ export function RequestForm({ existingId, initProject: initProjectProp, initTeam
                 );
               })}
             </tbody>
-            {f.lines.length > 0 && <tfoot><tr className="bg-slate-50 font-semibold"><td colSpan={7} className="px-2 py-2 text-right">Tổng tiền vật liệu</td><td className="tabular px-2 text-right">{fmtVnd(total)}</td><td colSpan={5} /></tr></tfoot>}
           </table>
         </div>
       </FormSection>

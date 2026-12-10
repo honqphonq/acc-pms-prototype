@@ -23,7 +23,7 @@ import { AttachmentList } from "@/components/common/Attachments";
 import { RequestForm } from "./RequestFormPage";
 import { StocktakePanel } from "./StocktakePanel";
 import { SUBTYPE, VoucherDialog } from "./VoucherDialog";
-import { getStockRows, isRequestOverdue, requestValue, type StockRow } from "@/services/selectors";
+import { getStockRows, isRequestOverdue, type StockRow } from "@/services/selectors";
 import { confirmVoucher, deleteVoucher, updateInventory } from "@/services/actions";
 import { MR_STATUS } from "@/utils/constants";
 import { fmtDate, fmtMoneyShort, fmtNumber, fmtPct } from "@/utils/format";
@@ -151,7 +151,6 @@ export function ProjectStockPage() {
     { key: "t", header: "Nội dung", filter: "text", filterValue: (r) => r.title, cell: (r) => <div className="max-w-[360px]"><div className="truncate font-medium">{r.title}</div><div className="truncate text-[12px] text-slate-500">{r.lines.map((l) => `${mat(l.materialId)?.name} ${fmtNumber(l.qty)} ${mat(l.materialId)?.unit}`).join(", ")}</div></div> },
     { key: "d", header: "Ngày lập", sortValue: (r) => r.createdAt, cell: (r) => <span className="whitespace-nowrap">{fmtDate(r.createdAt)}</span> },
     { key: "n", header: "Cần ngày", sortValue: (r) => r.neededDate, cell: (r) => <span className={cn("whitespace-nowrap", isRequestOverdue(r) && "font-semibold text-rose-600")}>{fmtDate(r.neededDate)}</span> },
-    { key: "v", header: "Giá trị", align: "right", sortValue: requestValue, filter: false, cell: (r) => fmtMoneyShort(requestValue(r)) },
     { key: "s", header: "Trạng thái", cell: (r) => <StatusBadge map={MR_STATUS} value={r.status} /> },
   ];
   const vCols: Column<Voucher>[] = [

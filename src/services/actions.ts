@@ -281,7 +281,7 @@ function unlinkLog(db: Database, log: ConstructionLog): Database {
 }
 /**
  * Nhật ký thi công → các phân hệ khác:
- * - Vật liệu → phiếu xuất kho thi công (chờ xác nhận; CHT xác nhận nhật ký thì phiếu được xác nhận, trừ tồn kho)
+ * - Vật liệu → phiếu xuất kho thi công, trừ tồn kho ngay khi lưu nhật ký (nhật ký nháp thì chưa trừ)
  * - Máy thi công → ca máy (chờ duyệt; CHT xác nhận nhật ký thì ca được duyệt, cộng giờ máy, nhiên liệu theo định mức)
  * - Nhật ký đã xác nhận → chứng từ Chi phí tập hợp: NVL = SL × đơn giá vật tư; MTC = số ca × đơn giá thuê (máy thuê ngoài)
  */
@@ -298,7 +298,7 @@ export function syncLogLinks(db: Database, logId: ID): Database {
   const mats = (log.materials ?? []).filter((m) => m.materialId && m.qty > 0);
   if (mats.length) {
     voucherCode = nextCode("PXK-", db.stockTransactions.filter((x) => x.type === "xuat").map((x) => x.voucherCode ?? x.code), 4);
-    db = createVoucher(db, { type: "xuat", subType: "thi_cong", projectId: log.projectId, date: log.date, supplierId: null, taskId: log.taskId, toProjectId: null, note: `Theo nhật ký thi công ${label} ngày ${dd}`, files: [] }, mats.map((m) => ({ materialId: m.materialId, docQty: m.qty, qty: m.qty })), log.reporterId, ok);
+    db = createVoucher(db, { type: "xuat", subType: "thi_cong", projectId: log.projectId, date: log.date, supplierId: null, taskId: log.taskId, toProjectId: null, note: `Theo nhật ký thi công ${label} ngày ${dd}`, files: [] }, mats.map((m) => ({ materialId: m.materialId, docQty: m.qty, qty: m.qty })), log.reporterId, true);
   }
   const shiftName = db.shiftTypes?.find((t) => t.active)?.name ?? "Ca ngày";
   let mtc = 0;
@@ -392,12 +392,14 @@ export function fulfillFromStock(db: Database, id: ID, byId: ID): Database {
   return patch(db, "materialRequests", id, { status: "hoan_thanh", history: [...cur.history, ev(byId, "Kiểm tra tồn kho: còn hàng"), ev(byId, "Xuất sử dụng", "Xuất trực tiếp từ tồn kho công trường")] });
 }
 /** Hết hàng → Lựa chọn NCC → Thực hiện mua hàng */
-export function placeOrder(db: Database, id: ID, supplierId: ID, orderNo: string, expectedDelivery: string, byId: ID): Database {
+export function placeOrder(db: Database, id: ID, supplierId: ID, orderNo: string, expectedDelivery: string, byId: ID, prices?: Record<string, number>): Database {
   const r = db.materialRequests.find((x) => x.id === id)!;
   const s = db.suppliers.find((x) => x.id === supplierId)!;
   return patch(db, "materialRequests", id, {
     status: "dat_hang",
     supplierId,
+    // đơn giá chốt ở bước đặt hàng (đề xuất không có giá)
+    lines: prices ? r.lines.map((l) => ({ ...l, unitPrice: prices[l.materialId] ?? l.unitPrice, discount: 0, vat: 0 })) : r.lines,
     orderNo,
     orderDate: DEMO_TODAY,
     expectedDelivery,
