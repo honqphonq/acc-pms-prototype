@@ -18,6 +18,8 @@ export const GANTT_STATUS: Record<GanttStatus, { label: string; color: string; s
   dung_tien_do: { label: "Hoàn thành", color: "#16A34A", soft: "#BBF7D0" },
   hoan_thanh_muon: { label: "Hoàn thành muộn", color: "#F97316", soft: "#FED7AA" },
 };
+const SUM_GREEN = { color: "#16A34A", soft: "#BBF7D0" };
+const SUM_RED = { color: "#DC2626", soft: "#FECACA" };
 const LEGEND: GanttStatus[] = ["chua_bat_dau", "dang_thuc_hien", "cham_tien_do", "dung_tien_do", "hoan_thanh_muon"];
 
 export interface GanttRow {
@@ -172,7 +174,9 @@ export function GanttChart({ rows, onRowClick, zoom = "month" }: { rows: GanttRo
             {rows.map((r) => {
               const left = x(r.start);
               const w = Math.max(DAY, xe(r.end) - left);
-              const st = GANTT_STATUS[r.status];
+              // công việc: 5 màu; dòng tổng / hạng mục / nhóm: 2 trạng thái (xanh lá = đúng tiến độ, đỏ = chậm tiến độ)
+              const late = r.status === "cham_tien_do" || r.status === "hoan_thanh_muon";
+              const st = r.kind === "task" ? GANTT_STATUS[r.status] : { label: late ? "Chậm tiến độ" : "Đúng tiến độ", ...(late ? SUM_RED : SUM_GREEN) };
               const done = (r.progress ?? 0) >= 1;
               const dd = doneDate(r);
               // thanh thực tế: từ ngày bắt đầu thực tế → ngày hoàn thành; đang làm thì kéo tới hạn kế hoạch (quá hạn thì tới hôm nay)
