@@ -47,8 +47,8 @@ export const taskDuration = (t: Pick<PlanTask, "plannedStart" | "plannedEnd">) =
 
 /**
  * Trạng thái công việc (Gantt, danh sách):
- * - Chưa bắt đầu: chưa có khối lượng, kế hoạch chưa yêu cầu khối lượng nào
- * - Đang thực hiện: % thực tế ≥ % kế hoạch đến hôm nay
+ * - Chưa bắt đầu: chưa tới ngày bắt đầu kế hoạch (đã qua ngày bắt đầu mà chưa làm = chậm tiến độ)
+ * - Đúng tiến độ: % thực tế ≥ % kế hoạch đến hôm nay
  * - Chậm tiến độ: % thực tế < % kế hoạch đến hôm nay (gồm cả đã đến ngày bắt đầu mà chưa làm, đã quá hạn mà chưa xong)
  * - Hoàn thành / Hoàn thành muộn: xong 100% – đúng hạn hoặc sau hạn kế hoạch
  */
@@ -63,7 +63,7 @@ export const TASK_HEALTH_LABEL: Record<TaskHealth, { label: string; tone: "succe
   hoan_thanh: { label: "Hoàn thành", tone: "success" },
   hoan_thanh_muon: { label: "Hoàn thành muộn", tone: "warning" },
   cham: { label: "Chậm tiến độ", tone: "danger" },
-  dung: { label: "Đang thực hiện", tone: "info" },
+  dung: { label: "Đúng tiến độ", tone: "success" },
   chua_bat_dau: { label: "Chưa bắt đầu", tone: "neutral" },
 };
 

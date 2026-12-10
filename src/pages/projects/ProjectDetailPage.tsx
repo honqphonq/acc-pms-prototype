@@ -29,9 +29,9 @@ import { ProjectFormDialog } from "./ProjectFormDialog";
 import { TaskProgressDialog } from "../construction/TaskProgressDialog";
 import {
   equipmentByGroup, equipmentWork, utilizationOf, getStockRows, itemStats, leafTasks, monthlyProgress, projectStats, requestValue,
-  STOCK_STATUS, taskActualPct, taskPlannedPct, TASK_HEALTH_LABEL, taskHealth,
+  STOCK_STATUS, taskActualPct, taskPlannedPct, TASK_HEALTH_LABEL, taskHealth, type TaskHealth,
 } from "@/services/selectors";
-import { CATEGORY_LABELS, CHART_COLORS, EQUIPMENT_STATUS, PROJECT_HEALTH, MR_STATUS, PROJECT_STATUS, SERIES } from "@/utils/constants";
+import { CATEGORY_LABELS, CHART_COLORS, EQUIPMENT_STATUS, PROJECT_HEALTH, MR_STATUS, PROJECT_STATUS } from "@/utils/constants";
 import { fmtDate, fmtNumber, fmtPct, fmtMoneyShort } from "@/utils/format";
 import { DEMO_TODAY, monthLabel } from "@/utils/date";
 
@@ -57,15 +57,15 @@ export default function ProjectDetailPage() {
   const unit = db.departments.find((d) => d.id === project.unitId);
   const lateTasks = tasks
     .map((t) => ({ t, a: taskActualPct(t), p: taskPlannedPct(t) }))
-    .filter((x) => x.a < 1 && (x.t.plannedEnd < DEMO_TODAY || x.p - x.a > 0.15))
+    .filter((x) => taskHealth({ actual: x.a, planned: x.p, plannedEnd: x.t.plannedEnd, plannedStart: x.t.plannedStart, actualEnd: x.t.actualEnd }) === "cham")
     .sort((a, b) => a.t.plannedEnd.localeCompare(b.t.plannedEnd));
-  const pie = [
-    { name: "Hoàn thành đúng hạn", value: s.tasksDone - s.tasksDoneLate, color: CHART_COLORS.success },
-    { name: "Hoàn thành muộn", value: s.tasksDoneLate, color: CHART_COLORS.warning },
-    { name: "Đang làm", value: s.tasksInProgress - tasks.filter((t) => taskActualPct(t) > 0 && taskActualPct(t) < 1 && t.plannedEnd < DEMO_TODAY).length, color: SERIES[0] },
-    { name: "Quá hạn", value: s.tasksOverdue, color: CHART_COLORS.danger },
-    { name: "Chưa đến hạn", value: s.tasksNotStarted, color: "#CBD5E1" },
-  ].filter((x) => x.value > 0);
+  // Cùng cách tính với Gantt: so % thực tế với % kế hoạch đến hôm nay
+  const hOf = (t: (typeof tasks)[number]) => taskHealth({ actual: taskActualPct(t), planned: taskPlannedPct(t), plannedEnd: t.plannedEnd, plannedStart: t.plannedStart, actualEnd: t.actualEnd });
+  const PIE_H: [TaskHealth, string, string][] = [
+    ["hoan_thanh", "Hoàn thành đúng hạn", "#16A34A"], ["dung", "Đúng tiến độ", "#86EFAC"],
+    ["cham", "Chậm tiến độ", "#DC2626"], ["hoan_thanh_muon", "Hoàn thành muộn", "#FCA5A5"], ["chua_bat_dau", "Chưa bắt đầu", "#CBD5E1"],
+  ];
+  const pie = PIE_H.map(([k, name, color]) => ({ name, color, value: tasks.filter((t) => hOf(t) === k).length })).filter((x) => x.value > 0);
   const eqList = db.equipment.filter((e) => e.currentProjectId === project.id);
   // giờ máy lũy kế từ khi máy về công trình đến nay
   const eqWork = eqList.map((e) => equipmentWork(db, e.id, project.id));
@@ -209,15 +209,15 @@ export default function ProjectDetailPage() {
             <div className="grid gap-4 xl:grid-cols-12">
               <Card className="xl:col-span-8">
                 <CardHeader>
-                  <CardTitle>Công việc chậm tiến độ / quá hạn</CardTitle>
+                  <CardTitle>Công việc chậm tiến độ</CardTitle>
                   <Badge tone={lateTasks.length ? "danger" : "success"}>{lateTasks.length} công việc</Badge>
                 </CardHeader>
-                <CardContent className="px-0 pb-2">
+                <CardContent className="max-h-[420px] overflow-y-auto px-0 pb-2">
                   {lateTasks.length === 0 ? <EmptyState title="Không có công việc chậm tiến độ" className="py-8" /> : (
                     <Table>
                       <TableHeader><TableRow><TableHead>Công việc</TableHead><TableHead>Người thực hiện</TableHead><TableHead>Tổ</TableHead><TableHead>Hạn KH</TableHead><TableHead>Tiến độ</TableHead><TableHead /></TableRow></TableHeader>
                       <TableBody>
-                        {lateTasks.slice(0, 8).map(({ t, a, p }) => {
+                        {lateTasks.map(({ t, a, p }) => {
                           const h = taskHealth({ actual: a, planned: p, plannedEnd: t.plannedEnd, plannedStart: t.plannedStart, actualEnd: t.actualEnd });
                           return (
                             <TableRow key={t.id}>
