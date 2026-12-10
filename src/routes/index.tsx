@@ -41,14 +41,13 @@ const CdtPayments = lazy(() => import("@/pages/finance/CdtPaymentsPage"));
 const ValuePg = lazy(() => import("@/pages/finance/ValuePage"));
 const Debts = lazy(() => import("@/pages/finance/DebtsPage"));
 const StockHub = lazy(() => import("@/pages/materials/StockHubPage"));
-const ProjectStock = lazy(() => import("@/pages/materials/StockHubPage").then((m) => ({ default: m.ProjectStockPage })));
 const Directives = lazy(() => import("@/pages/directives/DirectivesPage"));
 const Account = lazy(() => import("@/pages/auth/AccountPage"));
 
 /** Đường dẫn cũ của phân hệ vật tư → kho dự án */
 function ToStock({ tab }: { tab?: string }) {
   const project = new URLSearchParams(useLocation().search).get("project");
-  return <Navigate to={project ? `/materials/stock/${project}${tab ? `?tab=${tab}` : ""}` : "/materials/stock"} replace />;
+  return <Navigate to={project ? `/materials/stock/${project}${tab ? `?tab=${tab}` : ""}` : `/materials/stock${tab ? `?tab=${tab}` : ""}`} replace />;
 }
 
 const S = ({ children }: { children: ReactNode }) => <Suspense fallback={<PageSkeleton />}>{children}</Suspense>;
@@ -75,7 +74,7 @@ export function AppRoutes() {
         <Route path="construction/value-report" element={<Navigate to="/finance/value" replace />} />
         <Route path="materials" element={<Navigate to="/materials/stock" replace />} />
         <Route path="materials/stock" element={<S><StockHub /></S>} />
-        <Route path="materials/stock/:projectId" element={<S><ProjectStock /></S>} />
+        <Route path="materials/stock/:projectId" element={<S><StockHub /></S>} />
         <Route path="materials/inventory" element={<ToStock />} />
         <Route path="materials/requests" element={<ToStock tab="de_xuat" />} />
         <Route path="materials/requests/new" element={<S><RequestForm /></S>} />

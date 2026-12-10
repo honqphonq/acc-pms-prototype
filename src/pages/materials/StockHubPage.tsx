@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
-import { Link, useNavigate, useParams } from "react-router-dom";
-import { ArrowDownToLine, ArrowLeft, ArrowLeftRight, ArrowUpFromLine, CheckCircle2, ChevronDown, ClipboardList, Download, FilePlus2, Trash2, Warehouse } from "lucide-react";
+import { useNavigate, useParams } from "react-router-dom";
+import { ArrowDownToLine, ArrowLeftRight, ArrowUpFromLine, CheckCircle2, ChevronDown, ClipboardList, Download, FilePlus2, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 import { useDb } from "@/hooks/useDb";
 import { useAuth } from "@/hooks/useAuth";
@@ -15,7 +15,7 @@ import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Sheet, SheetBody, SheetContent, SheetFooter, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { PageHeader } from "@/components/common/PageHeader";
-import { DataTable, type Column } from "@/components/common/DataTable";
+import { DataTable, FilterSelect, type Column } from "@/components/common/DataTable";
 import { KpiCard } from "@/components/common/KpiCard";
 import { StatusBadge } from "@/components/common/StatusBadge";
 import { useConfirm } from "@/components/common/ConfirmProvider";
@@ -57,49 +57,10 @@ function groupVouchers(txs: StockTransaction[], price: (id: string) => number): 
   return [...m.values()].sort((a, b) => b.date.localeCompare(a.date) || b.code.localeCompare(a.code));
 }
 
-/** Quản lý vật tư vật liệu: danh sách dự án (mỗi dự án là một kho) */
-export default function StockHubPage() {
-  const { db } = useDb();
-  const navigate = useNavigate();
-  const loading = useSimulatedLoading();
-  const all = getStockRows(db);
-  const rows = activeProjects(db).map((p) => {
-    const rs = all.filter((r) => r.inv.projectId === p.id);
-    return {
-      p, items: rs.length, value: rs.reduce((s, r) => s + r.value, 0),
-      low: rs.filter((r) => stockLevel(r) === "sap_het" || stockLevel(r) === "duoi").length,
-      pending: db.materialRequests.filter((r) => r.projectId === p.id && r.status === "cho_duyet").length,
-      unconfirmed: new Set(db.stockTransactions.filter((t) => t.projectId === p.id && t.confirmed === false).map((t) => t.voucherCode ?? t.code)).size,
-    };
-  });
-  type Row = (typeof rows)[number];
-  const cols: Column<Row>[] = [
-    { key: "p", header: "Dự án (kho)", sortValue: (r) => r.p.shortName, cell: (r) => <div className="flex items-center gap-3"><span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary-soft text-primary"><Warehouse className="h-4 w-4" /></span><div><div className="font-semibold">{r.p.name}</div><div className="text-[12px] text-slate-500">{r.p.code} · Kho công trường {r.p.shortName}</div></div></div> },
-    { key: "n", header: "Số mã vật tư", align: "right", sortValue: (r) => r.items, filter: false, cell: (r) => r.items },
-    { key: "v", header: "Giá trị tồn kho", align: "right", sortValue: (r) => r.value, filter: false, cell: (r) => <b>{fmtMoneyShort(r.value)}</b> },
-    { key: "low", header: "Vật tư sắp hết", align: "center", sortValue: (r) => r.low, filterValue: (r) => (r.low ? "Có" : "Không"), cell: (r) => (r.low ? <span className="rounded-full bg-rose-600 px-2.5 py-0.5 text-[12.5px] font-bold text-white">{r.low}</span> : <span className="text-slate-300">0</span>) },
-    { key: "pd", header: "Đề xuất chờ duyệt", align: "center", sortValue: (r) => r.pending, filter: false, cell: (r) => (r.pending ? <span className="font-semibold text-amber-700">{r.pending}</span> : <span className="text-slate-300">0</span>) },
-    { key: "uc", header: "Phiếu chờ xác nhận", align: "center", sortValue: (r) => r.unconfirmed, filter: false, cell: (r) => (r.unconfirmed ? <span className="font-semibold text-sky-700">{r.unconfirmed}</span> : <span className="text-slate-300">0</span>) },
-  ];
-  return (
-    <div>
-      <PageHeader title="Quản lý vật tư vật liệu" description="Mỗi dự án là một kho. Chọn dự án để xem vật tư: nhập, xuất, tồn kho, định mức, cảnh báo sắp hết; lập đề xuất, phiếu nhập / xuất, kiểm kê." />
-      <div className="mb-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
-        <KpiCard label="Kho dự án" value={rows.length} tone="navy" />
-        <KpiCard label="Giá trị tồn kho" value={fmtMoneyShort(rows.reduce((s, r) => s + r.value, 0))} tone="info" />
-        <KpiCard label="Vật tư sắp hết / dưới tối thiểu" value={rows.reduce((s, r) => s + r.low, 0)} tone="danger" sub="Theo tồn tối thiểu của từng vật tư" />
-        <KpiCard label="Đề xuất chờ duyệt" value={rows.reduce((s, r) => s + r.pending, 0)} tone="warning" />
-      </div>
-      <Card>
-        <DataTable columns={cols} rows={rows} rowKey={(r) => r.p.id} loading={loading} pageSize={30} onRowClick={(r) => navigate(`/materials/stock/${r.p.id}`)} searchText={(r) => `${r.p.name} ${r.p.code}`} searchPlaceholder="Tìm dự án..." initialSort={{ key: "low", dir: "desc" }} />
-      </Card>
-    </div>
-  );
-}
-
-/** Kho vật tư của một dự án */
-export function ProjectStockPage() {
-  const { projectId = "" } = useParams();
+/** Quản lý vật tư vật liệu: chọn dự án (mỗi dự án là một kho) → vật tư, đề xuất, phiếu nhập / xuất, kiểm kê của dự án đó */
+export default function ProjectStockPage() {
+  const { projectId: pParam } = useParams();
+  const projectId = pParam || "p01";
   const { db, run } = useDb();
   const { can } = useAuth();
   const navigate = useNavigate();
@@ -178,9 +139,7 @@ export function ProjectStockPage() {
 
   return (
     <div>
-      <Link to="/materials/stock" className="mb-1 inline-flex items-center gap-1 text-[13px] text-slate-500 hover:text-primary"><ArrowLeft className="h-3.5 w-3.5" /> Quản lý vật tư vật liệu</Link>
-      <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
-        <div><h1 className="text-[24px] font-bold tracking-tight text-slate-900">Kho {project.shortName}</h1><p className="text-[13.5px] text-slate-500">{project.name}</p></div>
+      <PageHeader title="Quản lý vật tư vật liệu" actions={
         <DropdownMenu>
           <DropdownMenuTrigger asChild><Button size="lg">Thao tác <ChevronDown /></Button></DropdownMenuTrigger>
           <DropdownMenuContent align="end" className="w-60">
@@ -193,8 +152,11 @@ export function ProjectStockPage() {
             <DropdownMenuSeparator />
             <DropdownMenuItem onClick={exportXlsx}><Download /> Xuất Excel tồn kho</DropdownMenuItem>
           </DropdownMenuContent>
-        </DropdownMenu>
-      </div>
+        </DropdownMenu>} />
+      <Card className="mb-4 flex flex-wrap items-center gap-3 px-4 py-3">
+        <FilterSelect label="Dự án" value={projectId} onChange={(v) => navigate(`/materials/stock/${v || "p01"}${tab !== "vat_tu" ? `?tab=${tab}` : ""}`)} allLabel="— Chọn dự án —" options={activeProjects(db).map((p) => ({ value: p.id, label: p.shortName }))} />
+        <span className="ml-auto text-[12px] text-slate-500">{project.code} · Kho công trường {project.shortName}</span>
+      </Card>
       <div className="mb-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
         <KpiCard label="Giá trị tồn kho" value={fmtMoneyShort(rows.reduce((s, r) => s + r.value, 0))} tone="navy" sub={`${rows.length} mã vật tư`} />
         <KpiCard label="Sắp hết / dưới tồn tối thiểu" value={low.length} unit="mã" tone="danger" sub={low.map((r) => r.material.name).slice(0, 2).join(", ") || "Không có"} />
