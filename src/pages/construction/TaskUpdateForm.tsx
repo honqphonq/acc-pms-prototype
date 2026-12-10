@@ -169,7 +169,7 @@ export function TaskUpdateForm({ taskId, active = true, onDone, onCancel, footer
                           <td className="min-w-[270px] py-1 pr-2"><Select title={matOf(m.materialId)?.name} value={m.materialId} placeholder="— Chọn vật liệu —" options={matOpts} onChange={(e) => set({ materialId: e.target.value, unit: matOf(e.target.value)?.unit ?? "" })} /></td>
                           <td className="min-w-[190px] pr-2"><Select title={m.warehouse} value={m.warehouse} options={warehouses.map((w) => ({ value: w, label: w }))} onChange={(e) => set({ warehouse: e.target.value })} /></td>
                           <td className="pr-2">{time(m.time, (v) => set({ time: v }))}</td>
-                          {(() => { const st = stock.find((r) => r.material.id === m.materialId); const left = (st?.onHand ?? 0) + (editing?.status === "da_xac_nhan" && editing.materials?.find((x) => x.materialId === m.materialId)?.qty || 0); const short = !!m.materialId && m.qty > left; return <>
+                          {(() => { const st = stock.find((r) => r.material.id === m.materialId); const left = (st?.onHand ?? 0) + (editing && editing.status !== "nhap" && editing.materials?.find((x) => x.materialId === m.materialId)?.qty || 0); const short = !!m.materialId && m.qty > left; return <>
                             <td className={cn("tabular whitespace-nowrap pr-3 text-right text-[12.5px]", short ? "font-semibold text-rose-600" : "text-slate-500")}>{m.materialId ? fmtNumber(left) : "—"}</td>
                             <td className="pr-2"><NumberInput className={cn("h-8 w-24 text-right", short && "border-rose-400")} value={m.qty} onChange={(v) => set({ qty: v })} /></td>
                           </>; })()}
