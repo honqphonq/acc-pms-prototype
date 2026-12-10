@@ -7,10 +7,12 @@ export async function writeXlsx(filename: string, sheet: string, rows: (string |
   X.utils.book_append_sheet(wb, ws, sheet.slice(0, 31));
   X.writeFile(wb, filename);
 }
-export async function readXlsx(file: File): Promise<unknown[][]> {
+/** Đọc sheet đầu tiên (hoặc sheet đầu tiên có tên trong `sheets`); `text` = lấy chữ như hiển thị trong Excel (giữ "1.10") */
+export async function readXlsx(file: File, opts?: { sheets?: string[]; text?: boolean }): Promise<unknown[][]> {
   const X = await import("xlsx");
   const wb = X.read(await file.arrayBuffer(), { cellDates: true });
-  return X.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]], { header: 1, defval: "" }) as unknown[][];
+  const name = wb.SheetNames.find((n) => opts?.sheets?.some((s) => s.toLowerCase() === n.trim().toLowerCase())) ?? wb.SheetNames[0];
+  return X.utils.sheet_to_json(wb.Sheets[name], { header: 1, defval: "", raw: !opts?.text }) as unknown[][];
 }
 /** Chuỗi ngày dd/mm/yyyy hoặc ngày Excel → yyyy-mm-dd */
 export function parseDateCell(v: unknown): string | null {

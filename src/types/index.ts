@@ -782,6 +782,10 @@ export interface EstimateLine {
   unit: string;
   qty: number;
   price: number; // đơn giá tổng hợp (đã gồm chi phí chung, TNCT tính trước, VAT)
+  /** chi phí trực tiếp theo đơn giá dự thầu (import từ phần mềm dự toán): vật liệu, nhân công, máy */
+  vl?: number;
+  nc?: number;
+  m?: number;
 }
 /** Dự toán thi công của dự án */
 export interface Estimate {
