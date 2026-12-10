@@ -63,7 +63,7 @@ export const TASK_HEALTH_LABEL: Record<TaskHealth, { label: string; tone: "succe
   hoan_thanh: { label: "Hoàn thành", tone: "success" },
   hoan_thanh_muon: { label: "Hoàn thành muộn", tone: "warning" },
   cham: { label: "Chậm tiến độ", tone: "danger" },
-  dung: { label: "Đúng tiến độ", tone: "success" },
+  dung: { label: "Đúng tiến độ", tone: "info" },
   chua_bat_dau: { label: "Chưa bắt đầu", tone: "neutral" },
 };
 

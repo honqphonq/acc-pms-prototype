@@ -62,8 +62,8 @@ export default function ProjectDetailPage() {
   // Cùng cách tính với Gantt: so % thực tế với % kế hoạch đến hôm nay
   const hOf = (t: (typeof tasks)[number]) => taskHealth({ actual: taskActualPct(t), planned: taskPlannedPct(t), plannedEnd: t.plannedEnd, plannedStart: t.plannedStart, actualEnd: t.actualEnd });
   const PIE_H: [TaskHealth, string, string][] = [
-    ["hoan_thanh", "Hoàn thành đúng hạn", "#16A34A"], ["dung", "Đúng tiến độ", "#86EFAC"],
-    ["cham", "Chậm tiến độ", "#DC2626"], ["hoan_thanh_muon", "Hoàn thành muộn", "#FCA5A5"], ["chua_bat_dau", "Chưa bắt đầu", "#CBD5E1"],
+    ["chua_bat_dau", "Chưa bắt đầu", "#94A3B8"], ["dung", "Đúng tiến độ", "#2563EB"], ["cham", "Chậm tiến độ", "#DC2626"],
+    ["hoan_thanh", "Hoàn thành", "#16A34A"], ["hoan_thanh_muon", "Hoàn thành muộn", "#F97316"],
   ];
   const pie = PIE_H.map(([k, name, color]) => ({ name, color, value: tasks.filter((t) => hOf(t) === k).length })).filter((x) => x.value > 0);
   const eqList = db.equipment.filter((e) => e.currentProjectId === project.id);

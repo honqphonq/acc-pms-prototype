@@ -10,16 +10,15 @@ const dmy = (d: string) => `${d.slice(8, 10)}/${d.slice(5, 7)}/${d.slice(2, 4)}`
 /** Trạng thái thanh Gantt */
 export type GanttStatus = "dung_tien_do" | "dang_thuc_hien" | "cham_tien_do" | "hoan_thanh_muon" | "chua_bat_dau";
 
-/** 5 trạng thái (cột, bộ lọc, tooltip) – thanh Gantt chỉ 2 màu: xanh = đúng tiến độ / hoàn thành, đỏ = chậm / hoàn thành muộn */
-const GREEN = { color: "#16A34A", soft: "#BBF7D0" };
-const RED = { color: "#DC2626", soft: "#FECACA" };
+/** 5 trạng thái, mỗi trạng thái 1 màu (dùng chung Gantt và báo cáo công việc) */
 export const GANTT_STATUS: Record<GanttStatus, { label: string; color: string; soft: string }> = {
   chua_bat_dau: { label: "Chưa bắt đầu", color: "#94A3B8", soft: "#E2E8F0" },
-  dang_thuc_hien: { label: "Đúng tiến độ", ...GREEN },
-  cham_tien_do: { label: "Chậm tiến độ", ...RED },
-  dung_tien_do: { label: "Hoàn thành", ...GREEN },
-  hoan_thanh_muon: { label: "Hoàn thành muộn", ...RED },
+  dang_thuc_hien: { label: "Đúng tiến độ", color: "#2563EB", soft: "#BFDBFE" },
+  cham_tien_do: { label: "Chậm tiến độ", color: "#DC2626", soft: "#FECACA" },
+  dung_tien_do: { label: "Hoàn thành", color: "#16A34A", soft: "#BBF7D0" },
+  hoan_thanh_muon: { label: "Hoàn thành muộn", color: "#F97316", soft: "#FED7AA" },
 };
+const LEGEND: GanttStatus[] = ["chua_bat_dau", "dang_thuc_hien", "cham_tien_do", "dung_tien_do", "hoan_thanh_muon"];
 
 export interface GanttRow {
   id: string;
@@ -242,8 +241,7 @@ export function GanttLegend() {
   return (
     <div className="flex flex-wrap items-center gap-x-5 gap-y-1.5 text-[12px] text-slate-600">
       <span className="flex items-center gap-1.5"><span className="h-4 w-9 rounded-[2px] bg-slate-400/35 ring-1 ring-inset ring-slate-400/50" />Kế hoạch</span>
-      <span className="flex items-center gap-1.5"><Bar c={GREEN} />Đúng tiến độ</span>
-      <span className="flex items-center gap-1.5"><Bar c={RED} />Chậm tiến độ</span>
+      {LEGEND.map((k) => <span key={k} className="flex items-center gap-1.5"><Bar c={GANTT_STATUS[k]} />{GANTT_STATUS[k].label}</span>)}
       <span className="flex items-center gap-1.5"><svg width="26" height="12"><path d="M1,2 H8 V10 H24" fill="none" stroke="#1F4E9A" /><path d="M20,7 L25,10 L20,13" fill="#1F4E9A" /></svg>Liên kết</span>
       <span className="flex items-center gap-1.5"><span className="h-3.5 border-l-2 border-dashed border-sky-600" />Hôm nay</span>
     </div>
