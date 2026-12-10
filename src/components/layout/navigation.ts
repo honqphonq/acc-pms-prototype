@@ -44,6 +44,7 @@ export const NAV: NavItem[] = [
       { label: "Danh mục vật tư, vật liệu", to: "/materials/catalog" },
       { label: "Quản lý vật tư vật liệu", to: "/materials/stock" },
       { label: "Chi phí tập hợp", to: "/finance/costs" },
+      { label: "Hồ sơ nghiệm thu", to: "/acceptance" },
       { label: "Hồ sơ thanh toán với CĐT", to: "/finance/payments" },
       { label: "Giá trị khối lượng thi công", to: "/finance/value" },
       { label: "Công nợ thầu phụ, NCC", to: "/finance/debts" },
