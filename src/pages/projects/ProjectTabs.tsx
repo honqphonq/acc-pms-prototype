@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom";
-import { ChevronRight, FileCheck2, FileWarning, Folder, Paperclip, Plus } from "lucide-react";
+import { ChevronRight, Folder, Paperclip, Plus } from "lucide-react";
 import { useDb } from "@/hooks/useDb";
 import { Card, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -7,11 +7,9 @@ import { Badge } from "@/components/ui/badge";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { StatusBadge } from "@/components/common/StatusBadge";
 import { EmptyState } from "@/components/common/EmptyState";
-import { DEMO_TODAY, diffDays } from "@/utils/date";
 import { fmtDate, fmtNumber, fmtVnd } from "@/utils/format";
 import { STAFF_TYPE } from "@/utils/labels";
 import { cn } from "@/utils/cn";
-import type { SiteStaff } from "@/types";
 
 /** Tab Hợp đồng: hợp đồng và phụ lục của dự án */
 export function ContractsTab({ projectId }: { projectId: string }) {
@@ -74,8 +72,6 @@ export function MethodsTab({ projectId }: { projectId: string }) {
   );
 }
 
-const hasSafety = (s: SiteStaff) => !!s.safetyCardFile || (s.safetyCard && s.safetyCardFile === undefined);
-const missing = (s: SiteStaff) => [!(s.idFront && s.idBack) && "CCCD", !s.certFiles?.length && "Chứng chỉ", !hasSafety(s) && "Thẻ ATLĐ", !s.healthFile && "Giấy KSK"].filter(Boolean) as string[];
 
 /** Tab Nhân sự thi công: theo tổ đội */
 export function StaffTab({ projectId }: { projectId: string }) {
@@ -85,7 +81,6 @@ export function StaffTab({ projectId }: { projectId: string }) {
   const teams = [...new Set([...list.filter((s) => !s.subcontractorId), ...list.filter((s) => s.subcontractorId)].map((s) => s.team))];
   const subOf = (t: string) => db.suppliers.find((x) => x.id === list.find((s) => s.team === t)?.subcontractorId)?.name;
   const go = () => navigate(`/construction/staff?project=${projectId}`);
-  const kskLate = (s: SiteStaff) => !s.healthCheck || diffDays(s.healthCheck, DEMO_TODAY) > 365;
   return (
     <div className="space-y-4">
       <Card>
@@ -95,8 +90,6 @@ export function StaffTab({ projectId }: { projectId: string }) {
             <Badge tone="primary">Nhân sự TCT: {list.filter((s) => !s.subcontractorId).length}</Badge>
             <Badge tone="purple">Nhà thầu phụ: {list.filter((s) => s.subcontractorId).length}</Badge>
             {Object.entries(STAFF_TYPE).map(([k, v]) => <Badge key={k} tone={v.tone}>{v.label}: {list.filter((s) => s.type === k).length}</Badge>)}
-            <Badge tone="danger">Thiếu thẻ ATLĐ: {list.filter((s) => !hasSafety(s)).length}</Badge>
-            <Badge tone="warning">Quá hạn KSK: {list.filter(kskLate).length}</Badge>
             <Button size="sm" variant="outline" onClick={go}>Quản lý nhân sự <ChevronRight /></Button>
           </div>
         </CardHeader>
@@ -109,13 +102,12 @@ export function StaffTab({ projectId }: { projectId: string }) {
             <Card key={t}>
               <CardHeader><div><CardTitle>{t}</CardTitle>{subOf(t) && <div className="mt-0.5 text-[12px] font-medium text-violet-700">Nhà thầu phụ: {subOf(t)}</div>}</div><span className="text-[13px] text-slate-500">{ms.length} người</span></CardHeader>
               <div className="divide-y">
-                {ms.map((s) => { const m = missing(s); return (
+                {ms.map((s) => (
                   <div key={s.id} className="flex items-center gap-3 px-5 py-2 text-[13.5px]">
                     <span className="min-w-0 flex-1"><span className="font-semibold">{s.name}</span><span className="ml-2 text-[12px] text-slate-500">{s.position}</span></span>
                     <StatusBadge map={STAFF_TYPE} value={s.type} dot={false} />
-                    <span title={m.length ? `Còn thiếu: ${m.join(", ")}` : "Đủ hồ sơ"} className={m.length ? "text-amber-600" : "text-success-fg"}>{m.length ? <FileWarning className="h-4 w-4" /> : <FileCheck2 className="h-4 w-4" />}</span>
                   </div>
-                ); })}
+                ))}
               </div>
             </Card>
           );
