@@ -287,7 +287,8 @@ export function monthlyProgress(db: Database, projectId?: ID) {
   const priceOf = new Map(tasks.map((t) => [t.id, t.unitPrice]));
   const logs = db.constructionLogs.filter((l) => ids.has(l.projectId));
   return monthsBetween(start, end).map((m) => {
-    const eom = endOfMonth(m);
+    // tháng hiện tại: so kế hoạch đến hôm nay với thực hiện đến hôm nay
+    const eom = m === DEMO_TODAY.slice(0, 7) ? DEMO_TODAY : endOfMonth(m);
     const plan = tasks.reduce((s, t) => s + taskPlannedPct(t, eom) * taskValue(t), 0);
     const isFuture = m > DEMO_TODAY.slice(0, 7);
     const actual = isFuture ? null : logs.filter((l) => l.date <= eom).reduce((s, l) => s + l.qty * (priceOf.get(l.taskId) ?? 0), 0);

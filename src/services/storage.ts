@@ -1,8 +1,8 @@
 import type { CollectionKey, Database } from "@/types";
 import { getSeedData } from "./seed";
 
-const PREFIX = "acc-pms:v14:";
-export const SESSION_KEY = "acc-pms:v14:session";
+const PREFIX = "acc-pms:v15:";
+export const SESSION_KEY = "acc-pms:v15:session";
 
 /** Đọc DB: ưu tiên dữ liệu đã lưu trong localStorage, nếu không có thì dùng JSON gốc */
 export function loadDatabase(): Database {
